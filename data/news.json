@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-11-29T03:00:56.036Z",
+  "updatedAt": "2026-11-30T03:22:59.829Z",
   "items": [
+    {
+      "id": "acb35e145104",
+      "title": "Beyond CAD and BIM: How Synaps Is Rethinking Architectural Design with AI - Parametric Architecture",
+      "summary": "Beyond CAD and BIM: How Synaps Is Rethinking Architectural Design with AI &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oLWY2NHRTcEtYdWduMTBYV2U2X2tjVHdPU1dtdXNxcmNwSnZKOHR4SXBaTEw1aHd2TVdoWXFUVnVobGt5N0R1X3RhS0pXbDhaMDhOd2ZJb2dPRm5zS1lTRHpFeTlEWW8yNVBhbENyOHphWGI2ZVZidjNjMTY?oc=5",
+      "publishedAt": "2026-11-29T18:32:18.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect",
+        "bim"
+      ]
+    },
+    {
+      "id": "1c5fe697d13a",
+      "title": "Mühle Flagship Store / Atelier ST",
+      "summary": "Atelier ST transforms a narrow retail space on Berlin's Kurfürstendamm into a sculptural environment where architecture, craftsmanship, and ...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st",
+      "publishedAt": "2026-11-29T10:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "28e177b7486d",
+      "title": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency - Bioengineer.org",
+      "summary": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency &nbsp;&nbsp; Bioengineer.org",
+      "source": "Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlBwQm5MX1FBRGdWTTd3UGpDaXFXeWI3QzhmQU5VMHdFSVFLV25yVlZoY1ZDVzVnMWUyVXdSM0xHcDVTaFh4ckU4OUt6LVF4N1NmR2dOQnFfU2I1RUVxbVhYcFBDU2h1OTBCYmh5dDcweWlfMURlczliSzNZc2NCdVhjQ0E4Qk5YVjlWbnhJbXZRRTFEUDU5WmFYWHpkS21VT1ktWFlIWC1oeHpwUUM2U1V1MV9HVzJ5V2xhelo1OU1mUQ?oc=5",
+      "publishedAt": "2026-11-29T06:30:35.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "generative"
+      ]
+    },
+    {
+      "id": "9e92a0070946",
+      "title": "Private Villa Ten KUMANO / Horibe Associates",
+      "summary": "Situated on a mountainside in Hannan City, Osaka—where the mountains meet the sea—this project is a private vacation villa designed to maxim...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+      "publishedAt": "2026-11-28T21:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "id": "8d22254ec8f2",
       "title": "Jason Selvin Appointed Head of AI Design & Engineering at GE Vernova - https://hrtoday.in/",
@@ -51,21 +105,6 @@
       ]
     },
     {
-      "id": "acb35e145104",
-      "title": "Beyond CAD and BIM: How Synaps Is Rethinking Architectural Design with AI - Parametric Architecture",
-      "summary": "Beyond CAD and BIM: How Synaps Is Rethinking Architectural Design with AI &nbsp;&nbsp; Parametric Architecture",
-      "source": "Parametric Architecture",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oLWY2NHRTcEtYdWduMTBYV2U2X2tjVHdPU1dtdXNxcmNwSnZKOHR4SXBaTEw1aHd2TVdoWXFUVnVobGt5N0R1X3RhS0pXbDhaMDhOd2ZJb2dPRm5zS1lTRHpFeTlEWW8yNVBhbENyOHphWGI2ZVZidjNjMTY?oc=5",
-      "publishedAt": "2026-11-27T18:01:54.000Z",
-      "category": "生成式设计",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect",
-        "bim"
-      ]
-    },
-    {
       "id": "28e8c2c4538a",
       "title": "Fig Tree House / Estúdio Lava",
       "summary": "The construction of a residence at Praia da Figueira in Angra dos Reis faced the challenge of being built on a sloped terrain with dense Atl...",
@@ -105,6 +144,18 @@
       ]
     },
     {
+      "id": "71d11f1649fa",
+      "title": "AI-designed CPU Frostbite delivers 4.59 times performance per watt vs existing cores - 디지털투데이",
+      "summary": "AI-designed CPU Frostbite delivers 4.59 times performance per watt vs existing cores &nbsp;&nbsp; 디지털투데이",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnRvMVZCbFp3NjNIOUFDZUdRSGNobGwxQ2RjWVpQSnBwYWNrbXRadFFlQUhVTDhoS19jcEk4V2FCT3BIVGh1T1VKVkFmV3hvLVQ2TFZfU2xmOE0zZnFLOGpDTDB0UFAzbl9wMVJJUjBLTS1kTkluMjdYMnJGWTFtTFhRYVVyR2dlRHpKTmw1c2prN1FaRjZVS3JWY2h2WjhXRFIxMGhmWmh2aVRWeXp1NFEySG9YX3lqTTBtY0JqeUwzOHdqZzB0Zw?oc=5",
+      "publishedAt": "2026-11-27T07:50:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "id": "385c7f035548",
       "title": "Vertiv Advances 800 VDC Power Architectures to Support Growing AI Data Center Demands - Technuter",
       "summary": "Vertiv Advances 800 VDC Power Architectures to Support Growing AI Data Center Demands &nbsp;&nbsp; Technuter",
@@ -115,19 +166,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "a3a65d2fa8a6",
-      "title": "SHISHI Dates Cafe / Naqsh architectural & engineering consultancy",
-      "summary": "Located within the industrial fabric of Al Quoz, Dubai , SHI SHI brings together the worlds of production, retail, hospitality, and work wit...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189235/shishi-dates-cafe-naqsh-architectural-and-engineering-consultancy",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -159,26 +197,24 @@
       ]
     },
     {
+      "id": "30af2e89ef68",
+      "title": "FPGAs: Co-Processors of the Future for Edge AI? - Electronic Design",
+      "summary": "FPGAs: Co-Processors of the Future for Edge AI? &nbsp;&nbsp; Electronic Design",
+      "source": "Electronic Design",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdjRwelhmcjNpTnJ5dGk4TG1mNXJBMHl3cmlfNUVqOGZZNUlBTlFJUVliRmhTb1gxVlJQWGpHcGR0OGJTZ092RDY4ZnFMOUc3VEdHbjB6R09oUzdqa2piMjAwQlgwc29HT05UVmV5eHpoTi1WLTQ4RjI4ZXNJLTlqMzRUdGpUNzFDT091VG1kS3NDQjJ2OHZYR2VpQWJXaXRFOHZlcENGUEt5ZHdlbm0weE5LdElEWlhCakVldWlobjFHdlF6SjQtLWhUYnRmNHBHWHRDMl8zbzA?oc=5",
+      "publishedAt": "2026-11-25T21:02:35.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "id": "5d6a23bb0ec7",
       "title": "11 Myths About AI Architectures - Electronic Design",
       "summary": "11 Myths About AI Architectures &nbsp;&nbsp; Electronic Design",
       "source": "Electronic Design",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDFYa1JJVkpkOGRnTXB2aEdOdmhKMEQ1dlAwbjdUR3pFdlozTkFmMUVWNTRFTXJtRnFoVU9YZHhNXzBmS0k5LUNnUmd0UU52ZHpNOFd3ZjdBajBGcUxTMFAxbDdFRjlSUS1Md3NiZWlKekRGb0E0X2h2RVBxcWVPdnR5ejFBVU5QTUtpS2Z0WlcyaGtTY3FBdTVCamdwSzJhNG93Y2tHcUYxMWhyRkdIeVVvaWZHdlVEWnZhS0lzOW8wOXhq?oc=5",
       "publishedAt": "2026-11-25T19:01:23.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "26b8dceab7d2",
-      "title": "Tencent's Hy details its AI architecture and targets devices with 24 GB - Foro3D",
-      "summary": "Tencent's Hy details its AI architecture and targets devices with 24 GB &nbsp;&nbsp; Foro3D",
-      "source": "Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjAwdHhqR0o4eWx4TFlKZGVJMTRIdWhyOXZUcW1kbk1kRHhUV3ZjeVdmeVVZb2dtRU1Dak1aS1JXdlVya1J2OUljalRxbDVicjhKNnJlLUdHcHE3RElPV0cxTjloZmgxWnpTbEtWdHZxdm5PWVVVSG9od2ZzeDdoRUJ5US1YdnBtbm54Wi01aVlHUm9hMnphc1dJNHlYdDVkRlZWLUFHRlhQTjVQWUdGcQ?oc=5",
-      "publishedAt": "2026-11-25T00:46:00.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -261,19 +297,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "bc55829b3580",
-      "title": "Architect Labs says its AI agents designed Frostbite, a new CPU it claims has 4.59x the performance per watt - MLQ.ai",
-      "summary": "Architect Labs says its AI agents designed Frostbite, a new CPU it claims has 4.59x the performance per watt &nbsp;&nbsp; MLQ.ai",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUzBFbmtESWhzb3NiVU5zN3BxRkRmZlJHVjJsd0xFZzFHWmkwb0RZbUQ3Wno1ZzZWcVhRck41ZFhkOVFHYlQ4OGRpZC14OXFyMlpYZTdSNU9PMEpLN043N2hkazY3aXREOUx2RmNMWmhiY2NVNjBCWUQ3YXFMdU5mcEVCYXdQTXBlQ2NzWmJ3aFRYazU5X3ZMN2h2ZmpjWjF6dE1tN0VFaGZveEdJUVcwalhaZTBjbVkzclMxajcyZFBYZ0pFcFE?oc=5",
-      "publishedAt": "2026-11-22T13:50:03.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -371,19 +394,6 @@
       ]
     },
     {
-      "id": "0e62de2b9e8c",
-      "title": "OpenAI improves AMD GPUs by up to 14% with AI as Architect Labs unveils the Frostbite CPU - Pasquale Pillitteri",
-      "summary": "OpenAI improves AMD GPUs by up to 14% with AI as Architect Labs unveils the Frostbite CPU &nbsp;&nbsp; Pasquale Pillitteri",
-      "source": "Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcW92VXVuM0hXclNEbXVROUgwVENWSzNRNnk3YkliRDVTTFVvNHpfNEFNOTg1U3hZRFdoTk1URl9xbGlJalIwenNiaUpZeFdPMnFZN0JLNHpmeUlNeEpOalppZk1QZXkzdml0dnVYLVBJQVAycHFsS25rSURMbDh2dDBfZ1ZRaWNEZG1VYThB?oc=5",
-      "publishedAt": "2026-11-19T13:21:51.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
       "id": "c2d4459c72fd",
       "title": "Frostbite: An AI-Designed CPU Claims 4.59x Performance per Watt. What Is Verified? - explainx.ai",
       "summary": "Frostbite: An AI-Designed CPU Claims 4.59x Performance per Watt. What Is Verified? &nbsp;&nbsp; explainx.ai",
@@ -393,6 +403,19 @@
       "category": "研究",
       "tags": [
         "ai"
+      ]
+    },
+    {
+      "id": "0e62de2b9e8c",
+      "title": "OpenAI improves AMD GPUs by up to 14% with AI as Architect Labs unveils the Frostbite CPU - Pasquale Pillitteri",
+      "summary": "OpenAI improves AMD GPUs by up to 14% with AI as Architect Labs unveils the Frostbite CPU &nbsp;&nbsp; Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcW92VXVuM0hXclNEbXVROUgwVENWSzNRNnk3YkliRDVTTFVvNHpfNEFNOTg1U3hZRFdoTk1URl9xbGlJalIwenNiaUpZeFdPMnFZN0JLNHpmeUlNeEpOalppZk1QZXkzdml0dnVYLVBJQVAycHFsS25rSURMbDh2dDBfZ1ZRaWNEZG1VYThB?oc=5",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
       ]
     },
     {
@@ -436,42 +459,15 @@
       ]
     },
     {
-      "id": "33da87739434",
-      "title": "Daikin unveils D60-W cooling architecture for 60MW AI data centres - Data Centre Solutions",
-      "summary": "Daikin unveils D60-W cooling architecture for 60MW AI data centres &nbsp;&nbsp; Data Centre Solutions",
-      "source": "Data Centre Solutions",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1MwakdOZ01BelU5QkhzOGIwREhiQUFrcUZEdWhFOWZybTJ0eDFEUXVuMXBvNHNfb1pScVhFYnpZb0x4bk12ODJiT2pWZzFjR2MxWlZwMkEtQS1WLTNEV0ZLclZvUnNNbVJTQmdpUVlVSHAxRkM0TzZxaktQUXRfWElIMG5tTTZ2dFJDUzdZSDA1dE9fWVcwQnh4eHYwVVBwMDR4d3N6blAzUQ?oc=5",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "9f17ce257f68",
-      "title": "SPZAORA: Transforming Interior Design for Architects Through the Power of Artificial Intelligence - TheWire.in",
-      "summary": "SPZAORA: Transforming Interior Design for Architects Through the Power of Artificial Intelligence &nbsp;&nbsp; TheWire.in",
-      "source": "TheWire.in",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNall0UldscXpYVG5TTHBuLXM5cGdxeDdyY1ZUdURFeTVMcW5hcGlORFQxNnJYZkNWTGRPcGpScllTcHZVSWttUXo5eEFMYjY1WnpPaVBVVUIwU3VQdjNuMWNLSEdCQXdwNkZ0X3BTX0pfZFhRRmprT1Y1ZFpfdXAwRU1MTHRpclZ6WnkwOGp3VW1zVng3eXgtWjdCYlZzSHA5bC1pNTRWRGRiVW1CSlBzV19BY09QOTZQbHItdzJCR1FjcmMybTZfbEZlMjdQWnhzbFlocFN30gHWAUFVX3lxTE1qWXRSV2xxelhUblNMcG4tczlwZ3F4N3JjVlR1REV5NUxxbmFwaU5EVDE2clhmQ1ZMZE9walJyWVNwdlVJa21Rejl4QUxiNjVaek9pUFVVQjBTdVB2M24xY0tIR0JBd3A2RnRfcFNfSl9kWFFGamtPVjVkWl91cDBFTUxMdGlyVnpaeTA4andVbXNWeDd5eC1aN0JiVnNIcDlsLWk1NFZEZGJVbUJKUHNXX0FjT1A5NlBsci13MkJHUWNyYzJtNl9sRmUyN1BaeHNsWWhwU3c?oc=5",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "id": "c2f0ea25c959",
+      "title": "SPZAORA: Transforming Interior Design for Architects Through the Power of Artificial Intelligence - The Tribune",
+      "summary": "SPZAORA: Transforming Interior Design for Architects Through the Power of Artificial Intelligence &nbsp;&nbsp; The Tribune",
+      "source": "The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmRTUk1NRGZ5Q3RNZllPdmF2ekJGYTFKY2o4ZXVvcEpmMlltNEQ0aVliaFdoX1BRbnNLU0pjQjZmWVl2VjFiaEp6bUhtSHlRV25mUVYycXhmMG5jcE83NzM1Y0dVQkNZU2hKZzZBUkxlRkc1ekp2YnFvRjJRbVoyQ1JKamh2YlBtOGxpYmtoWGFreEgtZTQ0cW9hWW56VHA2YXdxdm9VVkUwRmJTTjg5eWFVU1JNZW5sUkNmS3B2NzNrNmVJZENUYjJaT2hZcElHMzNTV1VDb9IB2wFBVV95cUxQLXotYUJZWVVZLTFvR3BYVWpfYWhVaGw3VVl0c0VzNDMzRDM1MUlOSUh1SF96b21hdjdqWGNsSG51bnRWODF0dU5QZURCQ29SNzNhT0N0dmVHVWpwNG9PRkdPbGFOVWxGZzlyZmVhdk1TYmlEMk9IZGxJZHJSdGk0b0pJdlBJZFRzejYzeXUyZ05zdndvUTVzbjhzUEhxcUdLYlRTa3V4OXhfOWFqSG5Qa1pFTTh2VVQta0U1aDB0dXpoR3FDME1ZeHdIYjlEWlZPbHdlNlNBNU93YkE?oc=5",
+      "publishedAt": "2026-11-18T10:57:48.000Z",
       "category": "研究",
       "tags": [
         "artificial intelligence",
-        "architect"
-      ]
-    },
-    {
-      "id": "c836d5a9f36c",
-      "title": "Designing with Intelligence: AI, Nature, and the Responsibilities of Landscape Architects - American Society of Landscape Architects",
-      "summary": "Designing with Intelligence: AI, Nature, and the Responsibilities of Landscape Architects &nbsp;&nbsp; American Society of Landscape Archite...",
-      "source": "American Society of Landscape Architects",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX0xGVks0eFZJV1RHNEJuaVBxMnpQMnVwY181WmUxN2MxRGFEMzVtM2hSd3JWUl9HUmh5Q044cHdkOHg1MjYzYzRtVndNajNwY0ZjVUlGN1F2aEVwVkt3NkVEQ0tFelE3d2kzSFU2a2lNVGdmcmltNDlRUWd2RU1OLXBCY2wwbEJ0OEFwZkhfZGpNT2RobTRidG9Yd2tMQllXaE0wTGxWQVg0dmlCQ0NWTEJ2bDB1RXVTZVByWGticWpGdTlTSG1r?oc=5",
-      "publishedAt": "2026-11-17T23:10:34.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     }
