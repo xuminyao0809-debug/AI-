@@ -1,13 +1,27 @@
 {
-  "updatedAt": "2026-12-02T17:24:45.588Z",
+  "updatedAt": "2026-12-03T21:30:51.579Z",
   "items": [
     {
-      "id": "43a09bf31716",
-      "title": "Bethesda Residence / Desai Chia Architecture",
-      "summary": "The Bethesda Residence is set within an established suburban-urban hybrid neighborhood within easy walking distance to downtown Bethesda, Ma...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
-      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "id": "75b9d3e4fe65",
+      "title": "‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less - Fortune",
+      "summary": "‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less &nbsp;&nbsp; Fortune",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Q0JBWERuUDZuTWxUN3E3ekZUeGlWaDhoY2NaUEVLcmlDUjMxWmtRVlZheTRiQ3hRaXRzbElndTZXSHdub3JTdHpSdWtjQkdBSEVPSjZUOVlPWHNsa2ZvaTg4OF9qdS1vcjJtR3JGcVAzM2s?oc=5",
+      "publishedAt": "2026-12-03T16:41:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "d4d2b59fcd9f",
+      "title": "Beyond Modular: Reengineering the Physical Architecture of AI Infrastructure - Data Center Frontier",
+      "summary": "Beyond Modular: Reengineering the Physical Architecture of AI Infrastructure &nbsp;&nbsp; Data Center Frontier",
+      "source": "Data Center Frontier",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSm9YMkotOXZ1cEtCTjJQOHdJNkh3dXlGUXdtZkhQMXJER05XY01lM0F0ZTcxakxOYWJzb3pJYnZyeVpObFVpdWFQX2tjSFNsR2R2Y1RseUJ6enVtSTdsQWRQYjdKVU9VYm8tMlkweUxHaUE2Y0c5bWZmNEM0TV9ESzlHRG5nZ1JHcW01MF9pUC05ZEM2dnVCSzg3MHBRV2J5bWE5Wk9lUDF5dWU4T3kydmhHZ3R4eElJUHVCY2tZZ21CUncwX0VjOERoWmpnMWs?oc=5",
+      "publishedAt": "2026-12-03T15:10:41.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -16,12 +30,173 @@
       ]
     },
     {
-      "id": "0ad299355d9e",
-      "title": "DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents - 01net",
-      "summary": "DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents &nbsp;&nbsp;...",
-      "source": "01net",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNHZuWExIUUZNUWpucUtyZWdQTDlKd3NDclVPR0hVdkRpQXlScEpRVXlnLVhGRDlVSTM5Qnl2ZWZzTTdtS1QtZGRPUThoRXdLWFRwUG5iYzVuSWJCMTV2T3l0Sk1JdlZaTC1HOF9hRFcwM1FTc09hd0x1bVJ2UE1CQWpUbWdEaW8zclB1Z29ldk1oSWktWWFtZEFJTlJtaHoxYk4yYVY5UTRLVGRkS2lKdl9obG1RR21hMEtSSl9vVFUtdFJlU09hYVF6eW9PaHlhMFh2UldHM0txaFhjTGh1TWVRaw?oc=5",
-      "publishedAt": "2026-12-01T20:32:00.000Z",
+      "id": "bbec83608bbf",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics - The Decoder",
+      "summary": "Mistral AI applies language model architecture to vehicle crash physics &nbsp;&nbsp; The Decoder",
+      "source": "The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5",
+      "publishedAt": "2026-12-03T14:00:08.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "c7397bb7b6d5",
+      "title": "New Office Building Carbonera / Carlana Mezzalira Pentimalli",
+      "summary": "Architectural firm Carlana Mezzalira Pentimalli (carlanamezzalirapentimalli.com) has unveiled the new headquarters for Itagency, Faba, Maiki...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1026569/new-office-building-carbonera-carlana-mezzalira-pentimalli",
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architect",
+        "building"
+      ]
+    },
+    {
+      "id": "83b479d25c12",
+      "title": "The Long House + Grain Store / SOUP Architects",
+      "summary": "The Long Barn + Grain Store reinterprets the scale and language of traditional agricultural buildings to create a contemporary yet deeply co...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189271/the-long-house-plus-grain-store-soup-architects",
+      "publishedAt": "2026-12-03T10:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architect",
+        "building"
+      ]
+    },
+    {
+      "id": "310334404279",
+      "title": "Green, Low-Carbon, Circular: How Sustainability Language Shapes Architectural Imagination",
+      "summary": "For decades, environmental campaigns have shaped public awareness of sustainability, influencing how individuals and communities understand ...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189529/green-low-carbon-circular-how-sustainability-language-shapes-architectural-imagination",
+      "publishedAt": "2026-12-03T07:30:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "ead12b454fb3",
+      "title": "Whiteboard Sessions: Meet Sai Pavan Mandapaka Cybersecurity & Enterprise Security Architect - HackerNoon",
+      "summary": "Whiteboard Sessions: Meet Sai Pavan Mandapaka Cybersecurity & Enterprise Security Architect &nbsp;&nbsp; HackerNoon",
+      "source": "HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEt2cC1ZWE8wNU1SVnFEOEJTSXhPTHZSQzg3N3lLTDZqcUNtc2NLZTQyYzVNOUpxU1BlNTJVdVF0VjMtSmlXT1NJNk9ZM1lZQlg5Z0VwZ0VjRUdvYmI1YzQ1cm1ZQlJDR3J0SERTb0RXV1JFcmNhcklCSWQwX1E4Y2NRYi1SdTlVbkYtTzlpMTJEYWw5VGtxVkpjLTBWNVBOd2ljOHFQNFVzNDl4LVJuZjU0aWZyUQ?oc=5",
+      "publishedAt": "2026-12-03T06:56:14.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "adbc3d67b228",
+      "title": "Meet the Winners of ArchDaily’s Top Brands by Architects 2026",
+      "summary": "For nearly twenty years, we've told the story of architecture through its buildings. More than 5,500 projects are published on ArchDaily eve...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189586/meet-the-winners-of-archdailys-top-brands-by-architects-2026",
+      "publishedAt": "2026-12-03T06:45:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect",
+        "building"
+      ]
+    },
+    {
+      "id": "7a84cabca39c",
+      "title": "Bukhara Biennial’s 2027 Theme and EAST Architecture Studio’s Lee Observatory in Beirut: This Week’s Review",
+      "summary": "How can architecture respond to uncertainty while remaining attentive to the cultural and environmental contexts in which it takes shape? Th...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189694/bukhara-biennials-2027-theme-and-east-architecture-studios-lee-observatory-in-beirut-this-weeks-review",
+      "publishedAt": "2026-12-03T06:30:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "11ab2c700996",
+      "title": "House of Stepped Gardens / Spaces Architects@ka",
+      "summary": "Set on a heavily contoured site in Kochi , The House of Stepped Gardens is conceived as an extension of its natural terrain. Its design avoi...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189545/house-of-stepped-gardens-spaces-architects-at-ka",
+      "publishedAt": "2026-12-03T02:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "3b89e3d1a4e1",
+      "title": "Jeff Smith details AI coding tool failures on architectural constraints - TechGig",
+      "summary": "Jeff Smith details AI coding tool failures on architectural constraints &nbsp;&nbsp; TechGig",
+      "source": "TechGig",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFNveWw1MDdQdVNjTFBaU3JjUTJZZThJb0JvWTQ4ZjhhTG9uY0M5SElCNHJZTDY0U1hQUjQxaGtoN09tY2xkSGVxRkRJOG11UGh5QWZ6TzVQNTc3RFFCM2RtaGNxc1JRN0IwRVRYalhuVVFPSDZuY19NTjEtM2hIRklmR0MzMGtWQUtVX19MRGpMNTUyanhGRDBXT0pOaDFTV1ZaY2ZXZUdneG9TVWfSAbMBQVVfeXFMTUY0VHZxTlRvVU5RS3BVdUJERzNHWTRQaDVxMXlCVjViWTlReUY5MkQwSFNWWXZWMXhnVnRBdTlqa29SWWJhUW5JclBDdERhZy0zZEpvaG54NGlOYlJfb3paYnhDMUJ6LUdXOUdpYnktX3pBX3JyRHZKcnd3TEVuc3E5N1l4QVltNW4zbzZGd1c3LTBnZFBmOTBoYlZVN2Flcm9QWm9Eai1Nd0p0LU1IZjZpU0E?oc=5",
+      "publishedAt": "2026-12-02T23:29:26.000Z",
+      "category": "工具",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "0331aa40b628",
+      "title": "From Art Deco to AI: The Architectural Legacy of Pantone’s 2027 Color of the Year - Architect Magazine",
+      "summary": "From Art Deco to AI: The Architectural Legacy of Pantone’s 2027 Color of the Year &nbsp;&nbsp; Architect Magazine",
+      "source": "Architect Magazine",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMkVRQjJ5UGhWTERVOVVUN1RMamZxN1BTc21GbkZtT2ZxeVFlU2tINHVFa1FUeWMzb05oLXlsczRBNThsc3M5VEg5bngza0RVQnpmNHlmSHIzaTVBRzlmTXo5R0E1SkVwcFlMa2NoUl9sbkRuZDdaNGhQVEVMV3JZWm5FV0dhejZKbURiazd2NlpJYW53SzhTV2pyUTZ6NmVhelZzaXlmbTFfSkRlalY3UHVkak94NmxIZEd3NG1R?oc=5",
+      "publishedAt": "2026-12-02T19:41:39.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "cdac361a2d59",
+      "title": "Bowi Concept Hotel / L-ARA Arquitetura",
+      "summary": "The project draws one of its primary architectural references from the traditional barns ( pai&oacute;is ) of Minas Gerais farms, a form of ...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189455/bowi-concept-hotel-l-ara-arquitetura",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "4148769d1c2e",
+      "title": "Estoril 3 House / Fragmentos",
+      "summary": "At the eastern edge of Estoril , on a residential street that steps down, in terraces, toward Cascais bay, Fragmentos designed Estoril 3, a ...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "43a09bf31716",
+      "title": "Bethesda Residence / Desai Chia Architecture",
+      "summary": "The Bethesda Residence is set within an established suburban-urban hybrid neighborhood within easy walking distance to downtown Bethesda, Ma...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -72,12 +247,12 @@
       ]
     },
     {
-      "id": "3b2a8bb8fe0a",
-      "title": "GHA Joins cove, Pairing 40 Years of Florida Design Expertise with an AI-First Architecture Firm - StreetInsider",
-      "summary": "GHA Joins cove, Pairing 40 Years of Florida Design Expertise with an AI-First Architecture Firm &nbsp;&nbsp; StreetInsider",
-      "source": "StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUTE0QmxBeDRiNlM1UWJPOFJabDdXUHAxZl8zemgwYXBXWmxaSWJLYkpNMXpzMkQ3Y1p0YXZrclJxYWZOQVhjeHMtdHZSaG9ib1dBTmloWVNBNHdmZWpnT0pPbWszY1NNSVhERXZQMENaLUo2UHpFWlJHNmpYQUZTLTRITUpWRm5KZGlldjRyUUVUanNWLTlvYWRuWUVYZ194OTVZVjNHLTl5WWxudGVUVE5RNHBVUk50anNMbFlocjJqRVdmUmZhWTdlcjR2VS1JNHNWOGZ2U2dBSzhuOFBvSnBFWVRIVWM?oc=5",
-      "publishedAt": "2026-11-30T16:42:37.000Z",
+      "id": "4075d38a5d1e",
+      "title": "GHA Joins cove, Pairing 40 Years of Florida Design Expertise with an AI-First Architecture Firm - PR Newswire",
+      "summary": "GHA Joins cove, Pairing 40 Years of Florida Design Expertise with an AI-First Architecture Firm &nbsp;&nbsp; PR Newswire",
+      "source": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3BhaWM3eFJ0VjIxZTlxTlFvZFZkZVI2NHRoRk5wRzZxNTFheVlnTnUtUmpaU3Z5Z1NvM3NEeVFFWVVrSk1jOWU4ZHdpOWlPMTh1bUxJV0ZUQjhtVXA0Rl9tOXkyb1lMMTZGNWJjQ1dkNDFSMzctVGczOEpOX0kxQjBqalpGNGRhUDZ1OFhMMWxtYVF5TWVxUklTb01ab003OGNjdGhZaU9IRUNQalVBOHFsMUYyZGpzYXJfQUpRQy1KU0V0Rmhpdnp2Q2Rnd0VrNzZkX0N6OUlCUE5wOGRXNEdKalo?oc=5",
+      "publishedAt": "2026-11-30T16:37:00.000Z",
       "category": "案例",
       "tags": [
         "ai",
@@ -107,20 +282,6 @@
       "source": "Common Edge",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGdqRURfcFBoalNjSEV2QnlmOEY4ZlhLQ01TUzNnbGRDajFKc0F1QkJmSHByaUZiLUpYZEhlaEhWZmRQZWFVekRRM1p1ZDg2d3JZbGxoTDBlc0pLX25QT3FGYmZtTWtOME5MelI2SVk0UEx5cF90TG8wS1JzSmw4UDRyM3VnRUFCREoyc0MwN3ZKM1VTZXRadTZtZ3dNTEE?oc=5",
       "publishedAt": "2026-11-30T13:26:11.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "7f343766876c",
-      "title": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 10 - ArchDaily",
-      "summary": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 10 &nbsp;&nbsp; ArchDaily",
-      "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeEhvQnJjd0doX2xleXpaZmprN0Ftd01LSkFobFJzeERrYkZBclZpdmlxODVOWlFSNWxNbm0yNkpVdXFLVUsxZGRHT3F5ZjU5TTRhVG52SzRCTG5XSlpnMlAteWtnZGNRVzRsRnBoX3FJamFnUnk1TEF2NzA1RzZsQmhZT3F0RDJxSVEyQVdsWWxNa1ZoNHJfRV8yR3NBeHd6TmNOdWpYNzE3c1lOaTVlcnBPOHU0cjMzOVBhX3Z3dFFCc28tYXhKOVlCRzUwcnh3MFJDWDA0N1N5OGphVmtSWDNLcWFhSU1FcG5CdGMtZGFjMTBPcy1ZNXVVV2VVU3NYRFFQYnJVLXFqZTFhWjZj?oc=5",
-      "publishedAt": "2026-11-30T13:22:46.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -162,7 +323,7 @@
       "summary": "5 Critical Risks in Meta AI Content Moderation Push &nbsp;&nbsp; Parametric Architecture",
       "source": "Parametric Architecture",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fOTg2bUwxaTZkV3R0cnJnUmluNUE0UW16eFBCenV2UGx1bjhKWF9hLTlLZkZCek5lamRHMjBtREhiejc3LUZCN3htblFaMTdfQUYycngtZWpsV2NnLUpqcllhbkpubEplc2FEdFBfUDM0S3R1c0R1ZDhQdjYyemc?oc=5",
-      "publishedAt": "2026-11-30T13:03:52.000Z",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
       "category": "生成式设计",
       "tags": [
         "ai",
@@ -171,12 +332,12 @@
       ]
     },
     {
-      "id": "20ac4ad106e3",
-      "title": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 3 - ArchDaily",
-      "summary": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 3 &nbsp;&nbsp; ArchDaily",
+      "id": "5de10eb991cd",
+      "title": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 5 - ArchDaily",
+      "summary": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 5 &nbsp;&nbsp; ArchDaily",
       "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcmZrSXotcEIteElwbExudnloY1F0bm5FbFNfYTlSMkt0eGFzZXlMOGh0SUZsNHNGRGMwR21DWWNBV19TMjUwdWE0bGRfX281VFVSTWRCVGZnZV9YR2hWelRVMk1HcjVCS0g1V2NuR2tUS1ZKZnJsTnBwb0dJMC1EYXVYbWN5ZkY2NUhpaTFBVVdfV28zQVhoTlF3Y0V4bk5VTGQwRFozalJmSG0tMVA2eS1Ra2RMNlZBUGdoaGpRTDZZSG1zX1NiUnd1NnF6emFscnBtTEJnaFlPRUIwZWRiOC1wTmVxVHBITVVvOWpsT2FqSWdzZGpSd1lMMmdZcXFYYlJvUUVBWDFKeGozVHFn?oc=5",
-      "publishedAt": "2026-11-30T12:32:28.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYzBYVGdkdVpaZ3dQSU1TSjI2c2x5Mi1lcDI3XzhrWUFxQ1UwOWlaYm5SeV9tVmx2dXcwQUtfUVRTRjVDaXRFRHR3NXM5TERIN1c0NjFUN0xVSUJCMlVQOGhrZl8zVzdXNjFGUG5iVXF3NTJobWQ3WkFDWXZ5bXFzUUhua3R1WGJ6YnVvRWpseE0tOTRtV0RHZXlfZG1kYVZiUkpJRlZDTWNXZEZkYWpIYmQ4V0dnbWVJRW9wUlZRRlU4Y045Wk1uZWJqQkJOc2xXc1h6cHVtb2ZselVlOVlBNkx5cTR2UTFrVkl5YW1Qb2Fieno2cFd4aVN4Z2dMWng2OE1obnp1T1NiNG0zWHQ4?oc=5",
+      "publishedAt": "2026-11-30T12:32:27.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -185,11 +346,11 @@
       ]
     },
     {
-      "id": "3d5bc2e0aed6",
-      "title": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 4 - ArchDaily",
-      "summary": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 4 &nbsp;&nbsp; ArchDaily",
+      "id": "b862ac1b8d3e",
+      "title": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 1 - ArchDaily",
+      "summary": "Gallery of Textual Architecture: Designing with Words in the Age of AI - 1 &nbsp;&nbsp; ArchDaily",
       "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPODdvLUY3M285U2VHWDJFZTZ0c3lqZTIxWEZ5T0RyVWlvaDNPQ0xqVENxVFhYNUt3UFlpdE41U09HNk1wTk40Nk9pb3lVdVBFNTJydC16NWJxZ05vUkNUQWwyUW9nWWJsWHlGQko4TEw5Q2R5MWliUUo3Y0tRTGQwR1lGbjNUSm9xYllIRHB5bXE1YkhKWVBRTV9zRThEWTdER2JkOExKVU5lUWVyZ2picFB6RGVHLXRJbWNPZkZ4VkdmT1JtRGhScWVYYUtPR2JIblFmNHVYQVhIU2dOaTdZNHg4R1Y1QUxaak1jYTllcGZZZ3l0N3ZFc2VwZE1FVmNZWVg1LTdEWnUyREFSRkw0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdWlJUWtldFBMeEVaVGI5VkJ4N2I0UTQwOGlZMEFRTTBiMzBVclRvVWFxTi1XVTZSQWxEaU1TbUpVUkN0MURLbWxTc01lSnJnLWtGSzgyZVhlc0JBTGc0YTFmUUZJdWxRVDE3MjlKYWNtS0p6UkNFRlBDcG55bU0tY0tNNmxtVUNWU1dBbGlYMFZlTWhqYVcta1p3ZFVZZzJfdWRsMVhwZnNSbHZlTjRMOU5RcGY2RzA4R3VmUXpCbENzWXExVE5kS0RQaGlDSkVPRlh1X3JKRjhTZTdNQ2xmRlNNa2ZiUzNWU3h1V1JaNEIxNjRSendYWTdwendKN0dYZG5zZUxUWFFDSG9xaTcw?oc=5",
       "publishedAt": "2026-11-30T12:32:27.000Z",
       "category": "研究",
       "tags": [
@@ -264,34 +425,6 @@
       ]
     },
     {
-      "id": "385c7f035548",
-      "title": "Vertiv Advances 800 VDC Power Architectures to Support Growing AI Data Center Demands - Technuter",
-      "summary": "Vertiv Advances 800 VDC Power Architectures to Support Growing AI Data Center Demands &nbsp;&nbsp; Technuter",
-      "source": "Technuter",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazA4RXk2TURVaGswSzZHVEhRRkpwaFJRUUs2WnVRSFdicWZHSUtWanp1c0txY3hoUFZIbzB6UzdHVm80RjRCMzJ5Zm5rUTF1YWtqV2NTa2xCUnYtMGRaQ2VRZFFKRHBIX3l2MEJHU2pOY29UMlI1UUFTbVJMbFUyZmZoeGFDOW9Udnh1YmtYUVlEVzVFVkM1TEVsSXlGUldDUVpBTGY3Tm13MVQyRmRYa2RDQ3YxQ011Znp5Q0JVb1Z6TURTeXBNdm1nSzRseEl1NXc?oc=5",
-      "publishedAt": "2026-11-27T06:28:24.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "9a6b5da734eb",
-      "title": "Carlo Ratti and AI assistant to curate Seoul Biennale of Architecture and Urbanism 2027 - Dezeen",
-      "summary": "Carlo Ratti and AI assistant to curate Seoul Biennale of Architecture and Urbanism 2027 &nbsp;&nbsp; Dezeen",
-      "source": "Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZnExbWFPUG9FaUxrNkNRaFQyWmNGNzJLbVJLai1LRUw3SXFQbkt6Vi1JUHdZenNITUI2NndLcEN6aFRFUnpLMG05cWszSkNRZFdiaTEtT0F1ZE1oajlKYWZYc1hHTWJTMHNTWkln?oc=5",
-      "publishedAt": "2026-11-26T10:30:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "6d308ecbffe6",
       "title": "Gansam Puts AI to Work With Design Data From 105 Projects, Wins Vision Award at BIM Awards 2026 - 코리아스타트업포스트",
       "summary": "Gansam Puts AI to Work With Design Data From 105 Projects, Wins Vision Award at BIM Awards 2026 &nbsp;&nbsp; 코리아스타트업포스트",
@@ -354,138 +487,6 @@
       "category": "研究",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "id": "8b761d02920f",
-      "title": "Architect Labs' AI-Designed Frostbite Claims 4.59x Gain - Times Of AI",
-      "summary": "Architect Labs' AI-Designed Frostbite Claims 4.59x Gain &nbsp;&nbsp; Times Of AI",
-      "source": "Times Of AI",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZSW1rV1ZualAwSE1qemlLMEREU3c2U3ZKc2NYeElQSTBkSzNYWjR1Y090dFdNdVV6UER3YW5INEl5bVpjSnI0QVdUTEctVlFrNnEtcVZSWV80cldjV3lhOGxzRE5uUDZHcHVNTm1iM1dYSnN1Z1drMU10VlI?oc=5",
-      "publishedAt": "2026-11-24T10:33:13.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "b6e11f616102",
-      "title": "AI Nucleus at Technopolis Thermi, Thessaloniki, Greece - e-architect",
-      "summary": "AI Nucleus at Technopolis Thermi, Thessaloniki, Greece &nbsp;&nbsp; e-architect",
-      "source": "e-architect",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY2ozNVJNWTk0VVNoTWExSkdyaXNRUVg2WnhHN0p5OENsdmpwc2ZpLXliNnpEU3Y2dW5xd25QZHN2MUc1cnhqMjQ2WTdyaUswRm1LblVnU3RITk13eC1YcEhBYTBKODVSU2xfaGIwdkpCblJzbzF3dUlRUXl3MVVwZEJ0RQ?oc=5",
-      "publishedAt": "2026-11-24T02:51:01.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "d65f5c4bc47e",
-      "title": "AI Designed a Radically New CPU That Could Be 4.6 Times More Efficient Than Conventional Chips - ZME Science",
-      "summary": "AI Designed a Radically New CPU That Could Be 4.6 Times More Efficient Than Conventional Chips &nbsp;&nbsp; ZME Science",
-      "source": "ZME Science",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyVXE1bUg1OHdhQXNMdUZ1cTlHdUtibnczdHIyTDJiVFBGeEkyRGJDVzFJVUZzWThwZWR1bWxsbHpGWXBsWFhYV3lUM19oOW1LYzZSVmRZZjRYTmIxUFYzdGlvb2EtN1loV1Z4Ng?oc=5",
-      "publishedAt": "2026-11-23T20:37:59.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "53f49e8b5e29",
-      "title": "Are AI Design Visualizers Selling Us on Slop? - Architectural Digest",
-      "summary": "Are AI Design Visualizers Selling Us on Slop? &nbsp;&nbsp; Architectural Digest",
-      "source": "Architectural Digest",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ25HRVVQbWpfLWg4TEI2TGhtQk52MnlxSGhCU2pveGw2SmQ2X3JRNWJ2ZF9HVW5kSVZSVkJHTzNja25GejhOanJtcXVFUE1ZQTZGbm1IT3E2SGlLTVBLTVJqWnMzbVd1S3NOZlBLY0ljQUxMaTBWMm9ONzZiNlkzNGdoX0hwWVBjTm1oOGxTRQ?oc=5",
-      "publishedAt": "2026-11-23T15:37:08.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "10696900ae38",
-      "title": "Architect Labs Says AI Agents Designed a CPU From Scratch, Claiming 4.59x the Power Efficiency of a Conventional Core - BigGo Finance",
-      "summary": "Architect Labs Says AI Agents Designed a CPU From Scratch, Claiming 4.59x the Power Efficiency of a Conventional Core &nbsp;&nbsp; BigGo Fin...",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4b2ctdGE2TWdOQ0VLWTBPMzZTNWttNkEzbnk1RWVva1BodzJoVmhUbDNqV0VScEt3elNQR0lOTFBLYzNQOFBESkZXUW5LaUJoOU5wdUI1LXZhVjhQSjlhY3VGTjZvZUpTdG5fdDNZWmhpT01WMEE?oc=5",
-      "publishedAt": "2026-11-23T14:55:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "e15d957b5c32",
-      "title": "AI agents design new CPU architecture that's 4x more efficient than a conventional core, startup claims - TechSpot",
-      "summary": "AI agents design new CPU architecture that's 4x more efficient than a conventional core, startup claims &nbsp;&nbsp; TechSpot",
-      "source": "TechSpot",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2NKbGNjWkFWQm4xc2Q1ZGlSeVFkel9Vc2YwcFcwT1dzSVdMT0RiYlZyUmtNNGxUM29oNVo2d1FTLUMteHBVeDhBZTIxcWVCZ1hGc2VwTkhxal9LM2w5VFNWdHJSMkQ2U0RtT3hXa0J2S2c0dmVISlZ0MDFOY2ZvTE5pb0ZoWmVXWHE1c3NISkE?oc=5",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "5cb4c5837e94",
-      "title": "Frostbite CPU Was Designed End to End by AI Agents, and Architect Labs Claims 4.59x the Perf/W of an In-Order Core - Hardware Busters",
-      "summary": "Frostbite CPU Was Designed End to End by AI Agents, and Architect Labs Claims 4.59x the Perf/W of an In-Order Core &nbsp;&nbsp; Hardware Bus...",
-      "source": "Hardware Busters",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWkJLdkU4eUtaSW0wSjVfVllDZTVwak9WYVNJbEtnMWpXX1g0U1EzZmlRZ3A0N0RfVUVSaFRUeGV5MTA3OEdNbEJIVHUzbEVMWkczU3VvdmJHM29FSWptTFlRMk5lQlpTMjU1M1dRTjdCaFZuRFN0U1AzOE1Wa0kxTDgyX2xYRWpkSWM0RGxSUmlfdlc5LUR6d3ZlRWRWNjlDdEktOEVEU01kTVRRcUdhU0xUSzhHa2FNbm9qWFBGOEExWFZsRkRnWlFUaW9nN0s4UGJKUkZ1VGs?oc=5",
-      "publishedAt": "2026-11-22T13:10:16.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "509b11a968fb",
-      "title": "AI agents design an entirely new CPU architecture from scratch, startup claims — Frostbite posts 4.59x the performance per watt of an in-order core in pre-silicon tests - Tom's Hardware",
-      "summary": "AI agents design an entirely new CPU architecture from scratch, startup claims — Frostbite posts 4.59x the performance per watt of an in-ord...",
-      "source": "Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNWWJFNWVqemZoM0VmWnp2ZEVzb1FybXpvaWNOcHhzV3E5dlJSdGlWdk1Gang3TC1HQTRTLU1WYVN2ZzRiZmxoajJUTnRvUldrRG56XzNMMTFmS25nMXo5S0RSQVZUb05jSmJnYnVSdGpheTRrUktoTGdWVG50N3laSkN6Y2FZQ28wZG5UYWM3QmpqQ0RaMEg1R19UVmY3QnBIczdnUlZJbVdjb296cnlaWmR1bHF1ekM0NUhERTR3TEU2dnl4WDQ2T1Z1dW53aVE4T2NCbHZyNzBuUE9xWHV0RkVORzR1MjNpcEs5Z2xYNFVYNVFUTG1oNm4zbnFfU0dvcHhNREkwVndRTmdLX2pMdWZtdVYzbnNlSVZ0SHdKSkhhRHo3V2lGZHNLLWR2bGxZZDdNeG0wcmpWQVRkRTZ1ekcydXJoZw?oc=5",
-      "publishedAt": "2026-11-22T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "932ebd906310",
-      "title": "Huawei Details UnifiedBus Interconnect and Peerium Architecture for Million-Chip AI Clusters - CASRAI",
-      "summary": "Huawei Details UnifiedBus Interconnect and Peerium Architecture for Million-Chip AI Clusters &nbsp;&nbsp; CASRAI",
-      "source": "CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbk40WU1tSUhjcUN1UVlTRjVzMVdIQ0pUSWZjbnhnS1k5TUtiU3UwMWNVYVFGdFZmQzVqZGxfUlZOQnp3ZTBfSC04T1VaNGRaQXhzY2YwOVRjMklIdUhWS3dQYVVZcEFhZFFZNThrRURUcGEzVEExN3czUEhROWtSVHZyV3N2cl9QM3Aw?oc=5",
-      "publishedAt": "2026-11-22T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "10d2ec3a3b43",
-      "title": "Generative Architectural Models Require Symbolic Rules to Reproduce Historical Classical Orders - Bioengineer.org",
-      "summary": "Generative Architectural Models Require Symbolic Rules to Reproduce Historical Classical Orders &nbsp;&nbsp; Bioengineer.org",
-      "source": "Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWQzWWlxNU5hb0ZFRGp3VDUtbFNWODBOUkVxMGRUYU9ESlU1d3NSWGFFYmtIZXUwOFVuV2pERE0xREU5QUxqWVJoQkZYSmhpT21jTzB1c1RNQ2lPU0F5RXB6T3poVS1pUGRhNlEyc050c2lWMTZMVmxVb3NRTG9PaTZGdktHQnpvTDR0TjY2ZV9Dd2hmOUJGWHprb29PZmlpZEMySG5yTndWRjQtSkhwYzROSDdFNnRGOWFrSg?oc=5",
-      "publishedAt": "2026-11-21T00:41:08.000Z",
-      "category": "生成式设计",
-      "tags": [
-        "generative",
-        "architect"
       ]
     }
   ]
