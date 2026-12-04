@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:30:51.579Z",
+  "updatedAt": "2026-12-04T11:01:13.316Z",
   "items": [
     {
       "id": "75b9d3e4fe65",
@@ -140,12 +140,12 @@
       ]
     },
     {
-      "id": "3b89e3d1a4e1",
+      "id": "f8b13c32cdaf",
       "title": "Jeff Smith details AI coding tool failures on architectural constraints - TechGig",
       "summary": "Jeff Smith details AI coding tool failures on architectural constraints &nbsp;&nbsp; TechGig",
       "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFNveWw1MDdQdVNjTFBaU3JjUTJZZThJb0JvWTQ4ZjhhTG9uY0M5SElCNHJZTDY0U1hQUjQxaGtoN09tY2xkSGVxRkRJOG11UGh5QWZ6TzVQNTc3RFFCM2RtaGNxc1JRN0IwRVRYalhuVVFPSDZuY19NTjEtM2hIRklmR0MzMGtWQUtVX19MRGpMNTUyanhGRDBXT0pOaDFTV1ZaY2ZXZUdneG9TVWfSAbMBQVVfeXFMTUY0VHZxTlRvVU5RS3BVdUJERzNHWTRQaDVxMXlCVjViWTlReUY5MkQwSFNWWXZWMXhnVnRBdTlqa29SWWJhUW5JclBDdERhZy0zZEpvaG54NGlOYlJfb3paYnhDMUJ6LUdXOUdpYnktX3pBX3JyRHZKcnd3TEVuc3E5N1l4QVltNW4zbzZGd1c3LTBnZFBmOTBoYlZVN2Flcm9QWm9Eai1Nd0p0LU1IZjZpU0E?oc=5",
-      "publishedAt": "2026-12-02T23:29:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0NJUkZHWnBNRGdlM2NzcUp5YUFHVFY1a2drWl9OMEFjeGhKaGQtemtQNWhJVldNWE5iSDdXOGk4a2lVTjJsTzRtVF9SbUdOU3lsaThWaTdSMjVOeTlLYUxTU3N1ZFQycGlaalBJSVRGWFh5T0VzR09zNnlsQUY1dFRUeFpxWGRLc0dzOHNmcFd6NGl6RlRRaTZwM2ZzUjdQMFRQOEg5RzhMRHNwa2tKeEJJZUFjV0lBT2hsMTZwYk53aThwUFpQaGdLUlpSa21PSFpYRFJMNXBZVU92ZnNpcjdEaXR6b1RfTlHSAbMBQVVfeXFMTUY0VHZxTlRvVU5RS3BVdUJERzNHWTRQaDVxMXlCVjViWTlReUY5MkQwSFNWWXZWMXhnVnRBdTlqa29SWWJhUW5JclBDdERhZy0zZEpvaG54NGlOYlJfb3paYnhDMUJ6LUdXOUdpYnktX3pBX3JyRHZKcnd3TEVuc3E5N1l4QVltNW4zbzZGd1c3LTBnZFBmOTBoYlZVN2Flcm9QWm9Eai1Nd0p0LU1IZjZpU0E?oc=5",
+      "publishedAt": "2026-12-02T23:39:52.000Z",
       "category": "工具",
       "tags": [
         "ai",
@@ -175,32 +175,6 @@
       "category": "案例",
       "tags": [
         "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "4148769d1c2e",
-      "title": "Estoril 3 House / Fragmentos",
-      "summary": "At the eastern edge of Estoril , on a residential street that steps down, in terraces, toward Cascais bay, Fragmentos designed Estoril 3, a ...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "43a09bf31716",
-      "title": "Bethesda Residence / Desai Chia Architecture",
-      "summary": "The Bethesda Residence is set within an established suburban-urban hybrid neighborhood within easy walking distance to downtown Bethesda, Ma...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
-      "publishedAt": "2026-12-02T12:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
         "architect"
       ]
     },
@@ -388,19 +362,6 @@
       ]
     },
     {
-      "id": "28e177b7486d",
-      "title": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency - Bioengineer.org",
-      "summary": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency &nbsp;&nbsp; Bioengineer.org",
-      "source": "Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlBwQm5MX1FBRGdWTTd3UGpDaXFXeWI3QzhmQU5VMHdFSVFLV25yVlZoY1ZDVzVnMWUyVXdSM0xHcDVTaFh4ckU4OUt6LVF4N1NmR2dOQnFfU2I1RUVxbVhYcFBDU2h1OTBCYmh5dDcweWlfMURlczliSzNZc2NCdVhjQ0E4Qk5YVjlWbnhJbXZRRTFEUDU5WmFYWHpkS21VT1ktWFlIWC1oeHpwUUM2U1V1MV9HVzJ5V2xhelo1OU1mUQ?oc=5",
-      "publishedAt": "2026-11-29T06:30:35.000Z",
-      "category": "生成式设计",
-      "tags": [
-        "ai",
-        "generative"
-      ]
-    },
-    {
       "id": "8d22254ec8f2",
       "title": "Jason Selvin Appointed Head of AI Design & Engineering at GE Vernova - https://hrtoday.in/",
       "summary": "Jason Selvin Appointed Head of AI Design & Engineering at GE Vernova &nbsp;&nbsp; https://hrtoday.in/",
@@ -413,6 +374,20 @@
       ]
     },
     {
+      "id": "3943e4d445c0",
+      "title": "Researchers Unveil Stable Gated DeltaNet-2 AI Architecture - Wisevoter",
+      "summary": "Researchers Unveil Stable Gated DeltaNet-2 AI Architecture &nbsp;&nbsp; Wisevoter",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXhjOG9KQk9sd1FCY0ctejVqX2VQTmNaU0Vfb1FJMXFEV2VpbXVfd0ZHSGhlbi1UOVhUdUxpTU5jN29idUYzTWszb1dlQTlpR04tRV9yVVc2ZDBkbTYwNENYbW1sOEROOTRnLUJpVEw5b2dUd3pvbU5nUVVFa05CTHBKLUk?oc=5",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
       "id": "71d11f1649fa",
       "title": "AI-designed CPU Frostbite delivers 4.59 times performance per watt vs existing cores - 디지털투데이",
       "summary": "AI-designed CPU Frostbite delivers 4.59 times performance per watt vs existing cores &nbsp;&nbsp; 디지털투데이",
@@ -422,6 +397,20 @@
       "category": "研究",
       "tags": [
         "ai"
+      ]
+    },
+    {
+      "id": "9a6b5da734eb",
+      "title": "Carlo Ratti and AI assistant to curate Seoul Biennale of Architecture and Urbanism 2027 - Dezeen",
+      "summary": "Carlo Ratti and AI assistant to curate Seoul Biennale of Architecture and Urbanism 2027 &nbsp;&nbsp; Dezeen",
+      "source": "Dezeen",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZnExbWFPUG9FaUxrNkNRaFQyWmNGNzJLbVJLai1LRUw3SXFQbkt6Vi1JUHdZenNITUI2NndLcEN6aFRFUnpLMG05cWszSkNRZFdiaTEtT0F1ZE1oajlKYWZYc1hHTWJTMHNTWkln?oc=5",
+      "publishedAt": "2026-11-26T10:30:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
       ]
     },
     {
@@ -487,6 +476,19 @@
       "category": "研究",
       "tags": [
         "ai"
+      ]
+    },
+    {
+      "id": "8b761d02920f",
+      "title": "Architect Labs' AI-Designed Frostbite Claims 4.59x Gain - Times Of AI",
+      "summary": "Architect Labs' AI-Designed Frostbite Claims 4.59x Gain &nbsp;&nbsp; Times Of AI",
+      "source": "Times Of AI",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZSW1rV1ZualAwSE1qemlLMEREU3c2U3ZKc2NYeElQSTBkSzNYWjR1Y090dFdNdVV6UER3YW5INEl5bVpjSnI0QVdUTEctVlFrNnEtcVZSWV80cldjV3lhOGxzRE5uUDZHcHVNTm1iM1dYSnN1Z1drMU10VlI?oc=5",
+      "publishedAt": "2026-11-24T10:33:13.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
       ]
     }
   ]
