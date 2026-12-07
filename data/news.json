@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-06T03:11:32.090Z",
+  "updatedAt": "2026-12-07T03:24:00.697Z",
   "items": [
+    {
+      "id": "83694da33b7b",
+      "title": "Fysika — Within the Earth / Alexandre Pavlidis Architect",
+      "summary": "Fysika is a subterranean house on the island of Sifnos that replaces an existing stone retaining wall to disappear into the island's agricul...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1187774/fysika-within-the-earth-alexandre-pavlidis-architect",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "39b59cdb4e7a",
+      "title": "Designing for Maintenance: The Long Life of Buildings After Completion",
+      "summary": "Architectural photography often presents buildings shortly after completion, with clean surfaces and carefully composed views. These images ...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189001/designing-for-maintenance-the-long-life-of-buildings-after-completion",
+      "publishedAt": "2026-12-06T07:30:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architect",
+        "building"
+      ]
+    },
+    {
+      "id": "f16e3320648b",
+      "title": "Claude AI and the Remarkable Evolution of Design - Parametric Architecture",
+      "summary": "Claude AI and the Remarkable Evolution of Design &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZ2lxVURteDhKZk5JNFcxVXkyaUJ4WmRJSW9ZQVpfSnZNb1hZZUVmWTUyaGhJM1ZKWlhoTFZyVVd3YXcxRVlWRHFqc2dFQWN3NV9Ic0p6bU9od2tKRmlsQ092N19tUHZBbEpiTXpLOWdIb1dVMkx4MnFNUkRoaVU?oc=5",
+      "publishedAt": "2026-12-06T07:00:00.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "00ea55ec40ad",
+      "title": "IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters - NewsAffinity",
+      "summary": "IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters &nbsp;&nbsp; NewsAffinity",
+      "source": "NewsAffinity",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzFFeTRiODhyQURCSVJxbmRQcnNKclliM2hEQUhMVHR4TkV5OEtVNlB4Mkg5M05WblZ1TzlSaEg2ZFFPVmpRY3ZwN1pEOUxNYnUwX0tWVG90Umxtc1NtVXJZVUswZ3JVd1d3eF9NbDhxZkJveXFkNkNUcWNDcUdYWVY2Z0hlZVROQkI5YVZiZGIwdXpJN1o3MUF0YXdVbVdjTWw2V1RB?oc=5",
+      "publishedAt": "2026-12-05T21:05:35.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
     {
       "id": "1a6df425318d",
       "title": "Your Personal Agent Has Arrived: OpenAI Dots Reach Users Worldwide - Parametric Architecture",
@@ -44,20 +99,6 @@
       ]
     },
     {
-      "id": "0324e13547b8",
-      "title": "IBM Open-Sources CoFrNets Architecture for Leaner AI Training - TOKENPOST",
-      "summary": "IBM Open-Sources CoFrNets Architecture for Leaner AI Training &nbsp;&nbsp; TOKENPOST",
-      "source": "TOKENPOST",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wRjV0VjBiNVVBbW5ZeVhMUkJvdnhFbkJKWGlNQmlRNURfa180b3MxM2FBd1doQTh6eDFvTXhWSXFpQVd0WDNsSHViSENjcFdwNGEtMzRrU0pKV0U?oc=5",
-      "publishedAt": "2026-12-04T19:07:08.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "dc7b8872d5ce",
       "title": "The Art of Discovery: How Creative Practices Can Expand Architectural Imagination - ArchDaily",
       "summary": "The Art of Discovery: How Creative Practices Can Expand Architectural Imagination &nbsp;&nbsp; ArchDaily",
@@ -71,30 +112,15 @@
       ]
     },
     {
-      "id": "cc2da1f20040",
-      "title": "Al Fahidi Fort Museum / TheLoveTriangle + ATELIER BRÜCKNER",
-      "summary": "Approximated to have been built in 1787 on the edge of Dubai Creek, Al Fahidi Fort is Dubai's oldest standing building and, since 1971, the ...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189655/al-fahidi-fort-museum-thelovetriangle-plus-atelier-bruckner",
-      "publishedAt": "2026-12-04T07:00:00.000Z",
-      "category": "案例",
+      "id": "12e38f168314",
+      "title": "DDN Details Infinia’s Role in NVIDIA’s Reference Design for AI Agents - HPCwire",
+      "summary": "DDN Details Infinia’s Role in NVIDIA’s Reference Design for AI Agents &nbsp;&nbsp; HPCwire",
+      "source": "HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWnpKYm0tWDc5SVhaY2RmbTNsRGl1YmhmV1ctLTgtMnFLUTNqbmRwZmhPeTJpY2gtekt5T0o5eTRxczl5bDVrMGFfUlJ6VXhtVjE1ek9TWWhhYk5VZ05hS1F5aFFSeGlyNGc5dGJZTnN1d3h4bnZCTnl1Y0EwTEtJakRFX2gwUEJOeERwOXRHNnJFRWZNWDNFcXBVaWRlMzJMUVFJcDZWcE1QaW5BMHBBTTA1UzI5NW5w?oc=5",
+      "publishedAt": "2026-12-03T16:47:43.000Z",
+      "category": "研究",
       "tags": [
-        "ai",
-        "building"
-      ]
-    },
-    {
-      "id": "e99ca9fa131b",
-      "title": "The Importance of Materials Innovation for Sustainable Construction",
-      "summary": "At the 2025 Venice Architecture Biennale, Alejandro Aravena and his team at ELEMENTAL presented the Basic Services Unit , a full-scale housi...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189756/the-importance-of-materials-innovation-for-sustainable-construction",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "category": "BIM / AEC",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
+        "ai"
       ]
     },
     {
@@ -167,12 +193,12 @@
       ]
     },
     {
-      "id": "f8b13c32cdaf",
+      "id": "3b89e3d1a4e1",
       "title": "Jeff Smith details AI coding tool failures on architectural constraints - TechGig",
       "summary": "Jeff Smith details AI coding tool failures on architectural constraints &nbsp;&nbsp; TechGig",
       "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0NJUkZHWnBNRGdlM2NzcUp5YUFHVFY1a2drWl9OMEFjeGhKaGQtemtQNWhJVldNWE5iSDdXOGk4a2lVTjJsTzRtVF9SbUdOU3lsaThWaTdSMjVOeTlLYUxTU3N1ZFQycGlaalBJSVRGWFh5T0VzR09zNnlsQUY1dFRUeFpxWGRLc0dzOHNmcFd6NGl6RlRRaTZwM2ZzUjdQMFRQOEg5RzhMRHNwa2tKeEJJZUFjV0lBT2hsMTZwYk53aThwUFpQaGdLUlpSa21PSFpYRFJMNXBZVU92ZnNpcjdEaXR6b1RfTlHSAbMBQVVfeXFMTUY0VHZxTlRvVU5RS3BVdUJERzNHWTRQaDVxMXlCVjViWTlReUY5MkQwSFNWWXZWMXhnVnRBdTlqa29SWWJhUW5JclBDdERhZy0zZEpvaG54NGlOYlJfb3paYnhDMUJ6LUdXOUdpYnktX3pBX3JyRHZKcnd3TEVuc3E5N1l4QVltNW4zbzZGd1c3LTBnZFBmOTBoYlZVN2Flcm9QWm9Eai1Nd0p0LU1IZjZpU0E?oc=5",
-      "publishedAt": "2026-12-02T23:39:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFNveWw1MDdQdVNjTFBaU3JjUTJZZThJb0JvWTQ4ZjhhTG9uY0M5SElCNHJZTDY0U1hQUjQxaGtoN09tY2xkSGVxRkRJOG11UGh5QWZ6TzVQNTc3RFFCM2RtaGNxc1JRN0IwRVRYalhuVVFPSDZuY19NTjEtM2hIRklmR0MzMGtWQUtVX19MRGpMNTUyanhGRDBXT0pOaDFTV1ZaY2ZXZUdneG9TVWfSAbMBQVVfeXFMTUY0VHZxTlRvVU5RS3BVdUJERzNHWTRQaDVxMXlCVjViWTlReUY5MkQwSFNWWXZWMXhnVnRBdTlqa29SWWJhUW5JclBDdERhZy0zZEpvaG54NGlOYlJfb3paYnhDMUJ6LUdXOUdpYnktX3pBX3JyRHZKcnd3TEVuc3E5N1l4QVltNW4zbzZGd1c3LTBnZFBmOTBoYlZVN2Flcm9QWm9Eai1Nd0p0LU1IZjZpU0E?oc=5",
+      "publishedAt": "2026-12-03T03:14:50.000Z",
       "category": "工具",
       "tags": [
         "ai",
@@ -193,17 +219,29 @@
       ]
     },
     {
-      "id": "d21027a29792",
-      "title": "DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents - Business Wire",
-      "summary": "DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents &nbsp;&nbsp;...",
-      "source": "Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ1FuU2ZwMmFzc3dISTlzSUlzc0FXWmptaTNwUHhxQTlKMzlYbUM0TU1NVTFtc0t6UjJ2R0lGZ2Fya2ptNW0xdmhjQjlyTjh1cU9EM3JHVnR3THk2cjVzRVJTYXFETC1WOHhvUE9FTlEwbGt0VmNJQTVTZlhhd0M5d09SemJLYWJtYjZyUlR3ZzVmRTJOYmFEbGRRZERWMDNsYWpUYl90aVdoZVVCU21lOTA2MENfVThmTjZlMVhvek9hSUpOSVZwSW02eEo1VVJKVFdkdGdjX0dXaXFmVDFsck5JX0o4QV9KOTRDdDQzZDdiY1JkMGhKc1U3SDNJUjNxcUVoTEd5bUVGak5Xb3p0c0F3?oc=5",
-      "publishedAt": "2026-12-01T17:32:00.000Z",
+      "id": "17e8e5f1e260",
+      "title": "A flexible architecture that allows AI Factories to adopt two-phase liquid cooling without rework - Johnson Controls",
+      "summary": "A flexible architecture that allows AI Factories to adopt two-phase liquid cooling without rework &nbsp;&nbsp; Johnson Controls",
+      "source": "Johnson Controls",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFZ2Z3ZILUN0clltbEx1bkttR2tfVnJudXZ3VDJXZ0IyLUlNZGhVVzFpSzhpVExhS0lxc2JxSlRZbVBtb1J2WW1icXdtaU4tTW0tMzdHcWtXU2VHSVlIYmVLcUpzZ0duU0xIQ1pqWTh3clNZaEVNUVNzcHdZWllvSTQ1MDNya2RKakpna0RBSDBYcWtndXAwRmJ2eERlcGFMMzRudGhSeS1FOXdCdVNISWlFUldYMXg3eVVuWDNEMEVhbnl5TGZRdU5zYmxUSFEwWWVzZHJ0cXR1RFc2OW1keVNDZWNTd05KamFnUXJvZnZxblpXWU5oVS1B?oc=5",
+      "publishedAt": "2026-12-01T23:21:59.000Z",
       "category": "研究",
       "tags": [
         "ai",
         "architecture",
         "architect"
+      ]
+    },
+    {
+      "id": "cd1f4a626835",
+      "title": "Nepal-Born Entrepreneur Aaditya Subedi, 19, Named to Forbes’ 2027 30 Under 30 for AI Chip Design - NepYork",
+      "summary": "Nepal-Born Entrepreneur Aaditya Subedi, 19, Named to Forbes’ 2027 30 Under 30 for AI Chip Design &nbsp;&nbsp; NepYork",
+      "source": "NepYork",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkRLZmluUW9QOGlzd0xSbW9fal9LZGNiblhlYXp6T1RMV2R5NGotelJnUThGUWxDbWtpSTlBSzNsM0JKM2VKX3B2aVZiUDhDQ1ZGRldvTmhST1NpZTE2LThiNGdSbWcwZmswaDEzaDJLX2kyYVpPcGdROUo5RWl3enRrQkROVHZRdWdJclEtZV9LMDFjQUUtLVVFeERYa0Z5NElGMFhnS2h2WElDYUZubTlsWXM1Wll0TXp0X09janVWUU0?oc=5",
+      "publishedAt": "2026-12-01T18:09:57.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -437,52 +475,12 @@
       ]
     },
     {
-      "id": "53f49e8b5e29",
-      "title": "Are AI Design Visualizers Selling Us on Slop? - Architectural Digest",
-      "summary": "Are AI Design Visualizers Selling Us on Slop? &nbsp;&nbsp; Architectural Digest",
-      "source": "Architectural Digest",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ25HRVVQbWpfLWg4TEI2TGhtQk52MnlxSGhCU2pveGw2SmQ2X3JRNWJ2ZF9HVW5kSVZSVkJHTzNja25GejhOanJtcXVFUE1ZQTZGbm1IT3E2SGlLTVBLTVJqWnMzbVd1S3NOZlBLY0ljQUxMaTBWMm9ONzZiNlkzNGdoX0hwWVBjTm1oOGxTRQ?oc=5",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "e15d957b5c32",
-      "title": "AI agents design new CPU architecture that's 4x more efficient than a conventional core, startup claims - TechSpot",
-      "summary": "AI agents design new CPU architecture that's 4x more efficient than a conventional core, startup claims &nbsp;&nbsp; TechSpot",
-      "source": "TechSpot",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2NKbGNjWkFWQm4xc2Q1ZGlSeVFkel9Vc2YwcFcwT1dzSVdMT0RiYlZyUmtNNGxUM29oNVo2d1FTLUMteHBVeDhBZTIxcWVCZ1hGc2VwTkhxal9LM2w5VFNWdHJSMkQ2U0RtT3hXa0J2S2c0dmVISlZ0MDFOY2ZvTE5pb0ZoWmVXWHE1c3NISkE?oc=5",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "bc55829b3580",
-      "title": "Architect Labs says its AI agents designed Frostbite, a new CPU it claims has 4.59x the performance per watt - MLQ.ai",
-      "summary": "Architect Labs says its AI agents designed Frostbite, a new CPU it claims has 4.59x the performance per watt &nbsp;&nbsp; MLQ.ai",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUzBFbmtESWhzb3NiVU5zN3BxRkRmZlJHVjJsd0xFZzFHWmkwb0RZbUQ3Wno1ZzZWcVhRck41ZFhkOVFHYlQ4OGRpZC14OXFyMlpYZTdSNU9PMEpLN043N2hkazY3aXREOUx2RmNMWmhiY2NVNjBCWUQ3YXFMdU5mcEVCYXdQTXBlQ2NzWmJ3aFRYazU5X3ZMN2h2ZmpjWjF6dE1tN0VFaGZveEdJUVcwalhaZTBjbVkzclMxajcyZFBYZ0pFcFE?oc=5",
-      "publishedAt": "2026-11-22T13:50:03.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "5cb4c5837e94",
-      "title": "Frostbite CPU Was Designed End to End by AI Agents, and Architect Labs Claims 4.59x the Perf/W of an In-Order Core - Hardware Busters",
-      "summary": "Frostbite CPU Was Designed End to End by AI Agents, and Architect Labs Claims 4.59x the Perf/W of an In-Order Core &nbsp;&nbsp; Hardware Bus...",
-      "source": "Hardware Busters",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWkJLdkU4eUtaSW0wSjVfVllDZTVwak9WYVNJbEtnMWpXX1g0U1EzZmlRZ3A0N0RfVUVSaFRUeGV5MTA3OEdNbEJIVHUzbEVMWkczU3VvdmJHM29FSWptTFlRMk5lQlpTMjU1M1dRTjdCaFZuRFN0U1AzOE1Wa0kxTDgyX2xYRWpkSWM0RGxSUmlfdlc5LUR6d3ZlRWRWNjlDdEktOEVEU01kTVRRcUdhU0xUSzhHa2FNbm9qWFBGOEExWFZsRkRnWlFUaW9nN0s4UGJKUkZ1VGs?oc=5",
-      "publishedAt": "2026-11-22T13:10:16.000Z",
+      "id": "10696900ae38",
+      "title": "Architect Labs Says AI Agents Designed a CPU From Scratch, Claiming 4.59x the Power Efficiency of a Conventional Core - BigGo Finance",
+      "summary": "Architect Labs Says AI Agents Designed a CPU From Scratch, Claiming 4.59x the Power Efficiency of a Conventional Core &nbsp;&nbsp; BigGo Fin...",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4b2ctdGE2TWdOQ0VLWTBPMzZTNWttNkEzbnk1RWVva1BodzJoVmhUbDNqV0VScEt3elNQR0lOTFBLYzNQOFBESkZXUW5LaUJoOU5wdUI1LXZhVjhQSjlhY3VGTjZvZUpTdG5fdDNZWmhpT01WMEE?oc=5",
+      "publishedAt": "2026-11-23T14:55:00.000Z",
       "category": "研究",
       "tags": [
         "ai",
