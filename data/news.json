@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-12T11:50:01.688Z",
+  "updatedAt": "2026-12-13T09:38:10.201Z",
   "items": [
+    {
+      "id": "b186a3591e8e",
+      "title": "The Centre for Combined Health / Sarah Lake Architects",
+      "summary": "Located in Bairnsdale , East Gippsland, The Centre for Combined Health was driven by the clients' passion to improve the physical and mental...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1021708/the-centre-for-combined-health-sarah-lake-architects",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
     {
       "id": "4ece27635aef",
       "title": "Exploring Amazon Ergo: The Open-Weights AI Model Designed for Programming - RS Web Solutions",
@@ -27,20 +40,6 @@
       ]
     },
     {
-      "id": "cba73fb8df7b",
-      "title": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora - The Manila Times",
-      "summary": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora &nbsp;&nbsp; The Manila Times",
-      "source": "The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQU9lQXlsMUtXQ1FfQ1FaOEZuQ3hqZVpVX1BhV3pxLXg3ckNLOUxGZktqQjFCWnU3VkZGS1NEcWJtM01MbUIyQUVhLXR4Z3lBZW92akxnVTN2ZFA0OHJVdWF3YWZyRjdDb2RwYm9XZHpNRXBvbXZlRHFyakJxTFhZUzB4RDVUYXBNQ29ON1RMSzFZcXo2T244ZklLSUpRNEx0cFppcW1Fc3BsdlpkQWRQbXo1cWZoRkxjcFdOcGZvei1WLWJTQlZfOTZLM09lVUxvMW5aVjc0VERzQnUxZ1k4SFdXdkVUYWRO0gHuAUFVX3lxTE1qQTBwMDdwMHdpa1lCSkYxZmlNVkRPUDdlOHdSM1Q5N2l4TnQ1QVF5QVVvVVFSYWw5SEdOY212WDFISEM4czRDYzFHUHBvVHBtdjVaVE4xNUltV09UQXNkUjNZUDJCTmE5N09BVHcySGtsYm83UkRwN2JVaWhOOWt1VDRzb2RmbUJMQzEwaDZZUF9OWEFPZkpWLWVyMWsxZFFTZElFNGMxZ0R1T1o1emZyYmJETjVkQ054Rlg4ck9pbFllLVJPYko5VGNMa2ZhVnJTN3ZxeUhjdUNnbDQ0MXAtOFhNb3JGQmNCd0xNSFE?oc=5",
-      "publishedAt": "2026-12-11T15:02:01.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "58060d188bb8",
       "title": "From taking apart household machines to building India's AI chips: Who is Dr Kanishk Agrawal and why is he - The Economic Times",
       "summary": "From taking apart household machines to building India's AI chips: Who is Dr Kanishk Agrawal and why is he &nbsp;&nbsp; The Economic Times",
@@ -54,6 +53,20 @@
       ]
     },
     {
+      "id": "cba73fb8df7b",
+      "title": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora - The Manila Times",
+      "summary": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora &nbsp;&nbsp; The Manila Times",
+      "source": "The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQU9lQXlsMUtXQ1FfQ1FaOEZuQ3hqZVpVX1BhV3pxLXg3ckNLOUxGZktqQjFCWnU3VkZGS1NEcWJtM01MbUIyQUVhLXR4Z3lBZW92akxnVTN2ZFA0OHJVdWF3YWZyRjdDb2RwYm9XZHpNRXBvbXZlRHFyakJxTFhZUzB4RDVUYXBNQ29ON1RMSzFZcXo2T244ZklLSUpRNEx0cFppcW1Fc3BsdlpkQWRQbXo1cWZoRkxjcFdOcGZvei1WLWJTQlZfOTZLM09lVUxvMW5aVjc0VERzQnUxZ1k4SFdXdkVUYWRO0gHuAUFVX3lxTE1qQTBwMDdwMHdpa1lCSkYxZmlNVkRPUDdlOHdSM1Q5N2l4TnQ1QVF5QVVvVVFSYWw5SEdOY212WDFISEM4czRDYzFHUHBvVHBtdjVaVE4xNUltV09UQXNkUjNZUDJCTmE5N09BVHcySGtsYm83UkRwN2JVaWhOOWt1VDRzb2RmbUJMQzEwaDZZUF9OWEFPZkpWLWVyMWsxZFFTZElFNGMxZ0R1T1o1emZyYmJETjVkQ054Rlg4ck9pbFllLVJPYko5VGNMa2ZhVnJTN3ZxeUhjdUNnbDQ0MXAtOFhNb3JGQmNCd0xNSFE?oc=5",
+      "publishedAt": "2026-12-11T13:39:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
       "id": "df32bc270cc7",
       "title": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace - ArchDaily",
       "summary": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace &nbsp;&nbsp; ArchDaily",
@@ -63,6 +76,20 @@
       "category": "研究",
       "tags": [
         "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "84ced0c7cae8",
+      "title": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare - GovCon Wire",
+      "summary": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare &nbsp;&nbsp; GovCon Wire",
+      "source": "GovCon Wire",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYU1zSURwZXBfMTZZWDhRb3lxemNQbGJJeHUxYXhuMmxLZTk0VXBPWkgzMGpCZ2lDcWduQkdRVDlBRHRILUFsN2ZPa2NqYWl4T2t5UEdxVkJ4c1poT3FZdVhGX1JZTlY5WkhpbklrdHEwMmZSQS1FZU1vTHpzTkFUQXBwSXJVVUxpcEtIS2hKTGdrVEJZSTZwOFEweFBlbThZNmpkc2ZNdnItWUdwMEhtYw?oc=5",
+      "publishedAt": "2026-12-11T10:18:43.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
         "architect"
       ]
     },
@@ -133,19 +160,6 @@
       ]
     },
     {
-      "id": "40d6492a5b11",
-      "title": "WEILI Transmission Main Gearbox Smart Factory / ZZT Industrial Buildings",
-      "summary": "At WEILI Transmission's second factory in Yinchuan, the dimensions of the production hall grew out of a practical question: how much space i...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189946/weili-transmission-main-gearbox-smart-factory-zzt-industrial-buildings",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "building"
-      ]
-    },
-    {
       "id": "2581097436f9",
       "title": "EXCLUSIVE: Donald Trump Kennedy Center Vision Branded an 'AI-Cooked Joke' by Architectural Expert - RadarOnline",
       "summary": "EXCLUSIVE: Donald Trump Kennedy Center Vision Branded an 'AI-Cooked Joke' by Architectural Expert &nbsp;&nbsp; RadarOnline",
@@ -159,17 +173,15 @@
       ]
     },
     {
-      "id": "b7c1cc3ca5e6",
-      "title": "La Maison de l'Ancêtre / naturehumaine architecture",
-      "summary": "Located along Gouin Boulevard, in the heart of the village of Sault-au-Récollet in Ahuntsic-Cartierville, the Maison de l'ancêtre is a rare ...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190088/la-maison-de-lancetre-naturehumaine-architecture",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "id": "36f733db50ca",
+      "title": "KALRAY LAUNCHES A COMPREHENSIVE IP PORTFOLIO TO ACCELERATE THE DESIGN OF AI CHIPS - ActusNews.com",
+      "summary": "KALRAY LAUNCHES A COMPREHENSIVE IP PORTFOLIO TO ACCELERATE THE DESIGN OF AI CHIPS &nbsp;&nbsp; ActusNews.com",
+      "source": "ActusNews.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjF2X1plaTlidnpvd0JsRFV1RWtaa1hPcUhpc2g5N195aWh0dlVqZS11WW9jdzFpVzFjb0tqSktsVjFROTl4b2FnSXcwTFczRURSRW9UVlRiV2xZeGtNR0N3LUFKcHVkVkpfLXhoa3JXWDNuUG5ac2FZd2F5Z2FveTB0OThfY2xyeXY1ZnhzZDg4dmZoaVBHUEZYb1hOVVRaZjJ0RFNYZUFiaWJGMmpqdDJsNFFjOXBBdFZkc3h0QXhlb0gtSHJXUzg1RdIB0AFBVV95cUxOcHNQRjBfR0JrNG9QcXNQenpuM0VIME9CbldPOWtvZnJlT2R1OWtfaWJQNDRMNlRCNU53dWdjRDlGMWdNdy1nX3ZVaWFwc3J2UTl1eDNVMHVoUVFPNUItMUJjM3ctaGJfajctZFdvYWNPV1VRUEE0WVc2M0QyTzZlNjcxS21ockMtTXdLcnd4ZzdvYUlXdGdXb3NzNEUyMTlkejNvZjdEWW00SEx1dENONXhLNDRCS3l0dzQydzBrczY1T21oeVhTZVdja2hvTEk5?oc=5",
+      "publishedAt": "2026-12-10T16:50:17.000Z",
       "category": "研究",
       "tags": [
-        "ai",
-        "architecture",
-        "architect"
+        "ai"
       ]
     },
     {
@@ -196,6 +208,19 @@
       "tags": [
         "ai",
         "machine learning"
+      ]
+    },
+    {
+      "id": "793a2922ad0c",
+      "title": "8th Dallas Meetup – Architect a Real Agentic AI System: Secure Customer Support Chatbot for Banking Services - Superpower Daily",
+      "summary": "8th Dallas Meetup – Architect a Real Agentic AI System: Secure Customer Support Chatbot for Banking Services &nbsp;&nbsp; Superpower Daily",
+      "source": "Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUVN1UUkyU2hFRmJEY2xtZWZYTmVEQ0dnV1QybG92Yzh2bjAyNEJ3WncwYm00c29MaWpCanFRMjNFRUI0YnJOQ3l6RUtBT1hLbVZjcTUxM0lKb0IzOFVFT1VVMngxOTNQZ1NDVm5JeHFBVjktQlRuRG45YXpSZTBjX0JTUV85aWRJTFRReXA3WUF2UGNxZ2NfcFJaeXhUQ0oxWU0zelFseXo0Z19LU2dvYno4VDg4V1hXei1FdGhGd3pWQ3E5N3RLWEVWQ2tjOE9UVlljYjF5SkJiTDJSVVYtOGRyUUEtYjB0RjZxSlhod0laZkUtZGFJZHR5TFlOdkJPeEJHWks1MXg?oc=5",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
       ]
     },
     {
@@ -252,6 +277,18 @@
       ]
     },
     {
+      "id": "f5b4db337118",
+      "title": "AI design tool promises editable content at lower cost - Inquirer Technology",
+      "summary": "AI design tool promises editable content at lower cost &nbsp;&nbsp; Inquirer Technology",
+      "source": "Inquirer Technology",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcV9yU3lrZkctMjBEckh0aUpyTHE4SEdIMEw2X2ozejNxQi01Y0xHS0gwRnJ2dWZSVERNLVpNSDdXT1EyN3JfMHRvQm4tLU45WDZZbTVkZnA3b3RTRGdNWVFZNWoxeXF6dWRhd25HVmJfN25GZ3k2a043UTRXRUpINy1YRVNRLTJDT0RidDc4R0dSelY1ckItcNIBngFBVV95cUxPRjM3eHdUMGt1bHFPOS13dmotU3hlUjNseU93M0JSaWROdzlmZmFlRlNHQ1otSEw2S1E3YVhuRjZyRTg1ajk2VGZHX3NUVlpLTEhZVzBJTExHc2dlWnZ2UU85aUcwVHNWMFJ6dlJGWFRfQ0NNeEw2QnZsNHlvaUhIbUtmNUpxdTRHU2haVFR5X0pOVVUzWktOWWwzMUNzdw?oc=5",
+      "publishedAt": "2026-12-09T06:34:00.000Z",
+      "category": "工具",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "id": "a452f4458ef8",
       "title": "From AI-Generated Design to Better Architecture: Lessons From MeshMesh Maestro - Salesforce Devops by Vernon Keenan",
       "summary": "From AI-Generated Design to Better Architecture: Lessons From MeshMesh Maestro &nbsp;&nbsp; Salesforce Devops by Vernon Keenan",
@@ -297,20 +334,6 @@
       "source": "ArchDaily",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNE8xX1hxS21aV1pJZWkwcGpXaGlJSTQwUWpBeW4zSU8zeVJ5czB5MTFDS3lneDZSdGRDUFBULXktZXl5dHkxQVFtcDhlcjJxakJfTEtkbUtCZTZESlZ2cWVUZ2hrTDJFamtZTjJPQUF2RTBhcXlfcC1qM2NiUkxHSUdjdUFmdkYwZVFaTjdzLUVwYW0tQURpanhmbGxZRFdKeFlnYmVBN1ZwVU5OT1dheEx4bUk4QWIxTlM5Z05CN3o5VWZuS1Z2M2Y4NGI?oc=5",
       "publishedAt": "2026-12-08T11:30:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "fc427151bc6a",
-      "title": "Kimi-K2-Instruct: A Deep Dive into Open-Source MoE Architecture for Large-Scale AI Models - Baidu AI Cloud",
-      "summary": "Kimi-K2-Instruct: A Deep Dive into Open-Source MoE Architecture for Large-Scale AI Models &nbsp;&nbsp; Baidu AI Cloud",
-      "source": "Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nRXJ5ZXF4WkEtZGZMTmRlMjkzbTdrVG9MQ25YMExCZ3ZNZ19SNENDSl9KdVlLQkFSa3ZKMDFOV1hVcFB0Ml9XajI2VWVySjhidk84NHlR?oc=5",
-      "publishedAt": "2026-12-08T02:58:24.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -413,15 +436,16 @@
       ]
     },
     {
-      "id": "dc7b8872d5ce",
-      "title": "The Art of Discovery: How Creative Practices Can Expand Architectural Imagination - ArchDaily",
-      "summary": "The Art of Discovery: How Creative Practices Can Expand Architectural Imagination &nbsp;&nbsp; ArchDaily",
-      "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzdoMnM1cVdFSkl4bThUZjhySDduME5HRWxVQ3hRd29XZF9scG9wMFZOZmNvQ1N5bW40d2hEOVRJWmVPemcxQ3lfY3d5NVJVUUtBRHB6UV9nY1NNTmxnSF9fUkNLUG1PenhkX0VvUFZSUnlFTjJ4SzFoNXl3dTRMckViUGFDRGFmY212YjFOS2VVdVVqbTZpa0I5UnR3bkdMb3hxSG9zSXJZNHVhbTBSZWc5dWM?oc=5",
-      "publishedAt": "2026-12-04T12:30:00.000Z",
-      "category": "研究",
+      "id": "75b9d3e4fe65",
+      "title": "‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less - Fortune",
+      "summary": "‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less &nbsp;&nbsp; Fortune",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Q0JBWERuUDZuTWxUN3E3ekZUeGlWaDhoY2NaUEVLcmlDUjMxWmtRVlZheTRiQ3hRaXRzbElndTZXSHdub3JTdHpSdWtjQkdBSEVPSjZUOVlPWHNsa2ZvaTg4OF9qdS1vcjJtR3JGcVAzM2s?oc=5",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "category": "案例",
       "tags": [
         "ai",
+        "architecture",
         "architect"
       ]
     },
@@ -431,36 +455,8 @@
       "summary": "Beyond Modular: Reengineering the Physical Architecture of AI Infrastructure &nbsp;&nbsp; Data Center Frontier",
       "source": "Data Center Frontier",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSm9YMkotOXZ1cEtCTjJQOHdJNkh3dXlGUXdtZkhQMXJER05XY01lM0F0ZTcxakxOYWJzb3pJYnZyeVpObFVpdWFQX2tjSFNsR2R2Y1RseUJ6enVtSTdsQWRQYjdKVU9VYm8tMlkweUxHaUE2Y0c5bWZmNEM0TV9ESzlHRG5nZ1JHcW01MF9pUC05ZEM2dnVCSzg3MHBRV2J5bWE5Wk9lUDF5dWU4T3kydmhHZ3R4eElJUHVCY2tZZ21CUncwX0VjOERoWmpnMWs?oc=5",
-      "publishedAt": "2026-12-03T15:10:41.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "2e65e0b7fd84",
-      "title": "Why AI Workloads Need a New Cloud Infrastructure Architecture - Nasscom",
-      "summary": "Why AI Workloads Need a New Cloud Infrastructure Architecture &nbsp;&nbsp; Nasscom",
-      "source": "Nasscom",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1pYdE8wMVRFTElCY2N1Qnd2eGpDRmJ0VnE4RE1RcFJvY28xZ3YxSUtiRGpBQmc4ek5xRnJ1a09CcnJidWtJS2p4N3I3elM3MmRJRGg4Q004YXZwUWZpNjJROFpveGdReFhWSHNRSFlXbnhVdWFaXzA2RnV5WEdzbG1VMDBTWmxHYWRXbGFqQjk3cW8wRGFFcHltWWZXMXVEVms3NnJR?oc=5",
-      "publishedAt": "2026-12-03T10:41:59.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "75b9d3e4fe65",
-      "title": "‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less - Fortune",
-      "summary": "‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less &nbsp;&nbsp; Fortune",
-      "source": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4Q0JBWERuUDZuTWxUN3E3ekZUeGlWaDhoY2NaUEVLcmlDUjMxWmtRVlZheTRiQ3hRaXRzbElndTZXSHdub3JTdHpSdWtjQkdBSEVPSjZUOVlPWHNsa2ZvaTg4OF9qdS1vcjJtR3JGcVAzM2s?oc=5",
       "publishedAt": "2026-12-03T08:00:00.000Z",
-      "category": "案例",
+      "category": "研究",
       "tags": [
         "ai",
         "architecture",
