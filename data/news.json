@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-13T09:38:10.201Z",
+  "updatedAt": "2026-12-14T09:58:14.625Z",
   "items": [
+    {
+      "id": "683613defc81",
+      "title": "Chaos buys Finch—enters AEC agentic AI design tool market - Architosh",
+      "summary": "Chaos buys Finch—enters AEC agentic AI design tool market &nbsp;&nbsp; Architosh",
+      "source": "Architosh",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmg0bE1uTjFMRTN6X3lmN2lUWDFHTlB2dXk2VzljSS1CUFg5S3dUSW9jWmd4TmxtS1h5eGYtU3Rfdzlob1VmRGdfbUU4VXlGQ3luUkhWVkF6U0NHblNUOXl2SEJJZGp0ck1FQXpWVk1aR3Y1U0FEVms0bHZjODc3cXNQUnM1OWljWmFOYVhZT29rdw?oc=5",
+      "publishedAt": "2026-12-13T20:28:21.000Z",
+      "category": "BIM / AEC",
+      "tags": [
+        "ai",
+        "aec"
+      ]
+    },
     {
       "id": "b186a3591e8e",
       "title": "The Centre for Combined Health / Sarah Lake Architects",
@@ -15,18 +28,6 @@
       ]
     },
     {
-      "id": "4ece27635aef",
-      "title": "Exploring Amazon Ergo: The Open-Weights AI Model Designed for Programming - RS Web Solutions",
-      "summary": "Exploring Amazon Ergo: The Open-Weights AI Model Designed for Programming &nbsp;&nbsp; RS Web Solutions",
-      "source": "RS Web Solutions",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTW5aQ3BaaTRYLVYtYlRNUGdUM0c1aTR6MFYtZFVjVDM0VFcyTUx6Z1pOSWlwZVJ1dzFOSXlRQjhjTmhnNkVmSTlHalV1dWNBSEtFcjdncHJvREJLVTZIUFl1cHJPRnNWcWxBdUtyNXhtdmhqNXdtV3V4NmttUk5HVnRIVWJtTV9mSTBkTnpJY3ZuQUg2RkZiRUYxajlHOUMzdFo3SVZhVQ?oc=5",
-      "publishedAt": "2026-12-11T23:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "id": "1ff701656685",
       "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing - CNN",
       "summary": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing &nbsp;&nbsp; CNN",
@@ -37,6 +38,18 @@
       "tags": [
         "ai",
         "architect"
+      ]
+    },
+    {
+      "id": "b53140c4366c",
+      "title": "Dr Kanishk Agrawal's CF-1 chip design targets physical AI devices - NewsBytes",
+      "summary": "Dr Kanishk Agrawal's CF-1 chip design targets physical AI devices &nbsp;&nbsp; NewsBytes",
+      "source": "NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWd3NVJuRjVHa0d4T3p6dktCZVRGZG9zSHJqSGRXdjY5Mi13d1h4T2F0TFZVZ1FOQVNsQ3hRVnRpZkpiTlFpblJvd0RmZjk4VzhHaU5nNGlyelRwMExuUjFlOWJuZ0tBdHlCcHRFN3lBb0tSVGUxZWtmOXZ5ZVBHN3psc2k0YVo4ZVN6U0Nfa1U5ZnVLRTU4dWNocDc5M0FUN1p5M3N3OGpuSS02cXI4LQ?oc=5",
+      "publishedAt": "2026-12-11T14:25:35.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -106,20 +119,6 @@
       ]
     },
     {
-      "id": "fffbf663296a",
-      "title": "Axelera AI Unveils Titania Chip Architecture for Data Center AI Inference - Wisevoter",
-      "summary": "Axelera AI Unveils Titania Chip Architecture for Data Center AI Inference &nbsp;&nbsp; Wisevoter",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUNLWnM2MTdkczVVVTlfcGZfcDh1S0Jja0VjUUx0UGFnZjkwajVOcFNLdGtSZDN4SW9leVloWWg1YWNRNlBvY3lyMG1Ia0JTcGkzM2owcUNMUGszcVQ2SEluTkttaEVyakdKY24yVThwOHlrQ1Eyd3FHUUd1b0RZTUVHd1U1Rm1PaXc?oc=5",
-      "publishedAt": "2026-12-11T07:42:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "e84a479465db",
       "title": "ArchDaily's 100 Best Architectural Projects of 2026",
       "summary": "Every day, ArchDaily's Projects Team strives to develop and maintain an online architectural library that reflects intent and high-quality f...",
@@ -129,33 +128,6 @@
       "category": "案例",
       "tags": [
         "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "829f25fc941c",
-      "title": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace",
-      "summary": "During a design review, a team might place two AI-generated views of the same facade side by side to compare cladding options. Even when the...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190139/how-ai-gives-architects-more-room-to-explore-with-a-flexible-design-workspace",
-      "publishedAt": "2026-12-11T06:45:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "ec6598bb7325",
-      "title": "The Brazilian Pavilion Explores Craft, Memory, and National Identity at the 2027 Venice Architecture Biennale",
-      "summary": "Architects Naia Alban Suarez, João Carlos Ferreira, and Pedro Alban Calmon will serve as curators of the Brazilian Pavilion at the 20th Inte...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190144/the-brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale",
-      "publishedAt": "2026-12-11T05:30:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
         "architect"
       ]
     },
@@ -198,6 +170,20 @@
       ]
     },
     {
+      "id": "a167057d5d8d",
+      "title": "Precision Over Generation: How Nano Banana 3 Turns AI Images into Editable Layers - Parametric Architecture",
+      "summary": "Precision Over Generation: How Nano Banana 3 Turns AI Images into Editable Layers &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXNKbVlsSVRzZV9BTm9ISzJNYXhfX0VuUmJHMEZMc2ZHdy1YNHc3djRpaGNkYUlBTTJVTV96OUNvWjBCM2VfXzVIYXJiWWJ4MzFSdUhXRVdHTUM0WTc4bEktLWttR1djT3oxYndUQU9RVnM1OU5FRDN5SG1nWWJWdQ?oc=5",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
       "id": "c7b9bf2d79ef",
       "title": "Sans AI font designed to read as \"complete nonsense\" for machine learning - Dezeen",
       "summary": "Sans AI font designed to read as \"complete nonsense\" for machine learning &nbsp;&nbsp; Dezeen",
@@ -221,6 +207,19 @@
       "tags": [
         "ai",
         "architect"
+      ]
+    },
+    {
+      "id": "24e6a3271b4d",
+      "title": "HP expands AI workstation range and builds out MCP CAD skills - AEC Magazine",
+      "summary": "HP expands AI workstation range and builds out MCP CAD skills &nbsp;&nbsp; AEC Magazine",
+      "source": "AEC Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0U1Yy1UelRiS242N21FMzNZek4zVkZlVXdicnlORkZwZERDalFPOGRqdDZIMEVhdXdEMlc0RDdhMUE4TlpyVk5VSE5KLWdoOG1kY2JGd0d6SlVLd1lHOXNYd1VTSHhwNDJJUUVoNVRBR28tZFNOQVdZWEl6bUZjc1k3dkd2ckdvMlNTTE4tekpkOHp3d0V2cXVn?oc=5",
+      "publishedAt": "2026-12-09T18:45:36.000Z",
+      "category": "BIM / AEC",
+      "tags": [
+        "ai",
+        "aec"
       ]
     },
     {
@@ -249,31 +248,6 @@
         "ai",
         "architect",
         "aec"
-      ]
-    },
-    {
-      "id": "b03d15453d4e",
-      "title": "Shreesha Hegde on Building Enterprise AI Foundations: From Trusted Data to Scalable Agentic AI - Dailyhunt",
-      "summary": "Shreesha Hegde on Building Enterprise AI Foundations: From Trusted Data to Scalable Agentic AI &nbsp;&nbsp; Dailyhunt",
-      "source": "Dailyhunt",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPemVfenlXd0FEc0k5b19rTEl2d01TbXFnM3dfV2pXRGwyQWY2eEZXV2RsWTRhMkNxQ1F3V05Bc1dnVUlJMU1XeDlXeWx6X2RhaldKY3g4eTBHeTZZYVNJZkZhdnFNN1NScm9GRG5rT3RBUnE5OWc2MGMwWV9OaElOYXNfUjNSbF9mUEhHb1l5OFluSW50elRQejk1dER1NUxpYlJPdVdvR0dCLWpIOEZicTdGQTlPLWoxYUZtSHJleWRfcFZGMmV6ZGE5RFZDX3Vsem9wV2pBWndHUVpmTkxRbnNRQVhSTUd0Q1RvX1o4MzZmb0JraUp1U1hsOU5pVjYycUtoV2pTZ0NVRk5xVG5wRVdNQnM?oc=5",
-      "publishedAt": "2026-12-09T10:50:20.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "building"
-      ]
-    },
-    {
-      "id": "e073f5ae23ef",
-      "title": "Brutalism and the Walkman inform design of Nothing's first AI product - Dezeen",
-      "summary": "Brutalism and the Walkman inform design of Nothing's first AI product &nbsp;&nbsp; Dezeen",
-      "source": "Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5",
-      "publishedAt": "2026-12-09T10:07:19.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
       ]
     },
     {
@@ -315,6 +289,18 @@
       ]
     },
     {
+      "id": "e1f0df91348a",
+      "title": "Canva introduces Cora, its next-generation AI design agent - 9to5Mac",
+      "summary": "Canva introduces Cora, its next-generation AI design agent &nbsp;&nbsp; 9to5Mac",
+      "source": "9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONlhUbkhWWDlmQmZwa0NjMTdZSVJVdUFzNXUwV0piM25tY2dTY2R3MmJmY3Q3Y1RYbFJJRVo5Zm9ZUkhKWlV0dDhWekNjZE0xUndQUW1VcC11SUFKNWxBRVFHUHVtaUlDT0NnSUtfeE02aHFwSEpTQU1zdVJtZGxFaWotam8yZ1lHSnItNk9OMlowQzQ?oc=5",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "id": "528493a3f424",
       "title": "Carlo Ratti on how the 6th Seoul Biennale will platform AI architectural experimentation - Wallpaper*",
       "summary": "Carlo Ratti on how the 6th Seoul Biennale will platform AI architectural experimentation &nbsp;&nbsp; Wallpaper*",
@@ -338,19 +324,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "8721bb35f038",
-      "title": "UT Arlington Opens Performative AI Lab for Architects - Wisevoter",
-      "summary": "UT Arlington Opens Performative AI Lab for Architects &nbsp;&nbsp; Wisevoter",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOEE3Vnh0emVjMTg4SUgyY0xaNEdmeW1IQ2FUUUJ4WmdCcWthWEpKcS1RR09GN3RwS3IyZEhYQXpHOExRZ1RhSG9uNXQyYUlTcklGWldXU2ZZSFNkS3ZqUTRIZ1lxOFlFblQ5eEVKNWp1Rk9oSnhSM0JYSjFFdEEwd1JnSklub1F3VmhZazNZbVE3QlpKVHc?oc=5",
-      "publishedAt": "2026-12-07T23:56:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -464,15 +437,41 @@
       ]
     },
     {
-      "id": "ead12b454fb3",
-      "title": "Whiteboard Sessions: Meet Sai Pavan Mandapaka Cybersecurity & Enterprise Security Architect - HackerNoon",
-      "summary": "Whiteboard Sessions: Meet Sai Pavan Mandapaka Cybersecurity & Enterprise Security Architect &nbsp;&nbsp; HackerNoon",
-      "source": "HackerNoon",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEt2cC1ZWE8wNU1SVnFEOEJTSXhPTHZSQzg3N3lLTDZqcUNtc2NLZTQyYzVNOUpxU1BlNTJVdVF0VjMtSmlXT1NJNk9ZM1lZQlg5Z0VwZ0VjRUdvYmI1YzQ1cm1ZQlJDR3J0SERTb0RXV1JFcmNhcklCSWQwX1E4Y2NRYi1SdTlVbkYtTzlpMTJEYWw5VGtxVkpjLTBWNVBOd2ljOHFQNFVzNDl4LVJuZjU0aWZyUQ?oc=5",
-      "publishedAt": "2026-12-03T06:56:14.000Z",
+      "id": "21f890662e12",
+      "title": "this typeface lets humans read your words but turns them into gibberish for AI - Designboom",
+      "summary": "this typeface lets humans read your words but turns them into gibberish for AI &nbsp;&nbsp; Designboom",
+      "source": "Designboom",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOUEzWVZYNjVINWozdHllTmU1WXRkSjRMZjQxM0pENXJxa1E3a1VUb1BHdldseEVpVUdaU2FIc3RtZXNQYXZwRFdvSTdWZE9lRWM0YWtKNldEaC1PQzh2T3lPSmh0aWw1aGZtcUp2N29vQWZwVzN5czc3NVBfbHpFX1BWbUNKU0RUM3BhTUN6bWJpaHFFeVNHS01GazY1VTdTLWRsU1lhMmpCWENwZFJ3OTVJamlOc1dmbmpwejlYdExMRHVlMnoyaDRqRFhaV3NIeE5DVE4yaw?oc=5",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "0331aa40b628",
+      "title": "From Art Deco to AI: The Architectural Legacy of Pantone’s 2027 Color of the Year - Architect Magazine",
+      "summary": "From Art Deco to AI: The Architectural Legacy of Pantone’s 2027 Color of the Year &nbsp;&nbsp; Architect Magazine",
+      "source": "Architect Magazine",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMkVRQjJ5UGhWTERVOVVUN1RMamZxN1BTc21GbkZtT2ZxeVFlU2tINHVFa1FUeWMzb05oLXlsczRBNThsc3M5VEg5bngza0RVQnpmNHlmSHIzaTVBRzlmTXo5R0E1SkVwcFlMa2NoUl9sbkRuZDdaNGhQVEVMV3JZWm5FV0dhejZKbURiazd2NlpJYW53SzhTV2pyUTZ6NmVhelZzaXlmbTFfSkRlalY3UHVkak94NmxIZEd3NG1R?oc=5",
+      "publishedAt": "2026-12-02T19:41:39.000Z",
       "category": "研究",
       "tags": [
         "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "17e8e5f1e260",
+      "title": "A flexible architecture that allows AI Factories to adopt two-phase liquid cooling without rework - Johnson Controls",
+      "summary": "A flexible architecture that allows AI Factories to adopt two-phase liquid cooling without rework &nbsp;&nbsp; Johnson Controls",
+      "source": "Johnson Controls",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFZ2Z3ZILUN0clltbEx1bkttR2tfVnJudXZ3VDJXZ0IyLUlNZGhVVzFpSzhpVExhS0lxc2JxSlRZbVBtb1J2WW1icXdtaU4tTW0tMzdHcWtXU2VHSVlIYmVLcUpzZ0duU0xIQ1pqWTh3clNZaEVNUVNzcHdZWllvSTQ1MDNya2RKakpna0RBSDBYcWtndXAwRmJ2eERlcGFMMzRudGhSeS1FOXdCdVNISWlFUldYMXg3eVVuWDNEMEVhbnl5TGZRdU5zYmxUSFEwWWVzZHJ0cXR1RFc2OW1keVNDZWNTd05KamFnUXJvZnZxblpXWU5oVS1B?oc=5",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
         "architect"
       ]
     }
