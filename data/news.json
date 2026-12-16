@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-15T15:59:55.205Z",
+  "updatedAt": "2026-12-16T09:49:12.886Z",
   "items": [
+    {
+      "id": "d538a701e807",
+      "title": "Architecture and design groups ask New York state to support AI transparency - Dezeen",
+      "summary": "Architecture and design groups ask New York state to support AI transparency &nbsp;&nbsp; Dezeen",
+      "source": "Dezeen",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HVlJuV2VObzlNWWtwakczUHpBSkh0T1dYSFRNVUkwQllDM3JBYkNWRFI5UUhqMlRMNjFFZG5WVGlXVV80TE5ycC1WMlZTbU5TNjlGSW54RzRUR2J2U3daem5hMlBXc0Y2TklCT0lVREdlMENRRGlMRw?oc=5",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "fd0166ccdd0b",
+      "title": "Two-chiplet AI design for data centre inference - Electropages",
+      "summary": "Two-chiplet AI design for data centre inference &nbsp;&nbsp; Electropages",
+      "source": "Electropages",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRUt4ZW5HRThwblEyaXBwLXJyekF3TWZwcmdRbXVEU0lkU3JOVUtmMFJqaG1kMWdwa0NGZEo1TmthaXNINEZBZS01Z1liT052RlhnWmRPWi1ZWmsyRDF0SXRFaF9DYU52NnVBci14dEJhT01UVjBjTU5NWjloTTdoRjBNSEY0Vnc?oc=5",
+      "publishedAt": "2026-12-15T15:13:28.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "id": "cc11f00e92c8",
       "title": "AI Plot Twist: Arturo Tedeschi From How to Why - Parametric Architecture",
@@ -65,20 +91,6 @@
       "category": "研究",
       "tags": [
         "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "bb23dc4c4dc2",
-      "title": "Printed Matter: 15 Architecture Books from 2026",
-      "summary": "Much of the 2026 architectural discourse occurred online, as artificial intelligence infiltrated architectural offices, ateliers, institutio...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189829/printed-matter-15-architecture-books-from-2026",
-      "publishedAt": "2026-12-15T04:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "artificial intelligence",
-        "architecture",
         "architect"
       ]
     },
@@ -149,34 +161,6 @@
       ]
     },
     {
-      "id": "702ca354dc3c",
-      "title": "Grounded Dreams: Inside SO? Architecture and Ideas, Mentors of the ArchDaily Student Project Awards",
-      "summary": "Architecture has long told its history as a sequence of heroes. The new building, the iconic form, the grand gesture: the discipline tends t...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189541/grounded-dreams-inside-so-architecture-and-ideas-mentors-of-the-archdaily-student-project-awards",
-      "publishedAt": "2026-12-14T07:30:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect",
-        "building"
-      ]
-    },
-    {
-      "id": "77af7d40fe67",
-      "title": "Meet Sub-Zero and Wolf, Winner of ArchDaily's Top Brands by Architects 2026 in the Kitchen Fixtures & Appliances Category",
-      "summary": "Founded in 1945 in Madison, Wisconsin, United States, Sub-Zero and Wolf designs and manufactures residential refrigeration. The company bega...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190038/meet-sub-zero-and-wolf-winner-of-archdailys-top-brands-by-architects-2026-in-the-kitchen-fixtures-and-appliances-category",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
       "id": "683613defc81",
       "title": "Chaos buys Finch—enters AEC agentic AI design tool market - Architosh",
       "summary": "Chaos buys Finch—enters AEC agentic AI design tool market &nbsp;&nbsp; Architosh",
@@ -187,6 +171,33 @@
       "tags": [
         "ai",
         "aec"
+      ]
+    },
+    {
+      "id": "38dca9a5ad55",
+      "title": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth - The Guardian",
+      "summary": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth &nbsp;&nbs...",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUptMVFsdmdJZUlBM0M2QWsxMFlMb0gwY3QySnVWTFZyQzFMWExQamlYX2JHOGFQZUJCRURONUlFLWJpam5XYnY4YkZ2clppZVF3YXJneGh2UmVpRWJRXzg5RWJWWmJwWW9nSTh0MDVfSXFyamI0Ukx4VV9ELVNLc1AtMkFnTUNaQ2xtTV9NVlJRUUdXOWRuaEZmR3dPbjJCSmdjMExVZE5pOHZ1Y0g4WDhEZw?oc=5",
+      "publishedAt": "2026-12-12T20:09:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "ebc1657c4312",
+      "title": "Trump’s AI makeover of Lincoln Memorial horrifies architects - The Telegraph",
+      "summary": "Trump’s AI makeover of Lincoln Memorial horrifies architects &nbsp;&nbsp; The Telegraph",
+      "source": "The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWpMVTlLSTJJUFk1SWRxUGNqZ21tbHI3eXBvNlVCYnM2amJiZE5tbmVzV1hpZXdScEgteUtEM29YaF9DVHpSX2FTeHFudU1YZmFPNHIzX3lFdjZWajd2dU1ILWR2aWVfVnByQkJ2MUZ6NG9tdnctejdQUTJhS0tpTlpQM2ljZGVxbVMtQmtIQmdoZWxVdGFKZnZob1gwQVBWaXB4Y29lQQ?oc=5",
+      "publishedAt": "2026-12-11T23:01:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
       ]
     },
     {
@@ -257,18 +268,6 @@
       ]
     },
     {
-      "id": "36f733db50ca",
-      "title": "KALRAY LAUNCHES A COMPREHENSIVE IP PORTFOLIO TO ACCELERATE THE DESIGN OF AI CHIPS - ActusNews.com",
-      "summary": "KALRAY LAUNCHES A COMPREHENSIVE IP PORTFOLIO TO ACCELERATE THE DESIGN OF AI CHIPS &nbsp;&nbsp; ActusNews.com",
-      "source": "ActusNews.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjF2X1plaTlidnpvd0JsRFV1RWtaa1hPcUhpc2g5N195aWh0dlVqZS11WW9jdzFpVzFjb0tqSktsVjFROTl4b2FnSXcwTFczRURSRW9UVlRiV2xZeGtNR0N3LUFKcHVkVkpfLXhoa3JXWDNuUG5ac2FZd2F5Z2FveTB0OThfY2xyeXY1ZnhzZDg4dmZoaVBHUEZYb1hOVVRaZjJ0RFNYZUFiaWJGMmpqdDJsNFFjOXBBdFZkc3h0QXhlb0gtSHJXUzg1RdIB0AFBVV95cUxOcHNQRjBfR0JrNG9QcXNQenpuM0VIME9CbldPOWtvZnJlT2R1OWtfaWJQNDRMNlRCNU53dWdjRDlGMWdNdy1nX3ZVaWFwc3J2UTl1eDNVMHVoUVFPNUItMUJjM3ctaGJfajctZFdvYWNPV1VRUEE0WVc2M0QyTzZlNjcxS21ockMtTXdLcnd4ZzdvYUlXdGdXb3NzNEUyMTlkejNvZjdEWW00SEx1dENONXhLNDRCS3l0dzQydzBrczY1T21oeVhTZVdja2hvTEk5?oc=5",
-      "publishedAt": "2026-12-10T16:50:17.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "id": "0a2723ceddb4",
       "title": "How are architects and educators responding to AI usage? - The Architect’s Newspaper",
       "summary": "How are architects and educators responding to AI usage? &nbsp;&nbsp; The Architect’s Newspaper",
@@ -319,19 +318,6 @@
       "tags": [
         "ai",
         "architect"
-      ]
-    },
-    {
-      "id": "24e6a3271b4d",
-      "title": "HP expands AI workstation range and builds out MCP CAD skills - AEC Magazine",
-      "summary": "HP expands AI workstation range and builds out MCP CAD skills &nbsp;&nbsp; AEC Magazine",
-      "source": "AEC Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0U1Yy1UelRiS242N21FMzNZek4zVkZlVXdicnlORkZwZERDalFPOGRqdDZIMEVhdXdEMlc0RDdhMUE4TlpyVk5VSE5KLWdoOG1kY2JGd0d6SlVLd1lHOXNYd1VTSHhwNDJJUUVoNVRBR28tZFNOQVdZWEl6bUZjc1k3dkd2ckdvMlNTTE4tekpkOHp3d0V2cXVn?oc=5",
-      "publishedAt": "2026-12-09T18:45:36.000Z",
-      "category": "BIM / AEC",
-      "tags": [
-        "ai",
-        "aec"
       ]
     },
     {
@@ -474,6 +460,20 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DeHFxLWhDaFI2VEdaZUp1Q2NrY2V1d3U4a2lvNU5xMVpTcGxWVUtXRVd6emdEdWNYQVBYMzlZVDE2aTFPblhCdExhbDNKR3pxbnlGTDFSSW1QRFRINi04aGUxeDFkekNHYm8wWHRvZnBzUnh3bUE?oc=5",
       "publishedAt": "2026-12-05T13:00:00.000Z",
       "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "00ea55ec40ad",
+      "title": "IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters - NewsAffinity",
+      "summary": "IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters &nbsp;&nbsp; NewsAffinity",
+      "source": "NewsAffinity",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzFFeTRiODhyQURCSVJxbmRQcnNKclliM2hEQUhMVHR4TkV5OEtVNlB4Mkg5M05WblZ1TzlSaEg2ZFFPVmpRY3ZwN1pEOUxNYnUwX0tWVG90Umxtc1NtVXJZVUswZ3JVd1d3eF9NbDhxZkJveXFkNkNUcWNDcUdYWVY2Z0hlZVROQkI5YVZiZGIwdXpJN1o3MUF0YXdVbVdjTWw2V1RB?oc=5",
+      "publishedAt": "2026-12-05T12:24:35.000Z",
+      "category": "研究",
       "tags": [
         "ai",
         "architecture",
