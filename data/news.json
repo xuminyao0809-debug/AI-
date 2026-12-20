@@ -1,13 +1,40 @@
 {
-  "updatedAt": "2026-12-19T01:14:35.385Z",
+  "updatedAt": "2026-12-20T00:53:43.255Z",
   "items": [
     {
-      "id": "ab5e96bb4c02",
-      "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Daytona Beach News-Journal",
-      "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future &nbsp;&nbsp; Daytona Beach News-Journal",
-      "source": "Daytona Beach News-Journal",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc3pYb1BQVS1rTXhZTnpDME5sUENBQlVjNkdwUWlpUXV5d1F3cFowdEp1c1VHbExMS0FjTmZUUHY0UThtd2ZDZGUzUzVJN2x6R29RYjZwTmlyZ3NQYy1VdjRlbnZvWVl3RTBpNlFONHVORnNBVk1TN3JyUDJ6WXlHVkhTZEZBVUpnSmR4QmREMDlwMDh1dEZjZnVkUTctNW1tbTk1QjNtOFpYMGw4dlhpcmRwY1lxd1pEZktCa0pzUHJubEppc1BXNmpuTXBBdm5FOFFGR0J2SGlkZE1Ma19oRXVVXzM?oc=5",
-      "publishedAt": "2026-12-18T21:34:03.000Z",
+      "id": "2b36e047e43d",
+      "title": "University of Houston brings generative AI into design classrooms to expand creative practice - EdexLive",
+      "summary": "University of Houston brings generative AI into design classrooms to expand creative practice &nbsp;&nbsp; EdexLive",
+      "source": "EdexLive",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWJKYVd0bGZ1LTJZckNPSVN2cWZNbDhwMDlJMDhCSVBzSXBsa19NUGhQT2Z0b29EWTlJT1lDLUdwakhrd2cweTJNOUJpQVZENUQ0a2VQUHRnWWpqR3JnVl9YRzNpZXQwV19wU1pzcTlteDdENG1sdG93Z1o3azVJdDQ4TzVmN1FVaVg2REVnR3BFVWZaZXJOOW4xMUxWeEZzSl9KTk5BMFRrdVMzdHRfYTRwWEJpVTFHdXZYNEtQX3XSAc4BQVVfeXFMTjJhQWxtOTF6VDFCVTJLTnRjMnlRVFhMN2tWbG1GejlQcW1mQUFlbF83dklaQmVmZWk2RlptYUtKS0NMUDZyZURpMkU4b0Vzc2xacC1lN0VFMlBHUnRGVzlqd0R5eE9vOU1OQVl0ZXJtTm8zY2liOWNCY3ZFVDhZYmF5RVR6bmh3MVhoOWJmREd5a3Z3cGpOM2Z6WmpwOGRVZGtQT29LbGl6VjdITFpiVEdVSzRvRGRZNHJITjR2aUdEWDNoejdGSk9XcGhkQXc?oc=5",
+      "publishedAt": "2026-12-19T02:30:00.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "generative"
+      ]
+    },
+    {
+      "id": "91e87121898e",
+      "title": "University Of Houston Architecture Faculty Use AI To Support Student Creativity - SMBtech",
+      "summary": "University Of Houston Architecture Faculty Use AI To Support Student Creativity &nbsp;&nbsp; SMBtech",
+      "source": "SMBtech",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmFwUUFmZS1IUkpjcnFoZ1JuQXlQb1ljNEo2bkotY2FtWTNDYk9wNzcyYmhMb3VBbjB5bVZ6ZF95YV83N1BBME1Nb0RWMDR3YU1pdk5ENkxNZngxZXl0MjBuTDN4d2FDUGlWM21nOGtLLVgwSXFLN3B5bXNEQ1dPM1M0U3d4bkhZeW5KeTcyWHVVVTRSV2Zna2hmX1hMblliMmgyTFFURQ?oc=5",
+      "publishedAt": "2026-12-19T01:11:45.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "014437e4c5d1",
+      "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - The Courier-Journal",
+      "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future &nbsp;&nbsp; The Courier-Journal",
+      "source": "The Courier-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUJyR2xYay1leWtDWkducE9MeEVPNXpneVAtcE5zai05bjRlS1Y1TlJISGJ0YkEzQzFCU0RLUGowQnpEa1gtRXdrdkFfRktscGNIbEhicFl2ZF9YWXNvc2ZrSkYwSVlYZjFFZVM3WkxRYmtaQXo5ZTVjOF9Mbk5DQnljOVFrcWdsUWgtX0RQQnE4UV9XMWVValBlYjM4SEFhRU03eUl4eGs3SjloUWotTDlvY2dYbG03Mk9RTFFyWEtwUFVQSVNYaGpiU3VJSEM3SDc3Tm1JWjFod1dVNzdnMw?oc=5",
+      "publishedAt": "2026-12-18T21:47:03.000Z",
       "category": "研究",
       "tags": [
         "artificial intelligence"
@@ -64,31 +91,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "e8647aaf1d6b",
-      "title": "Mario Franco House / Ana Sawaia Arquitetura",
-      "summary": "Designed in 1960 by structural engineer Mario Franco for his family, the house reflects the close relationship between structure and archite...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "99db0df2f7f4",
-      "title": "Saint Joseph’s Oratory of Mount Royal Welcome Pavilion / Lemay",
-      "summary": "Carved into the slope of Mount Royal, the new Welcome Pavilion at Saint Joseph's Oratory reinterprets pilgrimage as an architectural experie...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190492/saint-josephs-oratory-of-mount-royal-welcome-pavilion-lemay",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -220,32 +222,6 @@
       ]
     },
     {
-      "id": "1ff701656685",
-      "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing - CNN",
-      "summary": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing &nbsp;&nbsp; CNN",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5",
-      "publishedAt": "2026-12-11T18:58:16.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "58060d188bb8",
-      "title": "From taking apart household machines to building India's AI chips: Who is Dr Kanishk Agrawal and why is he - The Economic Times",
-      "summary": "From taking apart household machines to building India's AI chips: Who is Dr Kanishk Agrawal and why is he &nbsp;&nbsp; The Economic Times",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQU1pTY3E2MkxsaWtJX1dOUm5EWkhLTEZEcG1MM1BfTDF4MXU2QjZVMjF3V0NQQ0I1Uzl3RVJUUk9QNUlCR2Q2VkdzRUY0aDVtXzNhUWVtNk5GRlhuQ29XaWQxZXJYQ0d0TUhqTzg4Z3FsRXF1Z2Ixb1B6Tmc1M0t1VHBQelVpc1V3dXRFSVRnN0R3QUhLY1JyLXJUb0pRM2dNRG96ZWZnbGRjc1I0OUNrcFRieWxrQWxOTjVqZHkyWk9RU0k0MnpOUkZ0cld5RVRqVkNTQmhUcl9DNnNUQkQ5dE5ydFFQV1BldU80Q2xJN2pVMTQ4UVR2QkhTRXZVQ2kyRnFoVU5MWE82dTRqR3hhN2U0cW1nR2FIakdoWm5aT0tfdnBRd1ZoM2cxZGlWeXfSAbQCQVVfeXFMTmdudWhqMGFNNTZqOHlQcjJuRHFyR0JqRjlhc21EV3ByN3U1VEh2Ylh2VUpxR0xQV0YxVFNOUEVGMDhUSGtfakFWbF9wV0RkQkNSZjRtQ3pfTDk4NVQ4OFE5RjM5TXIyem1Ybl9paUhIZktUSGFvTUJWUjVjNHM4a1ZiRDUxd0l4NVpCYUlLUUNGbFk3NFJsR2tXd214NUpGUV9lNnBCRFk1NU5zc2tSVUJINGFVc2NfcnFpX0RoaDBnQzd4QXA2a0Z6X3oxZ3Q0YjJ1ak5GUnBPTlQyYkFEdTFxMDZUakZPR3BOaE1kdWJyRlRSVk1XWm10RXcwMVp2azNGQUNvUzMxNEdiRnJLTVNZWkRHY012MjlsNWJpblRHMGdyZm9iMGlBUTNhZVRMMTZaa1Y?oc=5",
-      "publishedAt": "2026-12-11T13:53:03.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "building"
-      ]
-    },
-    {
       "id": "3d068f4d20fd",
       "title": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora - Newswav",
       "summary": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora &nbsp;&nbsp; Newswav",
@@ -287,6 +263,32 @@
       ]
     },
     {
+      "id": "1ff701656685",
+      "title": "Exclusive: Architects are fleeing from Trump’s latest AI-fueled vision— the Lincoln promenade | CNN Politics - CNN",
+      "summary": "Exclusive: Architects are fleeing from Trump’s latest AI-fueled vision— the Lincoln promenade | CNN Politics &nbsp;&nbsp; CNN",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "58060d188bb8",
+      "title": "From taking apart household machines to building India's AI chips: Who is Dr Kanishk Agrawal and why is he - The Economic Times",
+      "summary": "From taking apart household machines to building India's AI chips: Who is Dr Kanishk Agrawal and why is he &nbsp;&nbsp; The Economic Times",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQU1pTY3E2MkxsaWtJX1dOUm5EWkhLTEZEcG1MM1BfTDF4MXU2QjZVMjF3V0NQQ0I1Uzl3RVJUUk9QNUlCR2Q2VkdzRUY0aDVtXzNhUWVtNk5GRlhuQ29XaWQxZXJYQ0d0TUhqTzg4Z3FsRXF1Z2Ixb1B6Tmc1M0t1VHBQelVpc1V3dXRFSVRnN0R3QUhLY1JyLXJUb0pRM2dNRG96ZWZnbGRjc1I0OUNrcFRieWxrQWxOTjVqZHkyWk9RU0k0MnpOUkZ0cld5RVRqVkNTQmhUcl9DNnNUQkQ5dE5ydFFQV1BldU80Q2xJN2pVMTQ4UVR2QkhTRXZVQ2kyRnFoVU5MWE82dTRqR3hhN2U0cW1nR2FIakdoWm5aT0tfdnBRd1ZoM2cxZGlWeXfSAbQCQVVfeXFMTmdudWhqMGFNNTZqOHlQcjJuRHFyR0JqRjlhc21EV3ByN3U1VEh2Ylh2VUpxR0xQV0YxVFNOUEVGMDhUSGtfakFWbF9wV0RkQkNSZjRtQ3pfTDk4NVQ4OFE5RjM5TXIyem1Ybl9paUhIZktUSGFvTUJWUjVjNHM4a1ZiRDUxd0l4NVpCYUlLUUNGbFk3NFJsR2tXd214NUpGUV9lNnBCRFk1NU5zc2tSVUJINGFVc2NfcnFpX0RoaDBnQzd4QXA2a0Z6X3oxZ3Q0YjJ1ak5GUnBPTlQyYkFEdTFxMDZUakZPR3BOaE1kdWJyRlRSVk1XWm10RXcwMVp2azNGQUNvUzMxNEdiRnJLTVNZWkRHY012MjlsNWJpblRHMGdyZm9iMGlBUTNhZVRMMTZaa1Y?oc=5",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "building"
+      ]
+    },
+    {
       "id": "2581097436f9",
       "title": "EXCLUSIVE: Donald Trump Kennedy Center Vision Branded an 'AI-Cooked Joke' by Architectural Expert - RadarOnline",
       "summary": "EXCLUSIVE: Donald Trump Kennedy Center Vision Branded an 'AI-Cooked Joke' by Architectural Expert &nbsp;&nbsp; RadarOnline",
@@ -309,6 +311,20 @@
       "category": "研究",
       "tags": [
         "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "a167057d5d8d",
+      "title": "Precision Over Generation: How Nano Banana 3 Turns AI Images into Editable Layers - Parametric Architecture",
+      "summary": "Precision Over Generation: How Nano Banana 3 Turns AI Images into Editable Layers &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXNKbVlsSVRzZV9BTm9ISzJNYXhfX0VuUmJHMEZMc2ZHdy1YNHc3djRpaGNkYUlBTTJVTV96OUNvWjBCM2VfXzVIYXJiWWJ4MzFSdUhXRVdHTUM0WTc4bEktLWttR1djT3oxYndUQU9RVnM1OU5FRDN5SG1nWWJWdQ?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
         "architect"
       ]
     },
@@ -353,20 +369,6 @@
       ]
     },
     {
-      "id": "a452f4458ef8",
-      "title": "From AI-Generated Design to Better Architecture: Lessons From MeshMesh Maestro - Salesforce Devops by Vernon Keenan",
-      "summary": "From AI-Generated Design to Better Architecture: Lessons From MeshMesh Maestro &nbsp;&nbsp; Salesforce Devops by Vernon Keenan",
-      "source": "Salesforce Devops by Vernon Keenan",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWExXdEVxT3Q4UkxhS2lyV0I0SXcxbHFCTWpJS0JRZzBERmdzeVhyTzJrOThMOHF5MnpsT01abmo4azdDSUFHbHRCSmhQY2lPWHFvNE5DM2MyUVBMQ1QwY25ITGppT0tyUXN3Qm50WUdvZ3hKbTdWQTZFTFMtVGM3NVF1N1IwVmh2YVFaQzV2Z3R2MGhCTXloUC1jTGdwWkZCX3R6eTFQT09WcFJkamlj?oc=5",
-      "publishedAt": "2026-12-08T20:28:26.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "528493a3f424",
       "title": "Carlo Ratti on how the 6th Seoul Biennale will platform AI architectural experimentation - Wallpaper*",
       "summary": "Carlo Ratti on how the 6th Seoul Biennale will platform AI architectural experimentation &nbsp;&nbsp; Wallpaper*",
@@ -380,11 +382,25 @@
       ]
     },
     {
-      "id": "557bae7d2985",
-      "title": "Carlo Ratti Announces \"Open Seoul\" as Theme for the 2027 Seoul Biennale of Architecture and Urbanism - ArchDaily",
-      "summary": "Carlo Ratti Announces \"Open Seoul\" as Theme for the 2027 Seoul Biennale of Architecture and Urbanism &nbsp;&nbsp; ArchDaily",
-      "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNE8xX1hxS21aV1pJZWkwcGpXaGlJSTQwUWpBeW4zSU8zeVJ5czB5MTFDS3lneDZSdGRDUFBULXktZXl5dHkxQVFtcDhlcjJxakJfTEtkbUtCZTZESlZ2cWVUZ2hrTDJFamtZTjJPQUF2RTBhcXlfcC1qM2NiUkxHSUdjdUFmdkYwZVFaTjdzLUVwYW0tQURpanhmbGxZRFdKeFlnYmVBN1ZwVU5OT1dheEx4bUk4QWIxTlM5Z05CN3o5VWZuS1Z2M2Y4NGI?oc=5",
+      "id": "27311ed09feb",
+      "title": "Purdue interior architecture students explore human-centered design and AI in Indianapolis - Purdue Polytechnic",
+      "summary": "Purdue interior architecture students explore human-centered design and AI in Indianapolis &nbsp;&nbsp; Purdue Polytechnic",
+      "source": "Purdue Polytechnic",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDRrTmY1Rm5TT3A1Q0llZHJqNU5Jb2s5S0dSUzJBV2o5Vm9IUlk1VEUwRkRkZnE4Y25mWnpuYXdqZjVtOWRxN2NoWktoY1diT2d3dzAwS3E0cC1DTjJScVk4ZUJDSThsZ2RSSTVzNXZhdEpYc3NWM1htekFzM3B3azZ6cFpUSzFFVm9QYVBZaGtycC1ILVhsWFAyMDVJRy1rek5Cc08wamV5Q1Rhb0NNWVp1blJDRHpHR3c3NG1hczBXNm96b2c?oc=5",
+      "publishedAt": "2026-12-08T13:20:27.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "a452f4458ef8",
+      "title": "From AI-Generated Design to Better Architecture: Lessons From MeshMesh Maestro - Salesforce Devops by Vernon Keenan",
+      "summary": "From AI-Generated Design to Better Architecture: Lessons From MeshMesh Maestro &nbsp;&nbsp; Salesforce Devops by Vernon Keenan",
+      "source": "Salesforce Devops by Vernon Keenan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWExXdEVxT3Q4UkxhS2lyV0I0SXcxbHFCTWpJS0JRZzBERmdzeVhyTzJrOThMOHF5MnpsT01abmo4azdDSUFHbHRCSmhQY2lPWHFvNE5DM2MyUVBMQ1QwY25ITGppT0tyUXN3Qm50WUdvZ3hKbTdWQTZFTFMtVGM3NVF1N1IwVmh2YVFaQzV2Z3R2MGhCTXloUC1jTGdwWkZCX3R6eTFQT09WcFJkamlj?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "category": "研究",
       "tags": [
@@ -427,60 +443,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZ2lxVURteDhKZk5JNFcxVXkyaUJ4WmRJSW9ZQVpfSnZNb1hZZUVmWTUyaGhJM1ZKWlhoTFZyVVd3YXcxRVlWRHFqc2dFQWN3NV9Ic0p6bU9od2tKRmlsQ092N19tUHZBbEpiTXpLOWdIb1dVMkx4MnFNUkRoaVU?oc=5",
       "publishedAt": "2026-12-06T08:00:00.000Z",
       "category": "生成式设计",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "1a6df425318d",
-      "title": "Your Personal Agent Has Arrived: OpenAI Dots Reach Users Worldwide - Parametric Architecture",
-      "summary": "Your Personal Agent Has Arrived: OpenAI Dots Reach Users Worldwide &nbsp;&nbsp; Parametric Architecture",
-      "source": "Parametric Architecture",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DeHFxLWhDaFI2VEdaZUp1Q2NrY2V1d3U4a2lvNU5xMVpTcGxWVUtXRVd6emdEdWNYQVBYMzlZVDE2aTFPblhCdExhbDNKR3pxbnlGTDFSSW1QRFRINi04aGUxeDFkekNHYm8wWHRvZnBzUnh3bUE?oc=5",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "category": "生成式设计",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "00ea55ec40ad",
-      "title": "IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters - NewsAffinity",
-      "summary": "IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters &nbsp;&nbsp; NewsAffinity",
-      "source": "NewsAffinity",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzFFeTRiODhyQURCSVJxbmRQcnNKclliM2hEQUhMVHR4TkV5OEtVNlB4Mkg5M05WblZ1TzlSaEg2ZFFPVmpRY3ZwN1pEOUxNYnUwX0tWVG90Umxtc1NtVXJZVUswZ3JVd1d3eF9NbDhxZkJveXFkNkNUcWNDcUdYWVY2Z0hlZVROQkI5YVZiZGIwdXpJN1o3MUF0YXdVbVdjTWw2V1RB?oc=5",
-      "publishedAt": "2026-12-05T12:24:35.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "eb7e002410e7",
-      "title": "If Everybody’s Using AI, What’s An AI Design Studio For? - Common Edge",
-      "summary": "If Everybody’s Using AI, What’s An AI Design Studio For? &nbsp;&nbsp; Common Edge",
-      "source": "Common Edge",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFBUS3cyc3RKd25NaEU2RU4wTURkTnY1NlY0ZjFobUw2R25VNTgzSmVpc05vTUJHYmpKa0VzVGMtWG9fYlAyM055cUNpd29UTzZXcFpRb0NIb0t0cHZMbG40RnRUczA2TlMxei1RM2Fia2ZNN0NOX3RjTEYxSmg3UTlR?oc=5",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "538a07b5d9a1",
-      "title": "Textual Architecture: Designing with Words in the Age of AI - ArchDaily",
-      "summary": "Textual Architecture: Designing with Words in the Age of AI &nbsp;&nbsp; ArchDaily",
-      "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTQ2V09nZ2NrZnBXc3JONnBZdzczVll3TmNCdFFuNDJ6dmFJd3ZUWm5MRDhKMjhNczNodkZHa2Z6TFJNYThFSHhsWDZHRjQxU3J1MG11MWNMVjMxRHZNZ0RIeS1PdlFmTzZMeGF2NVNrWF9ROGVMeUt5d1k5YkMxeUduaEF1S0NscHBiUm84N20yem5Hb1dv?oc=5",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "category": "研究",
       "tags": [
         "ai",
         "architecture",
