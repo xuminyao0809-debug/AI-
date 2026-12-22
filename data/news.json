@@ -1,17 +1,82 @@
 {
-  "updatedAt": "2026-12-21T01:13:18.865Z",
+  "updatedAt": "2026-12-22T03:18:03.062Z",
   "items": [
     {
-      "id": "92bb4db8f4f9",
-      "title": "Symatics Develops Compiler-led Processor Architecture for Low-latency AI Inference - EE Times India",
-      "summary": "Symatics Develops Compiler-led Processor Architecture for Low-latency AI Inference &nbsp;&nbsp; EE Times India",
-      "source": "EE Times India",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcksybVl2akJUdEhQWFROYk9ROTNpMjMxSHJpdGt0LVNEb3RoY2R0b2VuTk9LZkJvanpsdFhXWU8wNHJJNk8wRkFDWno3bjVWX1B5ZWctRXZDdWJHVk43OTZHUVktNF9FVHpaOGgzLVVJVWhtN2pWNGkwZlF6dHEzTVZpdTUzUFY4QVQ1QWNwTXF4UXpFRTgxY2lERVR0WjlhOVdJSVNrSjBYcEJfcGVv?oc=5",
-      "publishedAt": "2026-12-20T23:34:26.000Z",
+      "id": "ed20b844f2f3",
+      "title": "Mandeep Singh discusses system design evolution and architecture drift in AI era - TechGig",
+      "summary": "Mandeep Singh discusses system design evolution and architecture drift in AI era &nbsp;&nbsp; TechGig",
+      "source": "TechGig",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmw2LUVUa1BqaUVNLW54M25FeUVIN1FUVjBjaDFoMTBqcTMtUFBxaWRhSi1mWlBCd01Nd0tIc05sVlg0Ync4eGNCdjBZT3RtdjhqVFByd2xZTmlfM1h1SU9PWGlWZ214dmFMU01OMDh6Mk1DX0RLZmFkWm5femFTcjg4aTFDUFczNmZCeS01ZEl0aUVabWVWQl9KajF0WVZtX1hiN0lCMVZPc09XV3FOWVlHR00yLTFZblpJRzMtSnZUS3dFSGdYWjJXbkdXdGFobGfSAdcBQVVfeXFMTUhtMy1tbE1OaGExazlfYktfdkI2MmtyWEhtR0VoQ0dMZW00UVlKQ0ZSX2RmRnFnVmNCdktKQ0tpZm1MWEhpd2w4ajJOUjZaUG9RMnJkQmhvWHlQeVdPZ0ZQdXNteTd2R0dRODZreUVlZ05qLWJZUGg3a3VjX0N3bmpVSGRjYVBacHFseVA0UUdRV0xTWDhXa2JRSkVBSXFFQ19aM2lyUmZFWFNldkRLWDluMmFjVTZQanBZUEF0WnU0MVUyT1ZEVThjOVF4bXd0OGx5eVNLQ2s?oc=5",
+      "publishedAt": "2026-12-21T15:11:03.000Z",
       "category": "研究",
       "tags": [
         "ai",
         "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "dae66db05211",
+      "title": "Ten 2026 Exhibitions Showcase Timber, Aalto Design and Ai Weiwei’s Detention - freeyork",
+      "summary": "Ten 2026 Exhibitions Showcase Timber, Aalto Design and Ai Weiwei’s Detention &nbsp;&nbsp; freeyork",
+      "source": "freeyork",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVXppbHpSSzV3cXdGQUN5bGQ4SnpEU2FnN2FPc0lvaHl2MUtBZ29jYmdLT28wa0pNUUxnY1owOFlmSi04TlVvbHMtMWZJRkJTV1ZaR2xHSzJIeHU4UVNMR3BabDVNQ0VpUWJIMnh5YkdOdw?oc=5",
+      "publishedAt": "2026-12-21T13:55:30.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "446ed189c9d3",
+      "title": "Cortegaça Funeral Chapel / L.M.C.O. - Arquitetura & Design",
+      "summary": "This project allowed the creation of a new centrality, granting the main church its proper urban character and well-deservedprominence, ther...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190308/cortegaca-funeral-chapel-lmco-arquitetura-and-design",
+      "publishedAt": "2026-12-21T13:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "2e65e0b7fd84",
+      "title": "Why AI Workloads Need a New Cloud Infrastructure Architecture - Nasscom",
+      "summary": "Why AI Workloads Need a New Cloud Infrastructure Architecture &nbsp;&nbsp; Nasscom",
+      "source": "Nasscom",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1pYdE8wMVRFTElCY2N1Qnd2eGpDRmJ0VnE4RE1RcFJvY28xZ3YxSUtiRGpBQmc4ek5xRnJ1a09CcnJidWtJS2p4N3I3elM3MmRJRGg4Q004YXZwUWZpNjJROFpveGdReFhWSHNRSFlXbnhVdWFaXzA2RnV5WEdzbG1VMDBTWmxHYWRXbGFqQjk3cW8wRGFFcHltWWZXMXVEVms3NnJR?oc=5",
+      "publishedAt": "2026-12-21T07:40:42.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "675fe5606f55",
+      "title": "Who Is Architecture For? Latin American Architecture in 2026",
+      "summary": "\"We are builders of a society,\" stated Paraguayan architect Solano Benítez during his lecture at the 2026 Buenos Aires International Archite...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190266/who-is-architecture-for-latin-american-architecture-in-2026",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "e194011cdb5b",
+      "title": "AI-based models: A new architectural turning point for the technology world. - Vietnam.vn",
+      "summary": "AI-based models: A new architectural turning point for the technology world. &nbsp;&nbsp; Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VTR09YX3pmN254RmxQaC1rYnhXdkFSRzZBd1AwY3NzdnJMSXktcXRjYzctWFJVUFN2NWwzdy1iYWpqRGVUWk9uU0RaNFludGJaUnVEN01pSnJkTmZCajJfTWNDcmxyQkF3NHN2d24tWVJiWnQzaUNETXQ5RktYN3gwOS1IYS01VzZjTVV5OHZEdDFhRDFqd3BqN3JnZ1pJeXZr?oc=5",
+      "publishedAt": "2026-12-21T03:58:05.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
         "architect"
       ]
     },
@@ -22,6 +87,20 @@
       "source": "Business News Nigeria",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPel9UVDBzVlhyYXFKVVVvS0liaUtpemlEaF8xUjBOMjdiSUlBb1ZMRHpHbGZNLWlTSVZfcS1LV1VqaXZrLUdENlM4a2Eyd2lYVUZKR0J3a05XOGIwbVRXUWM3a2pZYXM2Y0kwR3hObWYySVhTVm1rS3B4bDJWRUJtZFphWU1SeXpMR09tQjBuTFQyQkxabG5nNzdDaHVtbVNRY3haVmo4YV8wQmdsMExZWA?oc=5",
       "publishedAt": "2026-12-20T18:01:48.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "aaf6c7bc7aec",
+      "title": "Qualcomm Charges Into AI Data Centers: HBC Architecture Breaks Memory Wall, Meta and Microsoft Place Orders - BigGo Finance",
+      "summary": "Qualcomm Charges Into AI Data Centers: HBC Architecture Breaks Memory Wall, Meta and Microsoft Place Orders &nbsp;&nbsp; BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hb3pCc0kxWGFHZmt6ZUUzWVRrX2trN1I2OHJuTWN0RjVCWTd0N3gwOHEyREtzRUEtVEJrUDlTTnBHc1JYczdHOHJnZFBWMHlpS1dQcF9KZy1ZVnFod1lNVUxMTDl1RTdGMDJNeWVmbG8zazE5dUE?oc=5",
+      "publishedAt": "2026-12-20T15:24:39.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -116,6 +195,20 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xSmgzZ0xOOUh1cnMyQmhjU2pMNWdWTjZFeDhFWHpUTXZXZnBqTE1LanpBcUVDTFRFb2lRdlhQZzU5ZDFURVd6REVycDU3OGNXNHZhUU04OXdTa0haRzBtdkJuNVZoNlVZcjB4cm9TMEQ?oc=5",
       "publishedAt": "2026-12-17T10:30:00.000Z",
       "category": "BIM / AEC",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "3aaf3c7c3d33",
+      "title": "Symatics Develops Compiler-led Processor Architecture for Low-latency AI Inference - EE Times Asia",
+      "summary": "Symatics Develops Compiler-led Processor Architecture for Low-latency AI Inference &nbsp;&nbsp; EE Times Asia",
+      "source": "EE Times Asia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWHl2ekhXbnVoVU5SWi1RbW5xX3c1VTM2VWZmSU4wN0dUOGczNC1zaTBqWjVSSF8xUDdYNkhpRDBfVmxGMHRHRDdoMnJMWFQ1UnhfOEdsVVBRbG0xR0hsWWJ1Z0NIaS05RWhKLUJLTC1hY0pyUlpnQXpDMHQ3aUNQUXFmMTExbjc1S1pCd1JQQzJ6R29PM3RoSURodWhwTmpPR3EweEtBUzZrbjQ?oc=5",
+      "publishedAt": "2026-12-16T23:27:24.000Z",
+      "category": "研究",
       "tags": [
         "ai",
         "architecture",
@@ -255,7 +348,7 @@
       "summary": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace &nbsp;&nbsp; ArchDaily",
       "source": "ArchDaily",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUJ2Vmx1VVlUbVE5TzNFVS1HMVZPSE1OOG1WT0lMUllQTDNBdUFzdWhRMUV1MUw1Tkx0UWw5MmhZYnNpT2s2SXFPMTlkeG55N1B4U3J1RS1wdkpaTnF1cldPcGJISEVPVk9keHdJWnhNUEtOUTJiVDZIdkh2Wjl2TEVaYm1TQ3IyWnVEa3BJX2lWUWtoX2czQ1hyX0tlclYtaTRHSm55Z25qZG5KVXBoMw?oc=5",
-      "publishedAt": "2026-12-11T11:45:00.000Z",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -268,7 +361,7 @@
       "summary": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare &nbsp;&nbsp; GovCon Wire",
       "source": "GovCon Wire",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYU1zSURwZXBfMTZZWDhRb3lxemNQbGJJeHUxYXhuMmxLZTk0VXBPWkgzMGpCZ2lDcWduQkdRVDlBRHRILUFsN2ZPa2NqYWl4T2t5UEdxVkJ4c1poT3FZdVhGX1JZTlY5WkhpbklrdHEwMmZSQS1FZU1vTHpzTkFUQXBwSXJVVUxpcEtIS2hKTGdrVEJZSTZwOFEweFBlbThZNmpkc2ZNdnItWUdwMEhtYw?oc=5",
-      "publishedAt": "2026-12-11T10:18:43.000Z",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -357,18 +450,6 @@
       ]
     },
     {
-      "id": "e073f5ae23ef",
-      "title": "Brutalism and the Walkman inform design of Nothing's first AI product - Dezeen",
-      "summary": "Brutalism and the Walkman inform design of Nothing's first AI product &nbsp;&nbsp; Dezeen",
-      "source": "Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "id": "528493a3f424",
       "title": "Carlo Ratti on how the 6th Seoul Biennale will platform AI architectural experimentation - Wallpaper*",
       "summary": "Carlo Ratti on how the 6th Seoul Biennale will platform AI architectural experimentation &nbsp;&nbsp; Wallpaper*",
@@ -402,60 +483,6 @@
       "source": "Salesforce Devops by Vernon Keenan",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWExXdEVxT3Q4UkxhS2lyV0I0SXcxbHFCTWpJS0JRZzBERmdzeVhyTzJrOThMOHF5MnpsT01abmo4azdDSUFHbHRCSmhQY2lPWHFvNE5DM2MyUVBMQ1QwY25ITGppT0tyUXN3Qm50WUdvZ3hKbTdWQTZFTFMtVGM3NVF1N1IwVmh2YVFaQzV2Z3R2MGhCTXloUC1jTGdwWkZCX3R6eTFQT09WcFJkamlj?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "557bae7d2985",
-      "title": "Carlo Ratti Announces \"Open Seoul\" as Theme for the 2027 Seoul Biennale of Architecture and Urbanism - ArchDaily",
-      "summary": "Carlo Ratti Announces \"Open Seoul\" as Theme for the 2027 Seoul Biennale of Architecture and Urbanism &nbsp;&nbsp; ArchDaily",
-      "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNE8xX1hxS21aV1pJZWkwcGpXaGlJSTQwUWpBeW4zSU8zeVJ5czB5MTFDS3lneDZSdGRDUFBULXktZXl5dHkxQVFtcDhlcjJxakJfTEtkbUtCZTZESlZ2cWVUZ2hrTDJFamtZTjJPQUF2RTBhcXlfcC1qM2NiUkxHSUdjdUFmdkYwZVFaTjdzLUVwYW0tQURpanhmbGxZRFdKeFlnYmVBN1ZwVU5OT1dheEx4bUk4QWIxTlM5Z05CN3o5VWZuS1Z2M2Y4NGI?oc=5",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "0e6c4b6ba284",
-      "title": "Sustainability is now a necessity, not a choice in architecture: Arun Sharma - ET Realty",
-      "summary": "Sustainability is now a necessity, not a choice in architecture: Arun Sharma &nbsp;&nbsp; ET Realty",
-      "source": "ET Realty",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeEgzX3dJaXZBZF9NM20yTS1yeUo2T1pYcnYwQ1JIV05salFEYWotX0ZVSW44UFlXUTQxQ3l3ZWJwQkN6NWdYTEZnSGs3eENLcTBIa24xZzRaNXVwQ1VuWllaTWN1cmp6TG80YThMZS1feUgtelpqb2xDcTNIdFQwZ09FUkVtNlJIOUY3TzdVeTFHZnRIMmRESzNIbVhwUVBLTUN3WlZlRzVoN0oxX0xuVVpsbkZSdHpuRlV6eWNXdnJ4UXpWT19pNVBTQWxlMWFG0gHWAUFVX3lxTFB6SlhzQ3ZxcjRXN1FJbXNTSlp2U2xCNlBEaGZLcjFLbWJJUzZ5dm5ZZ3h6eWNUNFhhSGVySlBHTlN4Q21Id2ZRREtwYWZZeElwTmVJZnNzbGRQbnNCR1pQLTVtWjBqZTc4bzJ5d3d1SllqNHAtRHNqSXNkMUlIb0pWcWFNZnpBREMySHI2OG9pV2EzTVVqeDRqa3I4bnd2dk5QMnRHb3U1WTd6QWQxRW5ocmJfY0d2TXBPSWVQdTMzbWE4MkpsVDBYVTFISFVQYktQb3pkR1E?oc=5",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "78449d2cdf4d",
-      "title": "Canva launches Cora, an AI design agent it says runs at 90% lower cost - MLQ.ai",
-      "summary": "Canva launches Cora, an AI design agent it says runs at 90% lower cost &nbsp;&nbsp; MLQ.ai",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTDJ2LUVsT3J6dHJ2ZkRBakhnUzQxWUhOTlNVQXQ3RS1HMmNMYWhEMmgyR2t2dW1PT1c3UERYaEl5a0lIVFQ1dVN1anNJQ1IwUzN4Z1k4UllBQ25yVk5LLWlraXgzNkxDX3JUMEYzSlZxY0l4OUhpMDcwRUZLRWxFS3hCRXd4d0t3cTZ1dkk1MlVoazF4cDZsU0x1dHd6ZndhMlZjUnNJdV9ZMmpkM1Bzb3N5QlB0ampEdFNRZ1ZoVlpvX29GUkE?oc=5",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "07df807ce502",
-      "title": "The expansion of data centres: balancing digital growth with sustainability - Architecture & Design",
-      "summary": "The expansion of data centres: balancing digital growth with sustainability &nbsp;&nbsp; Architecture & Design",
-      "source": "Architecture & Design",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXBpVjh4dnk5YUpRSUJjUmxHbmd5dU1oNTByQU5WOG5EbVN0SXBLMkZXYTFhSnNsTnJSY29WRmJZeXA1YlRrR1EtNG9aX3hMSTE4MlZkbGVzZjFLc0tsVWtwU2hnZVB3bVYzcVR3by1zc09mQUdXaW1uYl9kV2lfRko5djFURGhwUDZjZ0phZDAtS2x1RlNNSmthQ0tZbTVTWGhaSFFveEtoLWw2ZWRBRlhrTTlNV2NZRjhDOUlMdm12ZnA4OWRwNkdyOXZvZGtIMVJ5WnE1UQ?oc=5",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
       "category": "研究",
       "tags": [
         "ai",
