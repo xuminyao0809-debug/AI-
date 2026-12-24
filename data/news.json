@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-23T02:14:59.283Z",
+  "updatedAt": "2026-12-24T02:33:07.016Z",
   "items": [
+    {
+      "id": "0f4f8341d5a5",
+      "title": "Beyond the CIO: Architecting the Enterprise for the Age of AI - Digital First Magazine",
+      "summary": "Beyond the CIO: Architecting the Enterprise for the Age of AI &nbsp;&nbsp; Digital First Magazine",
+      "source": "Digital First Magazine",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1ZHTVlxeEdyd1RFbkNEeTVCQnFvQXYwb0NwYmRIU0NobUtrRHNKSDF2ckpLOVd1RDdPTEVtMVA4U0pDYWlmOUJORlJVZ05Rd3BqZEZaTEZ2UkptLXROUjY4dzdjZXBhZW1DYTU4TDVXUXJsRXZlWUhvN1lqeERzU2lMUkNmeHloSVZaRXV1RnB1VE4tLUF1bnVNN3R3eEk?oc=5",
+      "publishedAt": "2026-12-23T11:53:12.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "bce41a01a40f",
+      "title": "How Artificial Intelligence Is Transforming Data Centers - Parametric Architecture",
+      "summary": "How Artificial Intelligence Is Transforming Data Centers &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rVWNQQXN1VFFXeHZvN3ExbDl4NEJrZ1BEUWZfRG96Z1dkUFBlMUswdVA2bFItSVpuM1ZpUFpkMUlMbEpVdnBxWThCUmNSX2hMWVcyaTN3eF9hUE4xUXIwNEU0VEQ4a2duVkx6NnlPUlRKRG9zZnhfV0tDZEc?oc=5",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "artificial intelligence",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "c9e02d98dc0d",
+      "title": "After Dark: Lighting Better Journeys from Street to Seat",
+      "summary": "Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting ...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190801/after-dark-lighting-better-journeys-from-street-to-seat",
+      "publishedAt": "2026-12-23T09:15:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "beff630c29ee",
+      "title": "Dancing Turtle & Snail / Chiangmai Life Architects",
+      "summary": "Two sculptural bamboo pavilions, designed to evoke the forms of a turtle and a snail, appear to dance with one another amidst the tropical l...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangmai-life-architects",
+      "publishedAt": "2026-12-23T07:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "f19ea52864b6",
+      "title": "Sun Rock / MVRDV",
+      "summary": "MVRDV completes construction of Sun Rock, a built manifesto for Taiwan's energy transition — Construction has completed on Sun Rock, an oper...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190564/sun-rock-mvrdv",
+      "publishedAt": "2026-12-23T06:00:00.000Z",
+      "category": "BIM / AEC",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "1b8e29f61e8e",
+      "title": "Enterprise data architectures need flow-first graph design for AI agents - TechGig",
+      "summary": "Enterprise data architectures need flow-first graph design for AI agents &nbsp;&nbsp; TechGig",
+      "source": "TechGig",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUFVnWWdERFM1QU9zb0RWWFhYTzRpSmgydzZLcTNXSU5mSW83TjctOU80TlpUMkhRRjY1bkFFZW5YVm1rSndtTTh4NFR0aTNMQ18tTkVnbHpEVk1LM1cyQURqWEVadVpNSkVtNEJybTVVVVBLTXJ3ZFpGYnVNckt4NGVXZ0JYdHJVUHgtS0ZESFhqLWlLZkVUN2VRVU9QeVBWZzdRaWhzNmpOUlVmSjdORmtGVmJSSjU4NFdlUnhGekphcUg0cThwTGp4Nzd1eFF4dzJxOUFIMzFKSkZ5Yk9td19EOXZjT09icTNuamxNQkd4cmo5cmlVOHhvTzDSAcwBQVVfeXFMTjVWTkJOcWhaWmg1UHctUWwta284WGtYZGQ4eG80cEt1enRrVHpLZjFpYVRpS1J1MXJXYUpOY053V1o1MDdTVFNLM1NMNzB3TUpYa2ZqQ1ZlWGNsU0ZadEthUFRVZE1ibF9LVTJZZVZxaEo4NEllckEtNkJEY3VJN1BVQkZaaHFZd3JxWWNRVHllS3BqRDVhT2VFU3RveDZvbnV1NXBzWFdVQ3Z2bzAwdVExNjNHM1dSUmcyZG5zQmhSd2tYemZEUXJJN0tC?oc=5",
+      "publishedAt": "2026-12-23T03:14:56.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "32d7157ef40b",
+      "title": "OpenAI Voyager Takes AI Into Advanced Chip Design - www.techbarrista.com",
+      "summary": "OpenAI Voyager Takes AI Into Advanced Chip Design &nbsp;&nbsp; www.techbarrista.com",
+      "source": "www.techbarrista.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VRVBJcTZUeUQ1NVVKVzdZaVJXSFg1TmNhNWs2eDMtd0thaE9DaEpNOEFuM2dReFRHWGoxUkQxSTZCT19LblZNbjlleWJVTDUzYjVGUWc0RlNHS3gwZ2I5LVFxeFliRkU?oc=5",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "id": "a7d37598c31e",
       "title": "Ébanos Service Pavilion / Maite García-Lascurain + Taller MGL",
@@ -55,33 +146,6 @@
       ]
     },
     {
-      "id": "cb55da9a5235",
-      "title": "The Rogelio Salmona Latin American Architecture Award Announces 17 Finalists Fostering Open and Collective Spaces",
-      "summary": "The Rogelio Salmona Latin American Architecture Award is a Colombian prize aimed at promoting projects of urban interest that help build ope...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190614/the-rogelio-salmona-latin-american-architecture-award-announces-17-finalists-fostering-open-and-collective-spaces",
-      "publishedAt": "2026-12-22T05:30:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "f6e713c26912",
-      "title": "Designing Around Timber: What Architects Learned About Wood in 2026",
-      "summary": "For years, timber has been promoted as a sustainable alternative to concrete and steel , often treated as a direct drop-in replacement withi...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190197/designing-around-timber-what-architects-learned-about-wood-in-2026",
-      "publishedAt": "2026-12-22T04:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
       "id": "8be2e414136a",
       "title": "8 best AI tools for architects: documentation + visualization guide - e-architect",
       "summary": "8 best AI tools for architects: documentation + visualization guide &nbsp;&nbsp; e-architect",
@@ -91,20 +155,6 @@
       "category": "工具",
       "tags": [
         "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "b08047633676",
-      "title": "ARCH & BENCH: Adaptive Reuse of Mock-Up Walls / 2×2 Architecture",
-      "summary": "ARCH & BENCH stands beside Jinsha Academy in Haicang, Xiamen . It occupies Site 5 of the waterfront initiative curated by Zhang Lufeng, Chai...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190537/arch-and-bench-adaptive-reuse-of-mock-up-walls-2x2-architecture",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
         "architect"
       ]
     },
@@ -142,18 +192,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVXppbHpSSzV3cXdGQUN5bGQ4SnpEU2FnN2FPc0lvaHl2MUtBZ29jYmdLT28wa0pNUUxnY1owOFlmSi04TlVvbHMtMWZJRkJTV1ZaR2xHSzJIeHU4UVNMR3BabDVNQ0VpUWJIMnh5YkdOdw?oc=5",
       "publishedAt": "2026-12-21T13:55:30.000Z",
       "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "446ed189c9d3",
-      "title": "Cortegaça Funeral Chapel / L.M.C.O. - Arquitetura & Design",
-      "summary": "This project allowed the creation of a new centrality, granting the main church its proper urban character and well-deservedprominence, ther...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190308/cortegaca-funeral-chapel-lmco-arquitetura-and-design",
-      "publishedAt": "2026-12-21T13:00:00.000Z",
-      "category": "案例",
       "tags": [
         "ai"
       ]
@@ -210,19 +248,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "ed0cde7be258",
-      "title": "Architects and Designers Urge Hochul to Sign Four AI Transparency Bills by December 19 - freeyork",
-      "summary": "Architects and Designers Urge Hochul to Sign Four AI Transparency Bills by December 19 &nbsp;&nbsp; freeyork",
-      "source": "freeyork",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xR2tqb2trdjBmTFlZUGt1OGZsSEx1WEJycHpfQ0NyN0tPZ2hqMG1nU2k1QmhCbEZDWjYtb1ZCbmFReTdsc0ZPSk95RXBRYUlZRFdBaVFKNDctaUtMRzg0?oc=5",
-      "publishedAt": "2026-12-20T08:22:29.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -351,20 +376,6 @@
       ]
     },
     {
-      "id": "d538a701e807",
-      "title": "Architecture and design groups ask New York state to support AI transparency - Dezeen",
-      "summary": "Architecture and design groups ask New York state to support AI transparency &nbsp;&nbsp; Dezeen",
-      "source": "Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HVlJuV2VObzlNWWtwakczUHpBSkh0T1dYSFRNVUkwQllDM3JBYkNWRFI5UUhqMlRMNjFFZG5WVGlXVV80TE5ycC1WMlZTbU5TNjlGSW54RzRUR2J2U3daem5hMlBXc0Y2TklCT0lVREdlMENRRGlMRw?oc=5",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "cc11f00e92c8",
       "title": "AI Plot Twist: Arturo Tedeschi From How to Why - Parametric Architecture",
       "summary": "AI Plot Twist: Arturo Tedeschi From How to Why &nbsp;&nbsp; Parametric Architecture",
@@ -394,6 +405,20 @@
       ]
     },
     {
+      "id": "d538a701e807",
+      "title": "Architecture and design groups ask New York state to support AI transparency - Dezeen",
+      "summary": "Architecture and design groups ask New York state to support AI transparency &nbsp;&nbsp; Dezeen",
+      "source": "Dezeen",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HVlJuV2VObzlNWWtwakczUHpBSkh0T1dYSFRNVUkwQllDM3JBYkNWRFI5UUhqMlRMNjFFZG5WVGlXVV80TE5ycC1WMlZTbU5TNjlGSW54RzRUR2J2U3daem5hMlBXc0Y2TklCT0lVREdlMENRRGlMRw?oc=5",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
       "id": "03cd64f0360f",
       "title": "Architecture Education Needs More Than AI Tools - I+S Design",
       "summary": "Architecture Education Needs More Than AI Tools &nbsp;&nbsp; I+S Design",
@@ -413,7 +438,7 @@
       "summary": "Open by Design: How GCCs can become the engine of enterprise AI without lock-in &nbsp;&nbsp; Livemint",
       "source": "Livemint",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5wMTllQzVGUW0wTHBHaXF1RFBVUXRBZ0hXeWNPY0J4dF8tdnB1QVF4QnV1cVdoeHZKZVE2U0VqMnhGZ3dfd053UjZXcXJscm1GNEdYemZubDJBU1pEN21kRXRGYVNvcng5Rm5kLXEzdlhpYkp1bWpQR3o4SGdXaUo4eURxVUtpbklsUWVMYjI0Zkh6THVfLXB3M3E1Mmw3SnQ4NW1BOVhXQWFtNFlJM0g0czRTekprb1doeGROMExPT3I3ZFBFeFNrOGxzWE1H?oc=5",
-      "publishedAt": "2026-12-14T12:13:47.000Z",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
       "category": "研究",
       "tags": [
         "ai"
@@ -434,6 +459,19 @@
       ]
     },
     {
+      "id": "604a97270032",
+      "title": "Gallery of How AI Gives Architects More Room to Explore with a Flexible Design Workspace - 4 - ArchDaily",
+      "summary": "Gallery of How AI Gives Architects More Room to Explore with a Flexible Design Workspace - 4 &nbsp;&nbsp; ArchDaily",
+      "source": "ArchDaily",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcVhlRksxZTVKX3Y3VG5xMW5BTHV6NGczSlkzb05fVjBaMGNLZDluWl9Zd1lWcW9DVnZNeFRPbk5CX1NXSDQ3cDhZRU54VzZTV000SFRmRmtqbURrZ01abzdHUnF5eHY1SGE5eV9ldTBNWmtCWDl6WG94dTZfWk5fSmhBdGZzWGpqT2I2b0JraFRsZ0c4NXo1TlkxNkhKbE5yNFRkN2k1NXhVQjhHQ3dQMC1EbVFESV9tWkpmUVBKS25zQTlyYjJkYW02NXM4R2ptczNZWEpCLTdaLTQzbHhoUU9WR0VIM1NzN1ZxSEtSMEUxdG5fVGJlS3FyTExpeU1pZGlwSGh4Z1RSUFBrQ2JuVkVhT2ZJQUtEbGhqWUkyQl96YkEyUXh3dU8tSGtfWDEwZE1WVFI3WjFKcnZuSFJOV3ln?oc=5",
+      "publishedAt": "2026-12-11T12:55:35.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
       "id": "df32bc270cc7",
       "title": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace - ArchDaily",
       "summary": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace &nbsp;&nbsp; ArchDaily",
@@ -443,47 +481,6 @@
       "category": "研究",
       "tags": [
         "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "84ced0c7cae8",
-      "title": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare - GovCon Wire",
-      "summary": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare &nbsp;&nbsp; GovCon Wire",
-      "source": "GovCon Wire",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYU1zSURwZXBfMTZZWDhRb3lxemNQbGJJeHUxYXhuMmxLZTk0VXBPWkgzMGpCZ2lDcWduQkdRVDlBRHRILUFsN2ZPa2NqYWl4T2t5UEdxVkJ4c1poT3FZdVhGX1JZTlY5WkhpbklrdHEwMmZSQS1FZU1vTHpzTkFUQXBwSXJVVUxpcEtIS2hKTGdrVEJZSTZwOFEweFBlbThZNmpkc2ZNdnItWUdwMEhtYw?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "1ff701656685",
-      "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing - CNN",
-      "summary": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing &nbsp;&nbsp; CNN",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "cba73fb8df7b",
-      "title": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora - The Manila Times",
-      "summary": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora &nbsp;&nbsp; The Manila Times",
-      "source": "The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQU9lQXlsMUtXQ1FfQ1FaOEZuQ3hqZVpVX1BhV3pxLXg3ckNLOUxGZktqQjFCWnU3VkZGS1NEcWJtM01MbUIyQUVhLXR4Z3lBZW92akxnVTN2ZFA0OHJVdWF3YWZyRjdDb2RwYm9XZHpNRXBvbXZlRHFyakJxTFhZUzB4RDVUYXBNQ29ON1RMSzFZcXo2T244ZklLSUpRNEx0cFppcW1Fc3BsdlpkQWRQbXo1cWZoRkxjcFdOcGZvei1WLWJTQlZfOTZLM09lVUxvMW5aVjc0VERzQnUxZ1k4SFdXdkVUYWRO0gHuAUFVX3lxTE1qQTBwMDdwMHdpa1lCSkYxZmlNVkRPUDdlOHdSM1Q5N2l4TnQ1QVF5QVVvVVFSYWw5SEdOY212WDFISEM4czRDYzFHUHBvVHBtdjVaVE4xNUltV09UQXNkUjNZUDJCTmE5N09BVHcySGtsYm83UkRwN2JVaWhOOWt1VDRzb2RmbUJMQzEwaDZZUF9OWEFPZkpWLWVyMWsxZFFTZElFNGMxZ0R1T1o1emZyYmJETjVkQ054Rlg4ck9pbFllLVJPYko5VGNMa2ZhVnJTN3ZxeUhjdUNnbDQ0MXAtOFhNb3JGQmNCd0xNSFE?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
         "architect"
       ]
     }
