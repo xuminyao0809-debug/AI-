@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2026-12-24T02:33:07.016Z",
+  "updatedAt": "2026-12-25T02:30:26.605Z",
   "items": [
+    {
+      "id": "4c5713c8a497",
+      "title": "InfoQ releases 2026 architecture report focusing on AI agent trends - TechGig",
+      "summary": "InfoQ releases 2026 architecture report focusing on AI agent trends &nbsp;&nbsp; TechGig",
+      "source": "TechGig",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUklFeXV0NW1YTV9yeDl5aV84NXlwLWRjRVRzbTlIU0NXUlFlVUVGRnhMMTlodTJpRWw2c2NYOXFBMzMwNDVKekc1Q0FxWGo5YkFCMk9HSmRSWDNBNm5QYzFvMGpwTHg0ZE5OQ1lCaDduOGtiNnlsRkMwUFhwWFg1ZUdCeTQyX0FBVVlIQ0hCRW9OTmdRNlNSRDc3S2Z0RnUxTlN6Z0E0N0xSYldBM0xSV0JjM19oZFN6ZWVKcGp0dGtCOFFQRkHSAcYBQVVfeXFMT1JJRXl1dDVtWE1fcng5eWlfODV5cC1kY0VUc205SFNDV1JRZVVFRkZ4TDE5aHUyaUVsNnNjWDlxQTMzMDQ1SnpHNUNBcVhqOWJBQjJPR0pkUlgzQTZuUGMxbzBqcEx4NGROTkNZQmg3bjhrYjZ5bEZDMFBYcFhYNWVHQnk0Ml9BQVVZSENIQkVvTk5nUTZTUkQ3N0tmdEZ1MU5TemdBNDdMUmJXQTNMUldCYzNfaGRTemVlSnBqdHRrQjhRUEZB?oc=5",
+      "publishedAt": "2026-12-24T23:25:28.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "52f91ae220c2",
+      "title": "When Algorithms Fail, Who Answers for the Building? - Parametric Architecture",
+      "summary": "When Algorithms Fail, Who Answers for the Building? &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbi1aNW1jZlJEMm5nNG1iMDFjN3o0dmx0bnNCaXNBMHpTTlU2T2phTFpzZnlzNHRmOU1OWUJWdGE2VHF6SC1LUlFNc0F1UjBSYzNmVWJZQTdJVndGX1BnOGR5alY4bndXaUxqSlo5cFdydG82aGt2TV9GY0Rsb28?oc=5",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect",
+        "building"
+      ]
+    },
     {
       "id": "0f4f8341d5a5",
       "title": "Beyond the CIO: Architecting the Enterprise for the Age of AI - Digital First Magazine",
@@ -55,18 +84,6 @@
       ]
     },
     {
-      "id": "f19ea52864b6",
-      "title": "Sun Rock / MVRDV",
-      "summary": "MVRDV completes construction of Sun Rock, a built manifesto for Taiwan's energy transition — Construction has completed on Sun Rock, an oper...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190564/sun-rock-mvrdv",
-      "publishedAt": "2026-12-23T06:00:00.000Z",
-      "category": "BIM / AEC",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "id": "1b8e29f61e8e",
       "title": "Enterprise data architectures need flow-first graph design for AI agents - TechGig",
       "summary": "Enterprise data architectures need flow-first graph design for AI agents &nbsp;&nbsp; TechGig",
@@ -93,19 +110,6 @@
       ]
     },
     {
-      "id": "a7d37598c31e",
-      "title": "Ébanos Service Pavilion / Maite García-Lascurain + Taller MGL",
-      "summary": "Ébanos is an architectural and landscape project that incorporates a service pavilion for events within a private residential garden in Mexi...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190749/ebanos-service-pavilion-maite-garcia-lascurain-plus-taller-mgl",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
       "id": "b737f0734ac3",
       "title": "PARTNER CONTENT: Memory-centric design helps AI data centers work smarter, not harder - The Register",
       "summary": "PARTNER CONTENT: Memory-centric design helps AI data centers work smarter, not harder &nbsp;&nbsp; The Register",
@@ -119,8 +123,8 @@
     },
     {
       "id": "080b00e63c03",
-      "title": "The biggest AI developments in architecture in 2026 - Archinect",
-      "summary": "The biggest AI developments in architecture in 2026 &nbsp;&nbsp; Archinect",
+      "title": "The biggest AI developments in architecture in 2026 | News - Archinect",
+      "summary": "The biggest AI developments in architecture in 2026 | News &nbsp;&nbsp; Archinect",
       "source": "Archinect",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREFtNzh6cnNLS3FyQ2M2d1BGUTNLX3otQW10SHQ2UjhSRnk4ZGN6RlVBUTFYY0E5TTU4TnVrcDZuVndKTEtmeVpaQWJqa084VUp0c3l3aGgwNEQ5YVF3VzIzRkl6SFAzOUNDS0ZuYVhDemd0VGxJSTkzcnhJSGxZSDFqcDZCUXI2VUpFVjN6dDI5TTZFN25SN0xxWm8?oc=5",
       "publishedAt": "2026-12-22T13:13:00.000Z",
@@ -142,19 +146,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "8be2e414136a",
-      "title": "8 best AI tools for architects: documentation + visualization guide - e-architect",
-      "summary": "8 best AI tools for architects: documentation + visualization guide &nbsp;&nbsp; e-architect",
-      "source": "e-architect",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92Y3hjbHRHVXFCV1BramdNTWJ6UUdVdWJKV244RGYtRVlQU2hqMXVlaVhwWjNpV196cHNvc0Zqajd0djRSTGFwYXl3U3hQa2FhUUNubmNGVFVFSFVyNUh0dFhtSzJrZUlidlBTc3dFQnpMcjdSZkE?oc=5",
-      "publishedAt": "2026-12-22T01:39:12.000Z",
-      "category": "工具",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -182,18 +173,6 @@
         "ai",
         "architecture",
         "architect"
-      ]
-    },
-    {
-      "id": "dae66db05211",
-      "title": "Ten 2026 Exhibitions Showcase Timber, Aalto Design and Ai Weiwei’s Detention - freeyork",
-      "summary": "Ten 2026 Exhibitions Showcase Timber, Aalto Design and Ai Weiwei’s Detention &nbsp;&nbsp; freeyork",
-      "source": "freeyork",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVXppbHpSSzV3cXdGQUN5bGQ4SnpEU2FnN2FPc0lvaHl2MUtBZ29jYmdLT28wa0pNUUxnY1owOFlmSi04TlVvbHMtMWZJRkJTV1ZaR2xHSzJIeHU4UVNMR3BabDVNQ0VpUWJIMnh5YkdOdw?oc=5",
-      "publishedAt": "2026-12-21T13:55:30.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
       ]
     },
     {
@@ -230,20 +209,6 @@
       "source": "Business News Nigeria",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPel9UVDBzVlhyYXFKVVVvS0liaUtpemlEaF8xUjBOMjdiSUlBb1ZMRHpHbGZNLWlTSVZfcS1LV1VqaXZrLUdENlM4a2Eyd2lYVUZKR0J3a05XOGIwbVRXUWM3a2pZYXM2Y0kwR3hObWYySVhTVm1rS3B4bDJWRUJtZFphWU1SeXpMR09tQjBuTFQyQkxabG5nNzdDaHVtbVNRY3haVmo4YV8wQmdsMExZWA?oc=5",
       "publishedAt": "2026-12-20T18:01:48.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "aaf6c7bc7aec",
-      "title": "Qualcomm Charges Into AI Data Centers: HBC Architecture Breaks Memory Wall, Meta and Microsoft Place Orders - BigGo Finance",
-      "summary": "Qualcomm Charges Into AI Data Centers: HBC Architecture Breaks Memory Wall, Meta and Microsoft Place Orders &nbsp;&nbsp; BigGo Finance",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hb3pCc0kxWGFHZmt6ZUUzWVRrX2trN1I2OHJuTWN0RjVCWTd0N3gwOHEyREtzRUEtVEJrUDlTTnBHc1JYczdHOHJnZFBWMHlpS1dQcF9KZy1ZVnFod1lNVUxMTDl1RTdGMDJNeWVmbG8zazE5dUE?oc=5",
-      "publishedAt": "2026-12-20T15:24:39.000Z",
       "category": "研究",
       "tags": [
         "ai",
@@ -291,6 +256,32 @@
       ]
     },
     {
+      "id": "7f60bf1999c3",
+      "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI) - Google Cloud",
+      "summary": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI) &nbsp;&nbsp; Google Cloud",
+      "source": "Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYklkbmw0Ui1zbURsTnV5UFI5OW0tbHNaQ0Fhdk83Rko1RGxXM3Q1NUxaWmRWeEoyVWVJcHpZREo2UXdKek51bXdqSDVzUjZMaGtHNkE0Qng0TjUzMVhZbjN5RWNnMHVFUVVwSGl0QXZzM3AxYXVTMUJuMDczTjFOSmZjWWhiSVNnMjVoMkN6SUhXNU1mdmZpMVJjNElsSUNhVUYtS0VvU3hEWXZXbk0tdEln?oc=5",
+      "publishedAt": "2026-12-18T16:42:55.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "97dfdd5eba75",
+      "title": "AI Beyond Binary: Reimagining Intelligence Through Ternary and Alternative Computing Architectures - AiThority",
+      "summary": "AI Beyond Binary: Reimagining Intelligence Through Ternary and Alternative Computing Architectures &nbsp;&nbsp; AiThority",
+      "source": "AiThority",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek5MczNIczB2WVJhcWFySWIxLU1jbElwMm9pZEZkZHFaUHo5T3ZvbkUtbUs2SGNHUC1hcnFIMExTWVEzRzJ3ZzB2OEgyZVVDZ2pFYTdmX2dYdGZ6d29IMkdoOTc0SmxXMGtfNlBGZXNzSDVhTFBCYVpjMmJBaGVjX0VFMEY3QU5GaWIwUnVLZzRZRUk1dWNNejZwNHIwQ3FLVnVYYk1KN0gxTHp2WnFONEF6cmhxc3doSlExOElDZ2hXZG5MQkZOMWtIa21aLThzSFVPcUdR?oc=5",
+      "publishedAt": "2026-12-18T07:30:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
       "id": "804186862d16",
       "title": "Building Sentinel Memory for persistent AI incident response workflows - TechGig",
       "summary": "Building Sentinel Memory for persistent AI incident response workflows &nbsp;&nbsp; TechGig",
@@ -304,17 +295,15 @@
       ]
     },
     {
-      "id": "896ac30c4359",
-      "title": "Anastasiia Konovalova on Powerful AI and Design Craft - Parametric Architecture",
-      "summary": "Anastasiia Konovalova on Powerful AI and Design Craft &nbsp;&nbsp; Parametric Architecture",
-      "source": "Parametric Architecture",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hZTNPNDE5RkxaN3l6WGFwSGRqYldyaVZQTTlpTHk2ZnpCUnhCRVhpOEljdFh2dkZDWjF2QXQxdGlrX2JEMUptLUxIclNERVZIUlk2SHNSR2RvamRISWFjV2xJbjNQM213VTdLTjBRUE5DdEtIdWc?oc=5",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "category": "生成式设计",
+      "id": "0c02f959f28d",
+      "title": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs - ET Datacenters",
+      "summary": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs &nbsp;&nbsp; ET Datacenters",
+      "source": "ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYi1va183dGd5dkVWNU82Q2NIRkVLeV80R3lLWXQtR21YYzMxdkRfWVB2Uy1WN2pBMW9XcGRTZ3BuaEo1dkhVeGhkTXlMRVpDU19rUlQ2cHNXeWJlbkROOWxwSWVJbkhMUVFuX1RDXzZiS3R1RWlQYjNDeF9XbEVVck9MWlE4S1V6ajUtQ010WHVDd1Y1XzZRSWh1aHBzeDN5OXRzWHlQODEwaXFqenVZNnl6aVE4RjdUNnhuWVFjSzB3TXpsMFZDVFRYak5VeFg4bjhPQ2hpa2M1RHVINjFtODVMbnVnOHVLTnZldnBWOUFNMzR1ZVpaS3oyOGRXQXVoeUHSAYcCQVVfeXFMTkhBUmI5M25VSGoySEY0T0Y0ZnBQVWVwVlh6ZVh6OUI1UGRjNGNWYTlRTnJGa3NyWUI2MWFZM3JPT3JmaDN0ZTBfTTFhVm1FaktiZExqWHZ5UlBMWUpjY1cwX2p3VGtTQTl6MmpRWHg3akQwclRkVmliRjl0dUF0dVJOWEJybVNqQ1ctTEVPbU5zRlltT2t0QWJzdmhSbHJoUWxNazlzNS1VNHlyd0FXQlV4OEMzZjN3S091NHVTRlE1SjVEbjk4U3JsR05fZTFvb3BXQ3NXTXpqN2lhZmhXVERHTGJST0NJYjlTdXJ6X1B0UnNIblZkMy04TXFLbGxFNVVkdkFOLTg?oc=5",
+      "publishedAt": "2026-12-18T02:07:39.000Z",
+      "category": "研究",
       "tags": [
-        "ai",
-        "architecture",
-        "architect"
+        "ai"
       ]
     },
     {
@@ -376,44 +365,16 @@
       ]
     },
     {
-      "id": "cc11f00e92c8",
-      "title": "AI Plot Twist: Arturo Tedeschi From How to Why - Parametric Architecture",
-      "summary": "AI Plot Twist: Arturo Tedeschi From How to Why &nbsp;&nbsp; Parametric Architecture",
-      "source": "Parametric Architecture",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsRmNlOGFSZEJfWl9aYWxucG40UFpuYnE2VEtvQnlYUmRTSXF4aTNEYTA3emREOEc0WExjOFlheHpqdGdKZy02bzBjckpOMWFVODBpQmhLRzRtZkR2UTJFdWN5TGtTUGdSVkFWZ1hrcWtYNFplVndNTVQ0RGlwUQ?oc=5",
-      "publishedAt": "2026-12-15T14:03:51.000Z",
-      "category": "生成式设计",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "4475a73f1511",
       "title": "AI and Robotics in Generative Design - Parametric Architecture",
       "summary": "AI and Robotics in Generative Design &nbsp;&nbsp; Parametric Architecture",
       "source": "Parametric Architecture",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ISmpIQXNjNlAwYUlFczVwWTgzdmp5czZrMWxfWWQyTFp6S1dDS2JlQ0VrNXRqNlpkVHpZUWVwSHdmQ0YwNFZNQWpJNWxmVTJ1eHJWMUd0b0dNMzZYNVp6MmgtME1POTkwSGx6M29faUJHYUJ1N1ZxS0s4SFc2Zw?oc=5",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
       "category": "生成式设计",
       "tags": [
         "ai",
         "generative",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "d538a701e807",
-      "title": "Architecture and design groups ask New York state to support AI transparency - Dezeen",
-      "summary": "Architecture and design groups ask New York state to support AI transparency &nbsp;&nbsp; Dezeen",
-      "source": "Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HVlJuV2VObzlNWWtwakczUHpBSkh0T1dYSFRNVUkwQllDM3JBYkNWRFI5UUhqMlRMNjFFZG5WVGlXVV80TE5ycC1WMlZTbU5TNjlGSW54RzRUR2J2U3daem5hMlBXc0Y2TklCT0lVREdlMENRRGlMRw?oc=5",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architecture",
         "architect"
       ]
@@ -442,6 +403,19 @@
       "category": "研究",
       "tags": [
         "ai"
+      ]
+    },
+    {
+      "id": "683613defc81",
+      "title": "Chaos buys Finch—enters AEC agentic AI design tool market - Architosh",
+      "summary": "Chaos buys Finch—enters AEC agentic AI design tool market &nbsp;&nbsp; Architosh",
+      "source": "Architosh",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmg0bE1uTjFMRTN6X3lmN2lUWDFHTlB2dXk2VzljSS1CUFg5S3dUSW9jWmd4TmxtS1h5eGYtU3Rfdzlob1VmRGdfbUU4VXlGQ3luUkhWVkF6U0NHblNUOXl2SEJJZGp0ck1FQXpWVk1aR3Y1U0FEVms0bHZjODc3cXNQUnM1OWljWmFOYVhZT29rdw?oc=5",
+      "publishedAt": "2026-12-13T20:28:21.000Z",
+      "category": "BIM / AEC",
+      "tags": [
+        "ai",
+        "aec"
       ]
     },
     {
@@ -481,6 +455,33 @@
       "category": "研究",
       "tags": [
         "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "1ff701656685",
+      "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing - CNN",
+      "summary": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing &nbsp;&nbsp; CNN",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "84ced0c7cae8",
+      "title": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare - GovCon Wire",
+      "summary": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare &nbsp;&nbsp; GovCon Wire",
+      "source": "GovCon Wire",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYU1zSURwZXBfMTZZWDhRb3lxemNQbGJJeHUxYXhuMmxLZTk0VXBPWkgzMGpCZ2lDcWduQkdRVDlBRHRILUFsN2ZPa2NqYWl4T2t5UEdxVkJ4c1poT3FZdVhGX1JZTlY5WkhpbklrdHEwMmZSQS1FZU1vTHpzTkFUQXBwSXJVVUxpcEtIS2hKTGdrVEJZSTZwOFEweFBlbThZNmpkc2ZNdnItWUdwMEhtYw?oc=5",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
         "architect"
       ]
     }
