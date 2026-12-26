@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-25T02:30:26.605Z",
+  "updatedAt": "2026-12-26T02:17:30.384Z",
   "items": [
+    {
+      "id": "813e567e3dcc",
+      "title": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+      "summary": "The residential complex is organized into two blocks that contain a total of 19 housing units, articulated around a close relationship betwe...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
+      "publishedAt": "2026-12-25T19:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "building"
+      ]
+    },
+    {
+      "id": "ae453a80a784",
+      "title": "AI-Powered Interior Design 4.0 - Parametric Architecture",
+      "summary": "AI-Powered Interior Design 4.0 &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVWktaDNsbDdsOGo1QWFwODJlUXY4bl8zM2htSEJ0OTBDMmdUWGM5YXhVTG5Ha1kxS1ZfRE9nU1J4NklLLUNYOXJ1eVNzVll4M055TWNrR0VJUUs3aTZVVGVRbHRaeDNDTW90QjBWaURmaXI5NWc?oc=5",
+      "publishedAt": "2026-12-25T13:17:56.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "3f049d66e732",
+      "title": "Shamballa Research Site Explores Self-Sufficient Living and Large Scale 3D Printing in Italy",
+      "summary": "Shamballa, an 8-hectare open-air laboratory and research site dedicated to sustainable living and advanced architectural 3D printing , was i...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1042422/shamballa-opens-in-italy-as-a-3d-printed-research-site-exploring-self-sufficient-sustainable-living",
+      "publishedAt": "2026-12-25T05:30:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
+      ]
+    },
     {
       "id": "4c5713c8a497",
       "title": "InfoQ releases 2026 architecture report focusing on AI agent trends - TechGig",
@@ -23,6 +63,21 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbi1aNW1jZlJEMm5nNG1iMDFjN3o0dmx0bnNCaXNBMHpTTlU2T2phTFpzZnlzNHRmOU1OWUJWdGE2VHF6SC1LUlFNc0F1UjBSYzNmVWJZQTdJVndGX1BnOGR5alY4bndXaUxqSlo5cFdydG82aGt2TV9GY0Rsb28?oc=5",
       "publishedAt": "2026-12-24T14:00:00.000Z",
       "category": "生成式设计",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect",
+        "building"
+      ]
+    },
+    {
+      "id": "77d674dd9c67",
+      "title": "Building Enterprise AI Workflow Automation Systems: Key Architectures and Best Practices - Nasscom",
+      "summary": "Building Enterprise AI Workflow Automation Systems: Key Architectures and Best Practices &nbsp;&nbsp; Nasscom",
+      "source": "Nasscom",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMlZzS2pwSTBleTJObnZFYVhnby1wSzhfaWdUS243aW5udEVFOEhIeVVxUlBoUlBLdW5BSFUzUURLWENVMWxidDNBZ1hPVXptM2VRRHdGU0p3NzZrNFBBbFlzVnE2UDM1MEZSRzd2bXdteHRaVkZqZW05WjdQemdkbHI3XzNUOEZ4WUIxcGlKSzZJYU5WdFowYmN0SjJDRGtzM3dZb01nVllmM3NSWEFvZ0VSVXlRN2hzcDNFdG1R?oc=5",
+      "publishedAt": "2026-12-23T18:22:09.000Z",
+      "category": "案例",
       "tags": [
         "ai",
         "architecture",
@@ -54,32 +109,6 @@
       "tags": [
         "artificial intelligence",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "c9e02d98dc0d",
-      "title": "After Dark: Lighting Better Journeys from Street to Seat",
-      "summary": "Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting ...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190801/after-dark-lighting-better-journeys-from-street-to-seat",
-      "publishedAt": "2026-12-23T09:15:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "beff630c29ee",
-      "title": "Dancing Turtle & Snail / Chiangmai Life Architects",
-      "summary": "Two sculptural bamboo pavilions, designed to evoke the forms of a turtle and a snail, appear to dance with one another amidst the tropical l...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangmai-life-architects",
-      "publishedAt": "2026-12-23T07:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -244,12 +273,12 @@
       ]
     },
     {
-      "id": "14b0903deef8",
-      "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Savannah Morning News",
-      "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future &nbsp;&nbsp; Savannah Morning News",
-      "source": "Savannah Morning News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMGVyZW9oZ0E0NUZTWVZkdTUxdGxlaXZOd2YyOS1qUTRNd1ZoS3U0SGdnUnZvT2x6M3lmdGgyckJMQWNlbEV2RWZERjF5Q1BpSFZVZ1NrSi1YMUZoQlFvSW1QbEdWbW5MU3ZKdnB4ZXF0VS1CZm56SW9WWElvWGJwTlA4b1JIR2daZjVoU1pIX2tsTlotcW01SkRfZEhkOG4tTVBQZEpSd09XZHo1YnU5NXBOdGJQMnJCU3BRZEtyUkVPMDJDR2dwMGt4ZXh5UXhTMDNHRHpnZmYzYmM?oc=5",
-      "publishedAt": "2026-12-18T21:29:02.000Z",
+      "id": "cfcf60da749e",
+      "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - The Detroit News",
+      "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future &nbsp;&nbsp; The Detroit News",
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS18wQmhaRG9la0JVU19CbmZaZHJuWnhISU8xSFZlRDFpbXAtQUtQbUdJU19BMVJXZWhqM0dDeG85N0FOZlRUUjRxazgzV1pPS3cwMGVIcUFfd1g5NlZLeUI3NEd6RUcySXI5MlV4eHk3cjIwWkxkZlZYb3c5V3NiVkNKTXNoVXFLSzhacGFVVW5xZ2xqMTlrWi16S0lqdzFaRW5zbEZnYmEzLWJVdTF4aDJ4WVZGdHNXbVNxa0hheGc0RFlPMmszRUo4a0JrWk8xdEliMzZ0RHYtak0?oc=5",
+      "publishedAt": "2026-12-18T21:47:05.000Z",
       "category": "研究",
       "tags": [
         "artificial intelligence"
@@ -295,18 +324,6 @@
       ]
     },
     {
-      "id": "0c02f959f28d",
-      "title": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs - ET Datacenters",
-      "summary": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs &nbsp;&nbsp; ET Datacenters",
-      "source": "ET Datacenters",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYi1va183dGd5dkVWNU82Q2NIRkVLeV80R3lLWXQtR21YYzMxdkRfWVB2Uy1WN2pBMW9XcGRTZ3BuaEo1dkhVeGhkTXlMRVpDU19rUlQ2cHNXeWJlbkROOWxwSWVJbkhMUVFuX1RDXzZiS3R1RWlQYjNDeF9XbEVVck9MWlE4S1V6ajUtQ010WHVDd1Y1XzZRSWh1aHBzeDN5OXRzWHlQODEwaXFqenVZNnl6aVE4RjdUNnhuWVFjSzB3TXpsMFZDVFRYak5VeFg4bjhPQ2hpa2M1RHVINjFtODVMbnVnOHVLTnZldnBWOUFNMzR1ZVpaS3oyOGRXQXVoeUHSAYcCQVVfeXFMTkhBUmI5M25VSGoySEY0T0Y0ZnBQVWVwVlh6ZVh6OUI1UGRjNGNWYTlRTnJGa3NyWUI2MWFZM3JPT3JmaDN0ZTBfTTFhVm1FaktiZExqWHZ5UlBMWUpjY1cwX2p3VGtTQTl6MmpRWHg3akQwclRkVmliRjl0dUF0dVJOWEJybVNqQ1ctTEVPbU5zRlltT2t0QWJzdmhSbHJoUWxNazlzNS1VNHlyd0FXQlV4OEMzZjN3S091NHVTRlE1SjVEbjk4U3JsR05fZTFvb3BXQ3NXTXpqN2lhZmhXVERHTGJST0NJYjlTdXJ6X1B0UnNIblZkMy04TXFLbGxFNVVkdkFOLTg?oc=5",
-      "publishedAt": "2026-12-18T02:07:39.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "id": "f5c3ac2f8e9a",
       "title": "AI agents could be \"completely transformative\" for architecture and construction - Dezeen",
       "summary": "AI agents could be \"completely transformative\" for architecture and construction &nbsp;&nbsp; Dezeen",
@@ -347,21 +364,6 @@
         "architecture",
         "architect",
         "bim"
-      ]
-    },
-    {
-      "id": "a12ec568f1b3",
-      "title": "AI Architecture in 2027: Building Performance Will Shape the First Sketch - Unite.AI",
-      "summary": "AI Architecture in 2027: Building Performance Will Shape the First Sketch &nbsp;&nbsp; Unite.AI",
-      "source": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSE12M0RsR19nbGVWcmtKV1JoaTRFODdnOHRzS2Ita3V1Q0RsYmctODlDanAwVGw2cjgtUDVYZy1HY2xWUFg0MXFuYkVzYjV1MDlkelBsdFhISnp5bzAtYUZtdkdlc190Q1pZMmlJVzJXb1kxd2h0VnRTeVkyMUIzeEZBUG12V0c2azNYVlBJSVVJcFhydnVBSDR3?oc=5",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect",
-        "building"
       ]
     },
     {
@@ -425,59 +427,6 @@
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUptMVFsdmdJZUlBM0M2QWsxMFlMb0gwY3QySnVWTFZyQzFMWExQamlYX2JHOGFQZUJCRURONUlFLWJpam5XYnY4YkZ2clppZVF3YXJneGh2UmVpRWJRXzg5RWJWWmJwWW9nSTh0MDVfSXFyamI0Ukx4VV9ELVNLc1AtMkFnTUNaQ2xtTV9NVlJRUUdXOWRuaEZmR3dPbjJCSmdjMExVZE5pOHZ1Y0g4WDhEZw?oc=5",
       "publishedAt": "2026-12-12T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "604a97270032",
-      "title": "Gallery of How AI Gives Architects More Room to Explore with a Flexible Design Workspace - 4 - ArchDaily",
-      "summary": "Gallery of How AI Gives Architects More Room to Explore with a Flexible Design Workspace - 4 &nbsp;&nbsp; ArchDaily",
-      "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcVhlRksxZTVKX3Y3VG5xMW5BTHV6NGczSlkzb05fVjBaMGNLZDluWl9Zd1lWcW9DVnZNeFRPbk5CX1NXSDQ3cDhZRU54VzZTV000SFRmRmtqbURrZ01abzdHUnF5eHY1SGE5eV9ldTBNWmtCWDl6WG94dTZfWk5fSmhBdGZzWGpqT2I2b0JraFRsZ0c4NXo1TlkxNkhKbE5yNFRkN2k1NXhVQjhHQ3dQMC1EbVFESV9tWkpmUVBKS25zQTlyYjJkYW02NXM4R2ptczNZWEpCLTdaLTQzbHhoUU9WR0VIM1NzN1ZxSEtSMEUxdG5fVGJlS3FyTExpeU1pZGlwSGh4Z1RSUFBrQ2JuVkVhT2ZJQUtEbGhqWUkyQl96YkEyUXh3dU8tSGtfWDEwZE1WVFI3WjFKcnZuSFJOV3ln?oc=5",
-      "publishedAt": "2026-12-11T12:55:35.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "df32bc270cc7",
-      "title": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace - ArchDaily",
-      "summary": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace &nbsp;&nbsp; ArchDaily",
-      "source": "ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUJ2Vmx1VVlUbVE5TzNFVS1HMVZPSE1OOG1WT0lMUllQTDNBdUFzdWhRMUV1MUw1Tkx0UWw5MmhZYnNpT2s2SXFPMTlkeG55N1B4U3J1RS1wdkpaTnF1cldPcGJISEVPVk9keHdJWnhNUEtOUTJiVDZIdkh2Wjl2TEVaYm1TQ3IyWnVEa3BJX2lWUWtoX2czQ1hyX0tlclYtaTRHSm55Z25qZG5KVXBoMw?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "1ff701656685",
-      "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing - CNN",
-      "summary": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing &nbsp;&nbsp; CNN",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "84ced0c7cae8",
-      "title": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare - GovCon Wire",
-      "summary": "The Autonomous Battlefield: AI, Drones, Robotics & the New Architecture of Warfare &nbsp;&nbsp; GovCon Wire",
-      "source": "GovCon Wire",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYU1zSURwZXBfMTZZWDhRb3lxemNQbGJJeHUxYXhuMmxLZTk0VXBPWkgzMGpCZ2lDcWduQkdRVDlBRHRILUFsN2ZPa2NqYWl4T2t5UEdxVkJ4c1poT3FZdVhGX1JZTlY5WkhpbklrdHEwMmZSQS1FZU1vTHpzTkFUQXBwSXJVVUxpcEtIS2hKTGdrVEJZSTZwOFEweFBlbThZNmpkc2ZNdnItWUdwMEhtYw?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
       "category": "研究",
       "tags": [
         "ai",
