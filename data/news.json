@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T02:17:30.384Z",
+  "updatedAt": "2026-12-27T01:27:42.116Z",
   "items": [
+    {
+      "id": "977ff2551e05",
+      "title": "Casamirador Catarina Building / Gisele Borges Arquitetura",
+      "summary": "In the Lourdes neighborhood of Belo Horizonte , the Catarina Building stacks eleven distinct residences like staggered boxes. The constraint...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "building"
+      ]
+    },
     {
       "id": "813e567e3dcc",
       "title": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
@@ -219,19 +232,6 @@
       ]
     },
     {
-      "id": "e194011cdb5b",
-      "title": "AI-based models: A new architectural turning point for the technology world. - Vietnam.vn",
-      "summary": "AI-based models: A new architectural turning point for the technology world. &nbsp;&nbsp; Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3VTR09YX3pmN254RmxQaC1rYnhXdkFSRzZBd1AwY3NzdnJMSXktcXRjYzctWFJVUFN2NWwzdy1iYWpqRGVUWk9uU0RaNFludGJaUnVEN01pSnJkTmZCajJfTWNDcmxyQkF3NHN2d24tWVJiWnQzaUNETXQ5RktYN3gwOS1IYS01VzZjTVV5OHZEdDFhRDFqd3BqN3JnZ1pJeXZr?oc=5",
-      "publishedAt": "2026-12-21T03:58:05.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
       "id": "15d60c085d44",
       "title": "Ewe Evans explores the link between architecture, AI and African innovation - Business News Nigeria",
       "summary": "Ewe Evans explores the link between architecture, AI and African innovation &nbsp;&nbsp; Business News Nigeria",
@@ -239,6 +239,20 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPel9UVDBzVlhyYXFKVVVvS0liaUtpemlEaF8xUjBOMjdiSUlBb1ZMRHpHbGZNLWlTSVZfcS1LV1VqaXZrLUdENlM4a2Eyd2lYVUZKR0J3a05XOGIwbVRXUWM3a2pZYXM2Y0kwR3hObWYySVhTVm1rS3B4bDJWRUJtZFphWU1SeXpMR09tQjBuTFQyQkxabG5nNzdDaHVtbVNRY3haVmo4YV8wQmdsMExZWA?oc=5",
       "publishedAt": "2026-12-20T18:01:48.000Z",
       "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "4c4fb7c4083a",
+      "title": "AI agents highlighted for architecture and construction workflows in Dezeen post - Mjengo Hub",
+      "summary": "AI agents highlighted for architecture and construction workflows in Dezeen post &nbsp;&nbsp; Mjengo Hub",
+      "source": "Mjengo Hub",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWhiel9INGpEV1otSDNxcjlwS0V0QU5XdmVmaGgtTUxxQkJibzNFVFN0eFJDbnpiamNyWE85eVZKbzhpZTVhR2FqVV9pbHdXd2VoZWpYUXk2d3BIc2NuWjIzSk9tVmNKcTdQQUdoYkJ6T1hzeHQzS0RJSUdjazBUV2EySEJlLTJueU1Pc2l4RXNmM3EtcjM4R21nUnlnc2FPcFhpQ1o1MWFjNktVcWE4TVJNTmFzLXFQaWp1WlZlcGdDQQ?oc=5",
+      "publishedAt": "2026-12-19T14:31:44.000Z",
+      "category": "BIM / AEC",
       "tags": [
         "ai",
         "architecture",
@@ -308,19 +322,6 @@
         "ai",
         "architecture",
         "architect"
-      ]
-    },
-    {
-      "id": "804186862d16",
-      "title": "Building Sentinel Memory for persistent AI incident response workflows - TechGig",
-      "summary": "Building Sentinel Memory for persistent AI incident response workflows &nbsp;&nbsp; TechGig",
-      "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1p5amdoMzd6TVBNamY4NUx2SkNsZXJNU0dOc0VobHc0bjF6ZVJmS3Jnem5lM0R0Y1Z3WVpNbjZTODVCTXR3Y3FQckh5MHkycm5RM25oV1dBYm5QMldyWUNuZ1pkWXVqcEJ6c2JhTUhaQVJrWjVjUjQ2VC1ONWc3N0VxdEZTSnlsOVkyUHBzV1VxQUc1cXRySjN2UnBqdzEzdjRwQl84bWZxd0lNM2hONWFnU1I5Ukc4NFc3RzJR0gHDAUFVX3lxTE1MUUFEQklzU19Lcnphc3p4ZHY2N19OM1BILU5BYzVwbmtCTmphdU1VOV9vQkJ2RWFqRVNUMm1Za2padEhxY2NYZGMySFNSVmYxYldGaXRNcDhCdjhKMjg2bGZuZ2NRTEFBSnZxQWtXNlQ2ZHMyS1VCYnhHcVh3X0pBNzZlT1dpOFQ3cGtPRnNWT21VYTBzNHRWSnNUUWhHeWhYdmJIQzR2OVdnZHJsTlF4YWNCY2FkN1laZjIzX3pCLXE5SQ?oc=5",
-      "publishedAt": "2026-12-18T05:15:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "building"
       ]
     },
     {
@@ -418,20 +419,6 @@
       "tags": [
         "ai",
         "aec"
-      ]
-    },
-    {
-      "id": "38dca9a5ad55",
-      "title": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth - The Guardian",
-      "summary": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth &nbsp;&nbs...",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUptMVFsdmdJZUlBM0M2QWsxMFlMb0gwY3QySnVWTFZyQzFMWExQamlYX2JHOGFQZUJCRURONUlFLWJpam5XYnY4YkZ2clppZVF3YXJneGh2UmVpRWJRXzg5RWJWWmJwWW9nSTh0MDVfSXFyamI0Ukx4VV9ELVNLc1AtMkFnTUNaQ2xtTV9NVlJRUUdXOWRuaEZmR3dPbjJCSmdjMExVZE5pOHZ1Y0g4WDhEZw?oc=5",
-      "publishedAt": "2026-12-12T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
       ]
     }
   ]
