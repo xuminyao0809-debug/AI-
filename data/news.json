@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T01:27:42.116Z",
+  "updatedAt": "2026-12-28T02:05:55.812Z",
   "items": [
+    {
+      "id": "5d9a977562c0",
+      "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence - Scale AI",
+      "summary": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence &nbsp;&nbsp; Scale AI",
+      "source": "Scale AI",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56ZHdlSTk0WDNrQTJsUzRuc2V1dl9FbE9WbkNlTk9reGoxekJYeUgyb25TN0dzb1VaY2hGblUwbmpRSHhtbS14SDVlQ2M?oc=5",
+      "publishedAt": "2026-12-27T04:08:57.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
     {
       "id": "977ff2551e05",
       "title": "Casamirador Catarina Building / Gisele Borges Arquitetura",
@@ -38,19 +52,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "3f049d66e732",
-      "title": "Shamballa Research Site Explores Self-Sufficient Living and Large Scale 3D Printing in Italy",
-      "summary": "Shamballa, an 8-hectare open-air laboratory and research site dedicated to sustainable living and advanced architectural 3D printing , was i...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1042422/shamballa-opens-in-italy-as-a-3d-printed-research-site-exploring-self-sufficient-sustainable-living",
-      "publishedAt": "2026-12-25T05:30:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -126,20 +127,6 @@
       ]
     },
     {
-      "id": "1b8e29f61e8e",
-      "title": "Enterprise data architectures need flow-first graph design for AI agents - TechGig",
-      "summary": "Enterprise data architectures need flow-first graph design for AI agents &nbsp;&nbsp; TechGig",
-      "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUFVnWWdERFM1QU9zb0RWWFhYTzRpSmgydzZLcTNXSU5mSW83TjctOU80TlpUMkhRRjY1bkFFZW5YVm1rSndtTTh4NFR0aTNMQ18tTkVnbHpEVk1LM1cyQURqWEVadVpNSkVtNEJybTVVVVBLTXJ3ZFpGYnVNckt4NGVXZ0JYdHJVUHgtS0ZESFhqLWlLZkVUN2VRVU9QeVBWZzdRaWhzNmpOUlVmSjdORmtGVmJSSjU4NFdlUnhGekphcUg0cThwTGp4Nzd1eFF4dzJxOUFIMzFKSkZ5Yk9td19EOXZjT09icTNuamxNQkd4cmo5cmlVOHhvTzDSAcwBQVVfeXFMTjVWTkJOcWhaWmg1UHctUWwta284WGtYZGQ4eG80cEt1enRrVHpLZjFpYVRpS1J1MXJXYUpOY053V1o1MDdTVFNLM1NMNzB3TUpYa2ZqQ1ZlWGNsU0ZadEthUFRVZE1ibF9LVTJZZVZxaEo4NEllckEtNkJEY3VJN1BVQkZaaHFZd3JxWWNRVHllS3BqRDVhT2VFU3RveDZvbnV1NXBzWFdVQ3Z2bzAwdVExNjNHM1dSUmcyZG5zQmhSd2tYemZEUXJJN0tC?oc=5",
-      "publishedAt": "2026-12-23T03:14:56.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "32d7157ef40b",
       "title": "OpenAI Voyager Takes AI Into Advanced Chip Design - www.techbarrista.com",
       "summary": "OpenAI Voyager Takes AI Into Advanced Chip Design &nbsp;&nbsp; www.techbarrista.com",
@@ -201,20 +188,6 @@
       "category": "研究",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "id": "ed20b844f2f3",
-      "title": "Mandeep Singh discusses system design evolution and architecture drift in AI era - TechGig",
-      "summary": "Mandeep Singh discusses system design evolution and architecture drift in AI era &nbsp;&nbsp; TechGig",
-      "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmw2LUVUa1BqaUVNLW54M25FeUVIN1FUVjBjaDFoMTBqcTMtUFBxaWRhSi1mWlBCd01Nd0tIc05sVlg0Ync4eGNCdjBZT3RtdjhqVFByd2xZTmlfM1h1SU9PWGlWZ214dmFMU01OMDh6Mk1DX0RLZmFkWm5femFTcjg4aTFDUFczNmZCeS01ZEl0aUVabWVWQl9KajF0WVZtX1hiN0lCMVZPc09XV3FOWVlHR00yLTFZblpJRzMtSnZUS3dFSGdYWjJXbkdXdGFobGfSAdcBQVVfeXFMTUhtMy1tbE1OaGExazlfYktfdkI2MmtyWEhtR0VoQ0dMZW00UVlKQ0ZSX2RmRnFnVmNCdktKQ0tpZm1MWEhpd2w4ajJOUjZaUG9RMnJkQmhvWHlQeVdPZ0ZQdXNteTd2R0dRODZreUVlZ05qLWJZUGg3a3VjX0N3bmpVSGRjYVBacHFseVA0UUdRV0xTWDhXa2JRSkVBSXFFQ19aM2lyUmZFWFNldkRLWDluMmFjVTZQanBZUEF0WnU0MVUyT1ZEVThjOVF4bXd0OGx5eVNLQ2s?oc=5",
-      "publishedAt": "2026-12-21T15:11:03.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
       ]
     },
     {
@@ -330,12 +303,24 @@
       "summary": "AI agents could be \"completely transformative\" for architecture and construction &nbsp;&nbsp; Dezeen",
       "source": "Dezeen",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xSmgzZ0xOOUh1cnMyQmhjU2pMNWdWTjZFeDhFWHpUTXZXZnBqTE1LanpBcUVDTFRFb2lRdlhQZzU5ZDFURVd6REVycDU3OGNXNHZhUU04OXdTa0haRzBtdkJuNVZoNlVZcjB4cm9TMEQ?oc=5",
-      "publishedAt": "2026-12-17T10:30:00.000Z",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
       "category": "BIM / AEC",
       "tags": [
         "ai",
         "architecture",
         "architect"
+      ]
+    },
+    {
+      "id": "5598530dd5db",
+      "title": "Brand Engagement Network Secures U.S. Patent for Technology Designed to Put Organizations in Control of Their Data in the AI Era - PR Newswire",
+      "summary": "Brand Engagement Network Secures U.S. Patent for Technology Designed to Put Organizations in Control of Their Data in the AI Era &nbsp;&nbsp...",
+      "source": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNR1FqejRBSUh2NnJIemtqRVozRGZrZ2JNaXFaLTZmVmFLQzJRVXU1MS1zc2pDcGtZTUw0U2ZkbGJNd0NBbFZjMktENzJxbHJ5dUI4WTJTT2tEVmxBNThSaDU3TFZMMmZQUm9hQ3UwaTBWNVdtSnBzRV9KcVdWYjQxZVRDeFd0d1h3NTBXVU1YWEtKNG42eFJxQ2NiOGhpZ3FmcWVIandXS0ltekJ2QW03S0ZFQk44U3FyZUhlRUtuVzIzMGNYZzBsNWdYbHZEd3A2ZllRNmNCQjBxOTBMR0N0SjNreFhaTWFXWjh6MzFNTlNCYWJxdXk4TDFxNG9RVWtuN0tCRm5TSVJBM0FPRDZ3?oc=5",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -406,19 +391,6 @@
       "category": "研究",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "id": "683613defc81",
-      "title": "Chaos buys Finch—enters AEC agentic AI design tool market - Architosh",
-      "summary": "Chaos buys Finch—enters AEC agentic AI design tool market &nbsp;&nbsp; Architosh",
-      "source": "Architosh",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmg0bE1uTjFMRTN6X3lmN2lUWDFHTlB2dXk2VzljSS1CUFg5S3dUSW9jWmd4TmxtS1h5eGYtU3Rfdzlob1VmRGdfbUU4VXlGQ3luUkhWVkF6U0NHblNUOXl2SEJJZGp0ck1FQXpWVk1aR3Y1U0FEVms0bHZjODc3cXNQUnM1OWljWmFOYVhZT29rdw?oc=5",
-      "publishedAt": "2026-12-13T20:28:21.000Z",
-      "category": "BIM / AEC",
-      "tags": [
-        "ai",
-        "aec"
       ]
     }
   ]
