@@ -1,6 +1,75 @@
 {
-  "updatedAt": "2026-12-31T02:35:31.700Z",
+  "updatedAt": "2027-01-01T02:41:55.136Z",
   "items": [
+    {
+      "id": "d09da7b1c0c4",
+      "title": "4 big ways AI changed architecture in 2026 - Fast Company",
+      "summary": "4 big ways AI changed architecture in 2026 &nbsp;&nbsp; Fast Company",
+      "source": "Fast Company",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGc3YUQwcm1rNVlXbXZGWG1paWRYMTBXazQzbExBbVpxY1QwM2EzT2NveU9qaWV3LWEzMExHX3dfeC11V0hUemdnRmhOV0RUY29CM0dmWDZpcy11YkNMYTJQM21zb0xJS0JLSmNKQk5CeDRUdV9vOEUxTzZqcWpaNTM0VTJmZw?oc=5",
+      "publishedAt": "2026-12-31T11:07:42.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "7e5b2a85a3a5",
+      "title": "The Reinvention of the DRIEAT Headquarters in Paris / AIA Life Designers + Atelier Phileas",
+      "summary": "As a flagship project of the France Relance plan falling under the tertiary decree, the Miollis project rethinks the renovation of a governm...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "b1b8e47dc916",
+      "title": "Next-Gen Multimodal AI Architecture Unveiled: Breakthroughs in Performance and Cost Efficiency - Baidu AI Cloud",
+      "summary": "Next-Gen Multimodal AI Architecture Unveiled: Breakthroughs in Performance and Cost Efficiency &nbsp;&nbsp; Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jamtqVVl2M3VLMkRzWlVSeXVYbE9QTTV2dGh0OW9JWHBneVhDVTUtWVd3ejVRQ195RlNpaHlwTjNRY2NZX0x1eEx5Z21nWDJvQ3l4S29OMA?oc=5",
+      "publishedAt": "2026-12-31T07:34:05.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
+    {
+      "id": "bba4efb577c1",
+      "title": "UNIC Athens Campus Medical Building / buerger katsota architects + Michael Cosmas Architecture",
+      "summary": "The UNIC Medical School in Athens redefines the former data centre and offices of Olympic Airways, transforming this landmark building. Bord...",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect",
+        "building"
+      ]
+    },
+    {
+      "id": "ba088df7c16b",
+      "title": "Comparative Analysis of Conversational AI Models: From Technical Architecture to Application Scenarios - Baidu AI Cloud",
+      "summary": "Comparative Analysis of Conversational AI Models: From Technical Architecture to Application Scenarios &nbsp;&nbsp; Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaRE5WaVNoc216NEQwcXV6VmxXNzRua0VNSlZZeU5iSm9VUmtrSV9lZGV3QzBBUzZoOXNxbDJxVHpYdzdQbUcyZklTQnZXWUlJemhHUHcxVQ?oc=5",
+      "publishedAt": "2026-12-31T00:38:54.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
     {
       "id": "425fbea739a9",
       "title": "When AI Designs Its Own Chips. The cost of exploring new silicon may… | by Flavio Aliberti | Dec, 2026 - DataDrivenInvestor",
@@ -80,20 +149,6 @@
       ]
     },
     {
-      "id": "bb5ab39fb97f",
-      "title": "Stairs, Ramps, and Rooftops: How Buildings Get People Moving",
-      "summary": "How much people move throughout the day depends partly on architectural decisions made long before they even enter a building. The location ...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190672/stairs-ramps-and-rooftops-how-buildings-get-people-moving",
-      "publishedAt": "2026-12-30T04:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "architect",
-        "building"
-      ]
-    },
-    {
       "id": "2c28b6fe4d05",
       "title": "Flagship AI Programming Model Unveiled: 753B Parameters Architecture and Multi-Scenario Performance Breakthroughs - Baidu AI Cloud",
       "summary": "Flagship AI Programming Model Unveiled: 753B Parameters Architecture and Multi-Scenario Performance Breakthroughs &nbsp;&nbsp; Baidu AI Cloud",
@@ -104,19 +159,6 @@
       "tags": [
         "ai",
         "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "ae0636833759",
-      "title": "Yu-Cheng Sheltered Workshop Campus / JJP Architects & Planners",
-      "summary": "Situated beneath the Jianguo Expressway in the heart of Taipei City, the Yu-Cheng Sheltered Workshop Campus transforms underutilized urban s...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190699/yu-cheng-sheltered-workshop-campus-jjp-architects-and-planners",
-      "publishedAt": "2026-12-30T02:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
         "architect"
       ]
     },
@@ -203,20 +245,6 @@
       ]
     },
     {
-      "id": "74f4a18b9a17",
-      "title": "InfoQ releases 2026 architecture report focusing on AI agent trends - TechGig",
-      "summary": "InfoQ releases 2026 architecture report focusing on AI agent trends &nbsp;&nbsp; TechGig",
-      "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPandGVl9zbTF2S0hYTU1MWFNRUTh6X3FLSEZ6dEdQV094Uk5ZZVYyVjZEQkhESFNjTDEyMDlHUkFIa244eWVwdXczMHpTSWtfbWRLQmJSdHlHYjhldlNsQy1BLTQ0RW8zNjBSMHp6VnpmLVpqWXotVDdUQkxzUE44Q1pPS0RyQTRoUmd0QUNzRVBmWU1rTFBIUzN2MlJBS1pHb3NGQ1FVSEhBLW41Vk5QdjZFY0tlS25MQjNiNXM5b2zSAcYBQVVfeXFMT1JJRXl1dDVtWE1fcng5eWlfODV5cC1kY0VUc205SFNDV1JRZVVFRkZ4TDE5aHUyaUVsNnNjWDlxQTMzMDQ1SnpHNUNBcVhqOWJBQjJPR0pkUlgzQTZuUGMxbzBqcEx4NGROTkNZQmg3bjhrYjZ5bEZDMFBYcFhYNWVHQnk0Ml9BQVVZSENIQkVvTk5nUTZTUkQ3N0tmdEZ1MU5TemdBNDdMUmJXQTNMUldCYzNfaGRTemVlSnBqdHRrQjhRUEZB?oc=5",
-      "publishedAt": "2026-12-25T05:08:47.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "52f91ae220c2",
       "title": "When Algorithms Fail, Who Answers for the Building? - Parametric Architecture",
       "summary": "When Algorithms Fail, Who Answers for the Building? &nbsp;&nbsp; Parametric Architecture",
@@ -247,19 +275,6 @@
       ]
     },
     {
-      "id": "db4857b0d142",
-      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom - Tom's Hardware",
-      "summary": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silic...",
-      "source": "Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPYlpXLWd4Q3RLOWNhdjFrZUdnSUNFeFUtUE15ZlhjMGVsUk96Mk9wRkFnd3JFOVhVb0pZMFpBN1RpNTlVYXhPNkJSTG51anRKYW9kSHREX3g0dkpFQ2lBRHJaQ1BJNTUySlMzZlNucUdwZ05yb2hGV18zcXFQOG1GUGkzdnNKRE96ZGo5czFoUEJYc0VLenJPY0hIQjRxRnp6ODh5T2RHd1BJaFkxS3E4UFhQZXJfV0h2aTlSQ2RlcWVVTFZXYzcwdlZqUU9FYkd2QTQ3UFF0SkoyVEl6a0N3OVJMckswSWJYbEZuczRadHR2am9yazV4eUZQQU1zU3NNRWZrV3FsTUhxQ05FT2VnSkFwdEFfTjEyUlRuUVJ6U0FxZmxub3V6anA2cF9QYkk2amNOY1R4QmRnY3gzRzNJWjV2LWxnNE9BWDluQlZYTVNVck1X?oc=5",
-      "publishedAt": "2026-12-23T15:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "building"
-      ]
-    },
-    {
       "id": "0f4f8341d5a5",
       "title": "Beyond the CIO: Architecting the Enterprise for the Age of AI - Digital First Magazine",
       "summary": "Beyond the CIO: Architecting the Enterprise for the Age of AI &nbsp;&nbsp; Digital First Magazine",
@@ -270,6 +285,19 @@
       "tags": [
         "ai",
         "architect"
+      ]
+    },
+    {
+      "id": "db4857b0d142",
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom - Tom's Hardware",
+      "summary": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silic...",
+      "source": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPYlpXLWd4Q3RLOWNhdjFrZUdnSUNFeFUtUE15ZlhjMGVsUk96Mk9wRkFnd3JFOVhVb0pZMFpBN1RpNTlVYXhPNkJSTG51anRKYW9kSHREX3g0dkpFQ2lBRHJaQ1BJNTUySlMzZlNucUdwZ05yb2hGV18zcXFQOG1GUGkzdnNKRE96ZGo5czFoUEJYc0VLenJPY0hIQjRxRnp6ODh5T2RHd1BJaFkxS3E4UFhQZXJfV0h2aTlSQ2RlcWVVTFZXYzcwdlZqUU9FYkd2QTQ3UFF0SkoyVEl6a0N3OVJMckswSWJYbEZuczRadHR2am9yazV4eUZQQU1zU3NNRWZrV3FsTUhxQ05FT2VnSkFwdEFfTjEyUlRuUVJ6U0FxZmxub3V6anA2cF9QYkk2amNOY1R4QmRnY3gzRzNJWjV2LWxnNE9BWDluQlZYTVNVck1X?oc=5",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "building"
       ]
     },
     {
@@ -297,20 +325,6 @@
       ]
     },
     {
-      "id": "080b00e63c03",
-      "title": "The biggest AI developments in architecture in 2026 | News - Archinect",
-      "summary": "The biggest AI developments in architecture in 2026 | News &nbsp;&nbsp; Archinect",
-      "source": "Archinect",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREFtNzh6cnNLS3FyQ2M2d1BGUTNLX3otQW10SHQ2UjhSRnk4ZGN6RlVBUTFYY0E5TTU4TnVrcDZuVndKTEtmeVpaQWJqa084VUp0c3l3aGgwNEQ5YVF3VzIzRkl6SFAzOUNDS0ZuYVhDemd0VGxJSTkzcnhJSGxZSDFqcDZCUXI2VUpFVjN6dDI5TTZFN25SN0xxWm8?oc=5",
-      "publishedAt": "2026-12-22T13:13:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "02d0eee69d9e",
       "title": "COLUMN | Intellectual property concerns in naval architecture: whose design is it anyway? [Aft Lines] - Baird Maritime",
       "summary": "COLUMN | Intellectual property concerns in naval architecture: whose design is it anyway? [Aft Lines] &nbsp;&nbsp; Baird Maritime",
@@ -335,18 +349,6 @@
       "tags": [
         "ai",
         "architect"
-      ]
-    },
-    {
-      "id": "ed497561a2b7",
-      "title": "Designing enterprise applications for human-AI collaboration - InfoWorld",
-      "summary": "Designing enterprise applications for human-AI collaboration &nbsp;&nbsp; InfoWorld",
-      "source": "InfoWorld",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEdqbkpCY0d2YmhrZF9yQkZwTDdlNkdyWlVDRnp2cXZOSVgzVzN4azNOSVhzZWQycGthZEx2OGlIRFB4ZWFtQ3VGQ3UtVTU4OTN2dFBadUdNTmVrckpjUU04Zy1XMXpYcHhWRFdlNVY1RGJtQ2hwaWJha0ZtdWJPdFpxNnRGWHlVZW84b2dEOHRfZkNNOEV3YkFXVmdfcGhrUFJrTnZrMkFKbkU?oc=5",
-      "publishedAt": "2026-12-21T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai"
       ]
     },
     {
@@ -390,20 +392,6 @@
       ]
     },
     {
-      "id": "4c4fb7c4083a",
-      "title": "AI agents highlighted for architecture and construction workflows in Dezeen post - Mjengo Hub",
-      "summary": "AI agents highlighted for architecture and construction workflows in Dezeen post &nbsp;&nbsp; Mjengo Hub",
-      "source": "Mjengo Hub",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWhiel9INGpEV1otSDNxcjlwS0V0QU5XdmVmaGgtTUxxQkJibzNFVFN0eFJDbnpiamNyWE85eVZKbzhpZTVhR2FqVV9pbHdXd2VoZWpYUXk2d3BIc2NuWjIzSk9tVmNKcTdQQUdoYkJ6T1hzeHQzS0RJSUdjazBUV2EySEJlLTJueU1Pc2l4RXNmM3EtcjM4R21nUnlnc2FPcFhpQ1o1MWFjNktVcWE4TVJNTmFzLXFQaWp1WlZlcGdDQQ?oc=5",
-      "publishedAt": "2026-12-19T14:31:44.000Z",
-      "category": "BIM / AEC",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "2b36e047e43d",
       "title": "University of Houston brings generative AI into design classrooms to expand creative practice - EdexLive",
       "summary": "University of Houston brings generative AI into design classrooms to expand creative practice &nbsp;&nbsp; EdexLive",
@@ -431,6 +419,18 @@
       ]
     },
     {
+      "id": "7f60bf1999c3",
+      "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI) - Google Cloud",
+      "summary": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI) &nbsp;&nbsp; Google Cloud",
+      "source": "Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYklkbmw0Ui1zbURsTnV5UFI5OW0tbHNaQ0Fhdk83Rko1RGxXM3Q1NUxaWmRWeEoyVWVJcHpZREo2UXdKek51bXdqSDVzUjZMaGtHNkE0Qng0TjUzMVhZbjN5RWNnMHVFUVVwSGl0QXZzM3AxYXVTMUJuMDczTjFOSmZjWWhiSVNnMjVoMkN6SUhXNU1mdmZpMVJjNElsSUNhVUYtS0VvU3hEWXZXbk0tdEln?oc=5",
+      "publishedAt": "2026-12-18T16:42:55.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "id": "c21ee04c5c68",
       "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Utica Observer Dispatch",
       "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future &nbsp;&nbsp; Utica Observer Dispatch",
@@ -443,19 +443,6 @@
       ]
     },
     {
-      "id": "804186862d16",
-      "title": "Building Sentinel Memory for persistent AI incident response workflows - TechGig",
-      "summary": "Building Sentinel Memory for persistent AI incident response workflows &nbsp;&nbsp; TechGig",
-      "source": "TechGig",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1p5amdoMzd6TVBNamY4NUx2SkNsZXJNU0dOc0VobHc0bjF6ZVJmS3Jnem5lM0R0Y1Z3WVpNbjZTODVCTXR3Y3FQckh5MHkycm5RM25oV1dBYm5QMldyWUNuZ1pkWXVqcEJ6c2JhTUhaQVJrWjVjUjQ2VC1ONWc3N0VxdEZTSnlsOVkyUHBzV1VxQUc1cXRySjN2UnBqdzEzdjRwQl84bWZxd0lNM2hONWFnU1I5Ukc4NFc3RzJR0gHDAUFVX3lxTE1MUUFEQklzU19Lcnphc3p4ZHY2N19OM1BILU5BYzVwbmtCTmphdU1VOV9vQkJ2RWFqRVNUMm1Za2padEhxY2NYZGMySFNSVmYxYldGaXRNcDhCdjhKMjg2bGZuZ2NRTEFBSnZxQWtXNlQ2ZHMyS1VCYnhHcVh3X0pBNzZlT1dpOFQ3cGtPRnNWT21VYTBzNHRWSnNUUWhHeWhYdmJIQzR2OVdnZHJsTlF4YWNCY2FkN1laZjIzX3pCLXE5SQ?oc=5",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "category": "案例",
-      "tags": [
-        "ai",
-        "building"
-      ]
-    },
-    {
       "id": "97dfdd5eba75",
       "title": "AI Beyond Binary: Reimagining Intelligence Through Ternary and Alternative Computing Architectures - AiThority",
       "summary": "AI Beyond Binary: Reimagining Intelligence Through Ternary and Alternative Computing Architectures &nbsp;&nbsp; AiThority",
@@ -463,20 +450,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek5MczNIczB2WVJhcWFySWIxLU1jbElwMm9pZEZkZHFaUHo5T3ZvbkUtbUs2SGNHUC1hcnFIMExTWVEzRzJ3ZzB2OEgyZVVDZ2pFYTdmX2dYdGZ6d29IMkdoOTc0SmxXMGtfNlBGZXNzSDVhTFBCYVpjMmJBaGVjX0VFMEY3QU5GaWIwUnVLZzRZRUk1dWNNejZwNHIwQ3FLVnVYYk1KN0gxTHp2WnFONEF6cmhxc3doSlExOElDZ2hXZG5MQkZOMWtIa21aLThzSFVPcUdR?oc=5",
       "publishedAt": "2026-12-18T07:30:00.000Z",
       "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "f5c3ac2f8e9a",
-      "title": "AI agents could be \"completely transformative\" for architecture and construction - Dezeen",
-      "summary": "AI agents could be \"completely transformative\" for architecture and construction &nbsp;&nbsp; Dezeen",
-      "source": "Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xSmgzZ0xOOUh1cnMyQmhjU2pMNWdWTjZFeDhFWHpUTXZXZnBqTE1LanpBcUVDTFRFb2lRdlhQZzU5ZDFURVd6REVycDU3OGNXNHZhUU04OXdTa0haRzBtdkJuNVZoNlVZcjB4cm9TMEQ?oc=5",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "category": "BIM / AEC",
       "tags": [
         "ai",
         "architecture",
