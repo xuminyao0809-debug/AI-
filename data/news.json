@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-01T02:41:55.136Z",
+  "updatedAt": "2027-01-02T02:40:18.946Z",
   "items": [
+    {
+      "id": "edae68ae7229",
+      "title": "Decoding Pricing Disparities in Large Model Services: A Technical Deep Dive into Architecture and Application Scenarios - Baidu AI Cloud",
+      "summary": "Decoding Pricing Disparities in Large Model Services: A Technical Deep Dive into Architecture and Application Scenarios &nbsp;&nbsp; Baidu A...",
+      "source": "Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfOFhiMlE5ZlFSTnBOaE9KR213XzRMY2xnUlMzdk1UZnF0WVAyenhUM29VN1htaUdGcjVnc0RkLUdKaEVPX0VSaUlreFN6cklyMTV6bEt5NA?oc=5",
+      "publishedAt": "2026-12-31T18:37:56.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
+      ]
+    },
     {
       "id": "d09da7b1c0c4",
       "title": "4 big ways AI changed architecture in 2026 - Fast Company",
@@ -25,6 +39,19 @@
       "category": "案例",
       "tags": [
         "ai"
+      ]
+    },
+    {
+      "id": "8050e9c2a120",
+      "title": "Technical Analysis of DeepSeek V4.1 Flash: Architectural Innovation Driving AI Model Evolution - Baidu AI Cloud",
+      "summary": "Technical Analysis of DeepSeek V4.1 Flash: Architectural Innovation Driving AI Model Evolution &nbsp;&nbsp; Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yVnRHRUhFMmVGZ1JwNFd0MmdqdFlkZlhITFZ3RE4yand1TnZhZmJQc2FSRjl2RHRBcnRaQjR0OEZ3bTZ5Zm56QktHNFR5TFpYQ2dnajZOVQ?oc=5",
+      "publishedAt": "2026-12-31T08:33:56.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architect"
       ]
     },
     {
@@ -54,6 +81,20 @@
         "architecture",
         "architect",
         "building"
+      ]
+    },
+    {
+      "id": "5efe1214c1e7",
+      "title": "The Evolution of Encoder-Decoder Architecture: Unpacking T5Gemma's Design Philosophy Behind Technical Advancements - Baidu AI Cloud",
+      "summary": "The Evolution of Encoder-Decoder Architecture: Unpacking T5Gemma's Design Philosophy Behind Technical Advancements &nbsp;&nbsp; Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQUWR6d0p2Ul9mZHpDUHhlOGtJc1RXc1llaDBmdVo2ejduQ2NHZ29wQVhveHJVZUdVXzlEYUViSXJYM2lMbTVreG1mTjhHR1NKU2Y5U0VTWQ?oc=5",
+      "publishedAt": "2026-12-31T00:59:25.000Z",
+      "category": "研究",
+      "tags": [
+        "ai",
+        "architecture",
+        "architect"
       ]
     },
     {
@@ -122,33 +163,6 @@
       ]
     },
     {
-      "id": "e73b10a571f6",
-      "title": "Stone Veil Residence / BLANKPAGE Architects",
-      "summary": "A house conceived as a sequence of platforms, spaces and experiences, transforming the ritual of entertaining into an architectural promenad...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects",
-      "publishedAt": "2026-12-30T07:00:00.000Z",
-      "category": "工具",
-      "tags": [
-        "ai",
-        "architect"
-      ]
-    },
-    {
-      "id": "b6af9dce0922",
-      "title": "From Trailer Homes to Dream Palaces: \"Copias del abandono\" Traces the Architecture of Migration Across the Mexico–U.S. Border",
-      "summary": "Artist, filmmaker, and researcher Sandra Calvo presents Copias del abandono. Los palacios soñados de Tlaxcala (Copies of Abandonment: The Dr...",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1191095/from-trailer-homes-to-dream-palaces-copias-del-abandono-traces-the-architecture-of-migration-across-the-mexico-border",
-      "publishedAt": "2026-12-30T06:30:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "2c28b6fe4d05",
       "title": "Flagship AI Programming Model Unveiled: 753B Parameters Architecture and Multi-Scenario Performance Breakthroughs - Baidu AI Cloud",
       "summary": "Flagship AI Programming Model Unveiled: 753B Parameters Architecture and Multi-Scenario Performance Breakthroughs &nbsp;&nbsp; Baidu AI Cloud",
@@ -203,20 +217,6 @@
       ]
     },
     {
-      "id": "86864310f791",
-      "title": "HIPAA Compliance in the Age of AI: Moving From Checklists to Architecture - Oneindia",
-      "summary": "HIPAA Compliance in the Age of AI: Moving From Checklists to Architecture &nbsp;&nbsp; Oneindia",
-      "source": "Oneindia",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWpNV0NKS291YUtxZUNMOGVEeW9qV0QxWTltLWt1TEZsSFJOU0RrbEdjN2o3X3poWDl5clhpQ0hMUVRJbUJIOXE1STB6QmRERWJQWjhYUTJtWGk5WUFJRTR4WmZpUjVNejRnV19CR0pqamdFTGRNWVBmVHNxbnBhclg0RVl1VVBIZjJXcXgzSi1tbjlzWEJZTFdyTS0wcUZESmplN3hya280dUV0QkQ3bU9LaGlJRm8?oc=5",
-      "publishedAt": "2026-12-29T06:05:26.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "b377cab740e6",
       "title": "Gemini 4 Argon: A New Era of AI Reasoning Models with Advanced Architecture and Diverse Applications - Baidu AI Cloud",
       "summary": "Gemini 4 Argon: A New Era of AI Reasoning Models with Advanced Architecture and Diverse Applications &nbsp;&nbsp; Baidu AI Cloud",
@@ -260,6 +260,19 @@
       ]
     },
     {
+      "id": "b6eeea9d3689",
+      "title": "How Building Design Affects Mood and Energy, Brain Science Shows - Mirage News",
+      "summary": "How Building Design Affects Mood and Energy, Brain Science Shows &nbsp;&nbsp; Mirage News",
+      "source": "Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaHRvX3k4UmhFUjJYMDNBMXFkTmhOaXNDVTF0S1FESS1aOXBkNFMwb0p4MTdYMkp4RkNSSHVOMG55NVprSDhudXpOOXk4VjdRRk8tT1FuWHluQTVQLUk4cVdtUlQ3S01YT2dNaHVJNXduTGdXbGJpbDl5a2pySlUtUnNnNnA4dw?oc=5",
+      "publishedAt": "2026-12-23T19:54:00.000Z",
+      "category": "案例",
+      "tags": [
+        "ai",
+        "building"
+      ]
+    },
+    {
       "id": "77d674dd9c67",
       "title": "Building Enterprise AI Workflow Automation Systems: Key Architectures and Best Practices - Nasscom",
       "summary": "Building Enterprise AI Workflow Automation Systems: Key Architectures and Best Practices &nbsp;&nbsp; Nasscom",
@@ -284,6 +297,20 @@
       "category": "研究",
       "tags": [
         "ai",
+        "architect"
+      ]
+    },
+    {
+      "id": "bce41a01a40f",
+      "title": "How Artificial Intelligence Is Transforming Data Centers - Parametric Architecture",
+      "summary": "How Artificial Intelligence Is Transforming Data Centers &nbsp;&nbsp; Parametric Architecture",
+      "source": "Parametric Architecture",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rVWNQQXN1VFFXeHZvN3ExbDl4NEJrZ1BEUWZfRG96Z1dkUFBlMUswdVA2bFItSVpuM1ZpUFpkMUlMbEpVdnBxWThCUmNSX2hMWVcyaTN3eF9hUE4xUXIwNEU0VEQ4a2duVkx6NnlPUlRKRG9zZnhfV0tDZEc?oc=5",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "category": "生成式设计",
+      "tags": [
+        "artificial intelligence",
+        "architecture",
         "architect"
       ]
     },
@@ -352,6 +379,18 @@
       ]
     },
     {
+      "id": "ed497561a2b7",
+      "title": "Designing enterprise applications for human-AI collaboration - InfoWorld",
+      "summary": "Designing enterprise applications for human-AI collaboration &nbsp;&nbsp; InfoWorld",
+      "source": "InfoWorld",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEdqbkpCY0d2YmhrZF9yQkZwTDdlNkdyWlVDRnp2cXZOSVgzVzN4azNOSVhzZWQycGthZEx2OGlIRFB4ZWFtQ3VGQ3UtVTU4OTN2dFBadUdNTmVrckpjUU04Zy1XMXpYcHhWRFdlNVY1RGJtQ2hwaWJha0ZtdWJPdFpxNnRGWHlVZW84b2dEOHRfZkNNOEV3YkFXVmdfcGhrUFJrTnZrMkFKbkU?oc=5",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "category": "研究",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "id": "490a909908a4",
       "title": "Anthropic Launches Claude 3D Builds Beta for Physical Object Design - Unite.AI",
       "summary": "Anthropic Launches Claude 3D Builds Beta for Physical Object Design &nbsp;&nbsp; Unite.AI",
@@ -378,82 +417,15 @@
       ]
     },
     {
-      "id": "15d60c085d44",
-      "title": "Ewe Evans explores the link between architecture, AI and African innovation - Business News Nigeria",
-      "summary": "Ewe Evans explores the link between architecture, AI and African innovation &nbsp;&nbsp; Business News Nigeria",
-      "source": "Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPel9UVDBzVlhyYXFKVVVvS0liaUtpemlEaF8xUjBOMjdiSUlBb1ZMRHpHbGZNLWlTSVZfcS1LV1VqaXZrLUdENlM4a2Eyd2lYVUZKR0J3a05XOGIwbVRXUWM3a2pZYXM2Y0kwR3hObWYySVhTVm1rS3B4bDJWRUJtZFphWU1SeXpMR09tQjBuTFQyQkxabG5nNzdDaHVtbVNRY3haVmo4YV8wQmdsMExZWA?oc=5",
-      "publishedAt": "2026-12-20T18:01:48.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
-      "id": "2b36e047e43d",
-      "title": "University of Houston brings generative AI into design classrooms to expand creative practice - EdexLive",
-      "summary": "University of Houston brings generative AI into design classrooms to expand creative practice &nbsp;&nbsp; EdexLive",
-      "source": "EdexLive",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWJKYVd0bGZ1LTJZckNPSVN2cWZNbDhwMDlJMDhCSVBzSXBsa19NUGhQT2Z0b29EWTlJT1lDLUdwakhrd2cweTJNOUJpQVZENUQ0a2VQUHRnWWpqR3JnVl9YRzNpZXQwV19wU1pzcTlteDdENG1sdG93Z1o3azVJdDQ4TzVmN1FVaVg2REVnR3BFVWZaZXJOOW4xMUxWeEZzSl9KTk5BMFRrdVMzdHRfYTRwWEJpVTFHdXZYNEtQX3XSAc4BQVVfeXFMTjJhQWxtOTF6VDFCVTJLTnRjMnlRVFhMN2tWbG1GejlQcW1mQUFlbF83dklaQmVmZWk2RlptYUtKS0NMUDZyZURpMkU4b0Vzc2xacC1lN0VFMlBHUnRGVzlqd0R5eE9vOU1OQVl0ZXJtTm8zY2liOWNCY3ZFVDhZYmF5RVR6bmh3MVhoOWJmREd5a3Z3cGpOM2Z6WmpwOGRVZGtQT29LbGl6VjdITFpiVEdVSzRvRGRZNHJITjR2aUdEWDNoejdGSk9XcGhkQXc?oc=5",
-      "publishedAt": "2026-12-19T02:30:00.000Z",
-      "category": "生成式设计",
-      "tags": [
-        "ai",
-        "generative"
-      ]
-    },
-    {
-      "id": "91e87121898e",
-      "title": "University Of Houston Architecture Faculty Use AI To Support Student Creativity - SMBtech",
-      "summary": "University Of Houston Architecture Faculty Use AI To Support Student Creativity &nbsp;&nbsp; SMBtech",
-      "source": "SMBtech",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmFwUUFmZS1IUkpjcnFoZ1JuQXlQb1ljNEo2bkotY2FtWTNDYk9wNzcyYmhMb3VBbjB5bVZ6ZF95YV83N1BBME1Nb0RWMDR3YU1pdk5ENkxNZngxZXl0MjBuTDN4d2FDUGlWM21nOGtLLVgwSXFLN3B5bXNEQ1dPM1M0U3d4bkhZeW5KeTcyWHVVVTRSV2Zna2hmX1hMblliMmgyTFFURQ?oc=5",
-      "publishedAt": "2026-12-19T01:11:45.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
-      ]
-    },
-    {
       "id": "7f60bf1999c3",
       "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI) - Google Cloud",
       "summary": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI) &nbsp;&nbsp; Google Cloud",
       "source": "Google Cloud",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYklkbmw0Ui1zbURsTnV5UFI5OW0tbHNaQ0Fhdk83Rko1RGxXM3Q1NUxaWmRWeEoyVWVJcHpZREo2UXdKek51bXdqSDVzUjZMaGtHNkE0Qng0TjUzMVhZbjN5RWNnMHVFUVVwSGl0QXZzM3AxYXVTMUJuMDczTjFOSmZjWWhiSVNnMjVoMkN6SUhXNU1mdmZpMVJjNElsSUNhVUYtS0VvU3hEWXZXbk0tdEln?oc=5",
-      "publishedAt": "2026-12-18T16:42:55.000Z",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
       "category": "研究",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "id": "c21ee04c5c68",
-      "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Utica Observer Dispatch",
-      "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future &nbsp;&nbsp; Utica Observer Dispatch",
-      "source": "Utica Observer Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWxUbGhNX1B1Rm5nRHlNT1ZDU00zakpYWWZ3end4bUd6dGU5YzlFdXloN1lvTkpmUXlWbUFoVGdVbldrZGlQQ2l3aXdVZEItOE50OVNSb1hUaWdwb3BiaDRhS1ptN1N2Y3F3dkRmUGVFbmxsOTlMZGRKN2tVV1RFeF9OMkozYzh3Tk1xLTh6aGFBQUQwREs5dXZjMmRzLTZiZ1drYVV4QWkzZy1nWmlNSWhqb0FrU2VBR2FYYVNuNXhHaG05NjdaQk9VXzBSS2Nnc1Q5NWt3?oc=5",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "category": "研究",
-      "tags": [
-        "artificial intelligence"
-      ]
-    },
-    {
-      "id": "97dfdd5eba75",
-      "title": "AI Beyond Binary: Reimagining Intelligence Through Ternary and Alternative Computing Architectures - AiThority",
-      "summary": "AI Beyond Binary: Reimagining Intelligence Through Ternary and Alternative Computing Architectures &nbsp;&nbsp; AiThority",
-      "source": "AiThority",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQek5MczNIczB2WVJhcWFySWIxLU1jbElwMm9pZEZkZHFaUHo5T3ZvbkUtbUs2SGNHUC1hcnFIMExTWVEzRzJ3ZzB2OEgyZVVDZ2pFYTdmX2dYdGZ6d29IMkdoOTc0SmxXMGtfNlBGZXNzSDVhTFBCYVpjMmJBaGVjX0VFMEY3QU5GaWIwUnVLZzRZRUk1dWNNejZwNHIwQ3FLVnVYYk1KN0gxTHp2WnFONEF6cmhxc3doSlExOElDZ2hXZG5MQkZOMWtIa21aLThzSFVPcUdR?oc=5",
-      "publishedAt": "2026-12-18T07:30:00.000Z",
-      "category": "研究",
-      "tags": [
-        "ai",
-        "architecture",
-        "architect"
       ]
     }
   ]
